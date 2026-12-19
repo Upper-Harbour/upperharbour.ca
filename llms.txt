@@ -4,7 +4,7 @@
 
 ## Core offering
 
-Upper Harbour's Canadian Technology Sovereignty Index maps 790 tools across 40 categories to their parent jurisdictions, CLOUD Act exposure status, and Canadian data residency availability. This includes SaaS applications and cloud infrastructure providers. HarbourScan is a free, browser-based assessment tool that maps an organization's SaaS stack to jurisdictional exposure, assigns a severity classification (Low, Moderate, High, or Critical Exposure), and generates a downloadable compliance summary.
+Upper Harbour's Canadian Technology Sovereignty Index maps 790 tools across 41 categories to their parent jurisdictions, CLOUD Act exposure status, and Canadian data residency availability. This includes SaaS applications and cloud infrastructure providers. HarbourScan is a free, browser-based assessment tool that maps an organization's SaaS stack to jurisdictional exposure, assigns a severity classification (Low, Moderate, High, or Critical Exposure), and generates a downloadable compliance summary.
 
 ## Key findings from Upper Harbour's research
 

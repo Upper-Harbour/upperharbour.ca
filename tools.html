@@ -179,7 +179,7 @@
     "@context": "https://schema.org",
     "@type": "WebApplication",
     "name": "Canadian Technology Sovereignty Index — Tool Lookup",
-    "description": "Search 743++ tools to check parent jurisdiction, CLOUD Act exposure status, and Canadian data residency availability. Free, instant lookup.",
+    "description": "Search 790 tools to check parent jurisdiction, CLOUD Act exposure status, and Canadian data residency availability. Free, instant lookup.",
     "url": "https://www.upperharbour.ca/tools",
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "Web",
@@ -730,7 +730,7 @@
       t.classList.add('visible');
       setTimeout(function() { t.classList.remove('visible'); }, 3200);
     }
-    // Fetch the full 780-tool snapshot from /api/snapshot using the
+    // Fetch the full 790-tool snapshot from /api/snapshot using the
     // access_token in localStorage as Bearer credentials. Replaces
     // the in-memory saasDB and re-renders. No-op if no access_token
     // (anonymous visitors stay on the 8-tool featured slice).
@@ -795,7 +795,7 @@
             _setUnlocked();
             // Store the long-lived access_token returned by the
             // server. Used as Bearer on /api/snapshot calls so this
-            // browser can fetch the full 780-tool dataset on every
+            // browser can fetch the full 790-tool dataset on every
             // future visit without re-prompting the visitor.
             if (res.access_token) {
               try {
