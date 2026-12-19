@@ -1363,6 +1363,25 @@
     btn.textContent = 'Sending...';
     btn.style.opacity = '0.6';
 
+    // Queue the free summary on the Upper Harbour server, which builds it
+    // from the Index and holds it for review before it is sent. Formspree
+    // below stays as the backup notification, so a server outage never
+    // loses a request. Failures here are silent by design.
+    try {
+      fetch('https://web-production-b1856.up.railway.app/api/scan-request', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          name: name,
+          email: email,
+          org: (state && state.org && state.org.name) || '',
+          province: (state && state.org && state.org.province) || '',
+          sector: (state && state.org && state.org.sector) || '',
+          tools: (state && state.selectedTools ? state.selectedTools.map(function(t) { return t.name; }) : [])
+        })
+      }).catch(function() {});
+    } catch (e) {}
+
     fetch('https://formspree.io/f/xjgepypp', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
