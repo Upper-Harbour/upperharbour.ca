@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T00:35:21.998286+00:00",
-  "count": 790,
+  "generated_at": "2026-12-19T01:24:41.811904+00:00",
+  "count": 789,
   "fields": [
     "name",
     "parent",
@@ -3979,8 +3979,8 @@
       "hq": "Quebec City, QC",
       "jurisdiction": "Canada",
       "cloudAct": false,
-      "dataResidency": "Canada (Azure CDN East/Central)",
-      "risk": "review",
+      "dataResidency": "Canada (Azure Canada East/Central); US Azure regions also used; Canadian-only residency available",
+      "risk": "canadian",
       "category": "erp",
       "industries": [
         "manufacturing"
@@ -4001,20 +4001,6 @@
         "hospitality"
       ],
       "slug": "odoo"
-    },
-    {
-      "name": "Cogismaq",
-      "parent": "Cogismaq International Inc.",
-      "hq": "Quebec City, QC",
-      "jurisdiction": "Canada",
-      "cloudAct": false,
-      "dataResidency": "Canada (also US)",
-      "risk": "canadian",
-      "category": "erp",
-      "industries": [
-        "manufacturing"
-      ],
-      "slug": "cogismaq"
     },
     {
       "name": "Certn",

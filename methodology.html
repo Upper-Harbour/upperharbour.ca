@@ -17,7 +17,7 @@
   <link rel="icon" type="image/x-icon" href="/favicon.ico" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <meta property="og:title" content="Methodology — How We Classify Technology Sovereignty | Upper Harbour" />
-  <meta property="og:description" content="Open, transparent classification methodology for 790 tools. Four tiers, nine-factor CDE Score rubric with worked examples, three compelled disclosure jurisdictions." />
+  <meta property="og:description" content="Open, transparent classification methodology for 789 tools. Four tiers, nine-factor CDE Score rubric with worked examples, three compelled disclosure jurisdictions." />
   <meta property="og:image" content="https://www.upperharbour.ca/assets/og-image.png" />
   <meta property="og:url" content="https://www.upperharbour.ca/methodology" />
   <meta property="og:type" content="article" />
@@ -28,7 +28,7 @@
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "How We Classify Technology Sovereignty — Upper Harbour Methodology",
-    "description": "Open, transparent classification methodology for 790 tools. Four tiers, three compelled disclosure jurisdictions, one Sovereignty Score.",
+    "description": "Open, transparent classification methodology for 789 tools. Four tiers, three compelled disclosure jurisdictions, one Sovereignty Score.",
     "author": { "@type": "Person", "name": "Joshua van Es", "url": "https://joshuavanes.ca", "jobTitle": "Founder", "worksFor": { "@type": "Organization", "name": "Upper Harbour" } },
     "publisher": { "@type": "Organization", "name": "Upper Harbour", "url": "https://www.upperharbour.ca" },
     "datePublished": "2026-02-20",
@@ -298,7 +298,8 @@
     <p><strong>Canadian company with US VC backing:</strong> Classified as Canadian. VC investment does not change the legal jurisdiction of the corporate entity. However, the note field documents the VC structure as a risk factor for future acquisition.</p>
     <p><strong>Canadian company on US hyperscaler (Azure, AWS, GCP):</strong> Classified as Canadian for tier purposes &mdash; the decision tree terminates at the parent-jurisdiction check &mdash; but the hyperscaler dependency is an explicit factor in the CDE Score and is called out in the per-tool note. Canadian parent + US hyperscaler is a common posture; the tier badge alone is not sufficient for a TIA.</p>
     <p><strong>Canadian company acquired by a US parent:</strong> Reclassified immediately to Exposed or Review depending on whether Canadian data residency is maintained.</p>
-    <p><strong>Dual-headquartered (Canada/US):</strong> Classified as Review. If any entity in the corporate chain is US-incorporated, the tool cannot be classified as Canadian.</p>
+    <p><strong>Dual-headquartered (Canada/US):</strong> Classified as Review. If the operating company, or any parent or holding company above it in the corporate chain, is US-incorporated, the tool cannot be classified as Canadian.</p>
+    <p><strong>Canadian parent with a US subsidiary:</strong> Classified as Canadian. A subsidiary that sits below a Canadian ultimate parent does not change whose law governs the parent, so the tier is unaffected. The subsidiary is not ignored: it is scored under US Operational Footprint (Factor 8), which turns on whether US-based staff or entities can reach customer data, and it is disclosed in the per-tool note. Clio, in the worked example above, is classified on this basis.</p>
     <p><strong>Non-US company with data on US infrastructure:</strong> Classified as Review. Even without a US parent, routing data through US infrastructure creates indirect jurisdictional exposure through the infrastructure provider. (Note the asymmetry with the Canadian-parent case above &mdash; Canadian-parented tools on US infrastructure remain Canadian-tier but carry the exposure explicitly in their CDE Score and note. This asymmetry exists because the Canadian parent retains legal control over contracting choice, challenge posture, and future re-architecture in a way a non-Canadian foreign parent typically does not.)</p>
 
     <h2>Data sources</h2>
