@@ -240,24 +240,12 @@
       </svg>
       <span style="display:inline-flex;align-items:baseline;gap:0"><span class="nav-upper">Upper</span><span class="nav-harbour">Harbour</span></span>
     </a>
-    <div class="nav-links">
-      <a href="/research" class="nav-link">Research</a>
-      <a href="/tools" class="nav-link">Sovereignty Index</a>
-      <a href="/signals" class="nav-link">Signals</a>
-      <a href="/resources" class="nav-link">Compliance</a>
-      <a href="/harbourscan" class="nav-cta">Map Your Stack</a>
-    </div>
+    <div class="nav-links"><a href="/tools" class="nav-link">Software Index</a><a href="/research" class="nav-link">Research</a><a href="/pricing" class="nav-link">Services &amp; pricing</a><a href="/founder" class="nav-link">About</a><a href="/vendors" class="nav-link active">For vendors</a><a href="/harbourscan" class="nav-cta">Check your software</a></div>
     <button class="nav-hamburger" onclick="document.body.classList.toggle('nav-mobile-open')" aria-label="Menu">
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#8A9DB0" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
     </button>
   </nav>
-  <div class="nav-mobile-menu">
-    <a href="/research">Research</a>
-    <a href="/tools">Sovereignty Index</a>
-    <a href="/signals">Signals</a>
-    <a href="/resources">Compliance</a>
-    <a href="/harbourscan" class="mobile-cta">Map Your Stack</a>
-  </div>
+  <div class="nav-mobile-menu"><a href="/tools">Software Index</a><a href="/research">Research</a><a href="/pricing">Services &amp; pricing</a><a href="/founder">About</a><a href="/vendors">For vendors</a><a href="/harbourscan" class="mobile-cta">Check your software</a></div>
 
 
   <!-- ═══════════════════════════════════════════════════════ -->
@@ -268,7 +256,7 @@
     <div class="v-inner">
       <div class="v-eyebrow">For Canadian SaaS Vendors</div>
       <h1 class="v-h1">Demonstrate your Canadian ownership and data residency to prospective buyers.</h1>
-      <p class="v-sub">79% of tools in our index fall under foreign jurisdiction. Procurement teams are noticing. An independent Upper Harbour assessment gives you the documentation to stay in the conversation &mdash; and close faster.</p>
+      <p class="v-sub">If we&rsquo;ve missed your product or got something wrong, send us the relevant documents. We&rsquo;ll review them and get back to you. There&rsquo;s no charge for a listing or a correction. Paid verification and research are set out below, and payment has no bearing on how we classify your product.</p>
 
       <div class="v-stats">
         <div class="v-stat"><div class="v-stat-num teal">789+</div><div class="v-stat-label">tools in the Sovereignty Index</div></div>
@@ -286,6 +274,133 @@
 
   <!-- ═══════════════════════════════════════════════════════ -->
   <!-- SERVICES                                                -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <section class="submit-section" id="submit">
+    <div class="container" style="text-align:center">
+      <div class="section-label">Free Index Listing</div>
+      <h2 class="section-title">Submit your tool to the <em>Sovereignty Index</em></h2>
+      <p class="section-body" style="margin-left:auto;margin-right:auto">Fill out the form below. We'll verify the details against primary sources and add your tool to the index within 5 business days. No cost, no commitment.</p>
+
+      <div class="submit-form" id="submit-form-wrap" style="margin-left:auto;margin-right:auto;text-align:left">
+        <form action="https://formspree.io/f/mlgonedz" method="POST" id="listing-form">
+          <input type="hidden" name="_subject" value="New Index Listing Submission" />
+          <input type="text" name="_gotcha" style="display:none" />
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="tool_name">Tool name</label>
+              <input type="text" class="form-input" id="tool_name" name="tool_name" placeholder="e.g. Acme Cloud" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="company_name">Parent company (legal name)</label>
+              <input type="text" class="form-input" id="company_name" name="company_name" placeholder="e.g. Acme Technologies Inc." required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="jurisdiction">Jurisdiction of incorporation</label>
+              <input type="text" class="form-input" id="jurisdiction" name="jurisdiction" placeholder="e.g. Canada (Ontario)" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="website">Website URL</label>
+              <input type="url" class="form-input" id="website" name="website" placeholder="https://" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="category">Category</label>
+              <select class="form-select" id="category" name="category" required>
+                <option value="" disabled selected>Select a category</option>
+                <option value="Collaboration">Collaboration</option>
+                <option value="Cloud Infrastructure">Cloud Infrastructure</option>
+                <option value="CRM">CRM</option>
+                <option value="Cybersecurity">Cybersecurity</option>
+                <option value="Data & Analytics">Data &amp; Analytics</option>
+                <option value="Design">Design</option>
+                <option value="Developer Tools">Developer Tools</option>
+                <option value="E-commerce">E-commerce</option>
+                <option value="Finance & Accounting">Finance &amp; Accounting</option>
+                <option value="HR & Payroll">HR &amp; Payroll</option>
+                <option value="Legal">Legal</option>
+                <option value="Marketing">Marketing</option>
+                <option value="Productivity">Productivity</option>
+                <option value="Project Management">Project Management</option>
+                <option value="Storage">Storage</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="hosting">Where is data hosted?</label>
+              <input type="text" class="form-input" id="hosting" name="hosting" placeholder="e.g. AWS ca-central-1 (Canada)" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="cdn_residency">Canadian data residency available?</label>
+              <select class="form-select" id="cdn_residency" name="cdn_residency" required>
+                <option value="" disabled selected>Select</option>
+                <option value="Yes - all plans">Yes &mdash; all plans</option>
+                <option value="Yes - enterprise only">Yes &mdash; enterprise only</option>
+                <option value="No">No</option>
+                <option value="Default (Canada is default)">Default (Canada is default)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="us_operations">US subsidiary or operations?</label>
+              <select class="form-select" id="us_operations" name="us_operations" required>
+                <option value="" disabled selected>Select</option>
+                <option value="No">No</option>
+                <option value="Yes - US subsidiary">Yes &mdash; US subsidiary</option>
+                <option value="Yes - US incorporated">Yes &mdash; US incorporated</option>
+                <option value="US is parent jurisdiction">US is parent jurisdiction</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="contact_name">Your name</label>
+              <input type="text" class="form-input" id="contact_name" name="contact_name" placeholder="First and last name" required />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="contact_email">Your email</label>
+              <input type="email" class="form-input" id="contact_email" name="_replyto" placeholder="you@company.com" required />
+            </div>
+          </div>
+
+          <div class="form-group full" style="margin-bottom:0">
+            <label class="form-label" for="notes">Anything else we should know?</label>
+            <textarea class="form-input" id="notes" name="notes" rows="3" placeholder="Encryption details, compliance certifications, hosting architecture notes, etc." style="resize:vertical"></textarea>
+          </div>
+
+          <label class="form-check" for="badge_interest">
+            <input type="checkbox" id="badge_interest" name="badge_interest" value="Yes" />
+            <span>I&rsquo;m interested in independent verification and the Sovereign Badge ($249/year). Optional, and it has no bearing on how your tool is classified.</span>
+          </label>
+
+          <button type="submit" class="form-submit">Submit for Listing &rarr;</button>
+          <p class="form-note" style="margin-top:12px">We'll verify against primary sources before publishing. You'll receive a confirmation email once your listing is live.</p>
+        </form>
+
+        <div class="form-success" id="form-success">
+          <h3>Submission received</h3>
+          <p>We'll verify your details against primary sources and add your tool to the Sovereignty Index within 5 business days. You'll receive a confirmation email at the address you provided.</p>
+          <div class="form-next">
+            <div class="form-next-label">Next step, once your listing is verified</div>
+            <h4>The Sovereign Badge</h4>
+            <p>Independent verification of your Canadian data residency and jurisdiction, with a trust mark for your website, proposals and procurement responses. <strong>$249 per year.</strong></p>
+            <p class="form-next-fine">Eligibility depends on what we can verify. Payment has no bearing on Index classification, and a listing never requires a purchase.</p>
+            <a href="#services" class="form-next-link">See what the badge includes &rarr;</a>
+            <a href="https://calendly.com/josh-upperharbour/30min" target="_blank" rel="noopener" class="form-next-link">Book a call &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ═══════════════════════════════════════════════════════ -->
   <section class="section" id="services">
     <div class="container">
@@ -460,133 +575,6 @@
 
   <!-- ═══════════════════════════════════════════════════════ -->
   <!-- SUBMIT YOUR TOOL FORM                                   -->
-  <!-- ═══════════════════════════════════════════════════════ -->
-  <section class="submit-section" id="submit">
-    <div class="container" style="text-align:center">
-      <div class="section-label">Free Index Listing</div>
-      <h2 class="section-title">Submit your tool to the <em>Sovereignty Index</em></h2>
-      <p class="section-body" style="margin-left:auto;margin-right:auto">Fill out the form below. We'll verify the details against primary sources and add your tool to the index within 5 business days. No cost, no commitment.</p>
-
-      <div class="submit-form" id="submit-form-wrap" style="margin-left:auto;margin-right:auto;text-align:left">
-        <form action="https://formspree.io/f/mlgonedz" method="POST" id="listing-form">
-          <input type="hidden" name="_subject" value="New Index Listing Submission" />
-          <input type="text" name="_gotcha" style="display:none" />
-
-          <div class="form-row">
-            <div class="form-group">
-              <label class="form-label" for="tool_name">Tool name</label>
-              <input type="text" class="form-input" id="tool_name" name="tool_name" placeholder="e.g. Acme Cloud" required />
-            </div>
-            <div class="form-group">
-              <label class="form-label" for="company_name">Parent company (legal name)</label>
-              <input type="text" class="form-input" id="company_name" name="company_name" placeholder="e.g. Acme Technologies Inc." required />
-            </div>
-          </div>
-
-          <div class="form-row">
-            <div class="form-group">
-              <label class="form-label" for="jurisdiction">Jurisdiction of incorporation</label>
-              <input type="text" class="form-input" id="jurisdiction" name="jurisdiction" placeholder="e.g. Canada (Ontario)" required />
-            </div>
-            <div class="form-group">
-              <label class="form-label" for="website">Website URL</label>
-              <input type="url" class="form-input" id="website" name="website" placeholder="https://" required />
-            </div>
-          </div>
-
-          <div class="form-row">
-            <div class="form-group">
-              <label class="form-label" for="category">Category</label>
-              <select class="form-select" id="category" name="category" required>
-                <option value="" disabled selected>Select a category</option>
-                <option value="Collaboration">Collaboration</option>
-                <option value="Cloud Infrastructure">Cloud Infrastructure</option>
-                <option value="CRM">CRM</option>
-                <option value="Cybersecurity">Cybersecurity</option>
-                <option value="Data & Analytics">Data &amp; Analytics</option>
-                <option value="Design">Design</option>
-                <option value="Developer Tools">Developer Tools</option>
-                <option value="E-commerce">E-commerce</option>
-                <option value="Finance & Accounting">Finance &amp; Accounting</option>
-                <option value="HR & Payroll">HR &amp; Payroll</option>
-                <option value="Legal">Legal</option>
-                <option value="Marketing">Marketing</option>
-                <option value="Productivity">Productivity</option>
-                <option value="Project Management">Project Management</option>
-                <option value="Storage">Storage</option>
-                <option value="Other">Other</option>
-              </select>
-            </div>
-            <div class="form-group">
-              <label class="form-label" for="hosting">Where is data hosted?</label>
-              <input type="text" class="form-input" id="hosting" name="hosting" placeholder="e.g. AWS ca-central-1 (Canada)" required />
-            </div>
-          </div>
-
-          <div class="form-row">
-            <div class="form-group">
-              <label class="form-label" for="cdn_residency">Canadian data residency available?</label>
-              <select class="form-select" id="cdn_residency" name="cdn_residency" required>
-                <option value="" disabled selected>Select</option>
-                <option value="Yes - all plans">Yes &mdash; all plans</option>
-                <option value="Yes - enterprise only">Yes &mdash; enterprise only</option>
-                <option value="No">No</option>
-                <option value="Default (Canada is default)">Default (Canada is default)</option>
-              </select>
-            </div>
-            <div class="form-group">
-              <label class="form-label" for="us_operations">US subsidiary or operations?</label>
-              <select class="form-select" id="us_operations" name="us_operations" required>
-                <option value="" disabled selected>Select</option>
-                <option value="No">No</option>
-                <option value="Yes - US subsidiary">Yes &mdash; US subsidiary</option>
-                <option value="Yes - US incorporated">Yes &mdash; US incorporated</option>
-                <option value="US is parent jurisdiction">US is parent jurisdiction</option>
-              </select>
-            </div>
-          </div>
-
-          <div class="form-row">
-            <div class="form-group">
-              <label class="form-label" for="contact_name">Your name</label>
-              <input type="text" class="form-input" id="contact_name" name="contact_name" placeholder="First and last name" required />
-            </div>
-            <div class="form-group">
-              <label class="form-label" for="contact_email">Your email</label>
-              <input type="email" class="form-input" id="contact_email" name="_replyto" placeholder="you@company.com" required />
-            </div>
-          </div>
-
-          <div class="form-group full" style="margin-bottom:0">
-            <label class="form-label" for="notes">Anything else we should know?</label>
-            <textarea class="form-input" id="notes" name="notes" rows="3" placeholder="Encryption details, compliance certifications, hosting architecture notes, etc." style="resize:vertical"></textarea>
-          </div>
-
-          <label class="form-check" for="badge_interest">
-            <input type="checkbox" id="badge_interest" name="badge_interest" value="Yes" />
-            <span>I&rsquo;m interested in independent verification and the Sovereign Badge ($249/year). Optional, and it has no bearing on how your tool is classified.</span>
-          </label>
-
-          <button type="submit" class="form-submit">Submit for Listing &rarr;</button>
-          <p class="form-note" style="margin-top:12px">We'll verify against primary sources before publishing. You'll receive a confirmation email once your listing is live.</p>
-        </form>
-
-        <div class="form-success" id="form-success">
-          <h3>Submission received</h3>
-          <p>We'll verify your details against primary sources and add your tool to the Sovereignty Index within 5 business days. You'll receive a confirmation email at the address you provided.</p>
-          <div class="form-next">
-            <div class="form-next-label">Next step, once your listing is verified</div>
-            <h4>The Sovereign Badge</h4>
-            <p>Independent verification of your Canadian data residency and jurisdiction, with a trust mark for your website, proposals and procurement responses. <strong>$249 per year.</strong></p>
-            <p class="form-next-fine">Eligibility depends on what we can verify. Payment has no bearing on Index classification, and a listing never requires a purchase.</p>
-            <a href="#services" class="form-next-link">See what the badge includes &rarr;</a>
-            <a href="https://calendly.com/josh-upperharbour/30min" target="_blank" rel="noopener" class="form-next-link">Book a call &rarr;</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
 
   <!-- ═══════════════════════════════════════════════════════ -->
   <!-- CTA                                                     -->
