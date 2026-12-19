@@ -622,6 +622,10 @@
       try { localStorage.setItem(UH_LOOKUP_KEY, JSON.stringify(s)); } catch (e) {}
     }
     function lookupAllowed(name) {
+      // Email gate disabled 2026-12-18. The gate's lead log was being
+      // written to this (public) repository, so no email is collected
+      // until that storage is moved. The Index stays fully searchable.
+      return true;
       var s = _getLookupState();
       if (s.unlocked) return true;
       if (s.seen.indexOf(name) !== -1) return true;
