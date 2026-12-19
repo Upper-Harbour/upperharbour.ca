@@ -199,6 +199,14 @@
     .form-select { appearance:none; background-image:url("data:image/svg+xml,%3Csvg width='10' height='6' viewBox='0 0 10 6' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%238A9DB0' stroke-width='1.5' fill='none'/%3E%3C/svg%3E"); background-repeat:no-repeat; background-position:right 14px center; padding-right:36px; cursor:pointer }
     .form-select option { background:var(--surface); color:var(--ice) }
     .form-note { font-size:11px; color:var(--muted); margin-top:4px; line-height:1.4 }
+    .form-check { display:flex; align-items:flex-start; gap:10px; margin:20px 0 4px; font-size:13px; color:var(--slate); line-height:1.5; cursor:pointer }
+    .form-check input { margin-top:3px; accent-color:var(--teal); flex-shrink:0 }
+    .form-next { margin-top:20px; padding-top:18px; border-top:1px solid rgba(16,185,129,0.2) }
+    .form-next-label { font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color:var(--muted); margin-bottom:6px }
+    .form-next h4 { font-family:var(--display); font-size:17px; font-weight:700; color:var(--ice); margin-bottom:6px }
+    .form-next-fine { font-size:12px !important; color:var(--muted) !important; margin-top:8px }
+    .form-next-link { display:inline-block; margin:12px 18px 0 0; font-size:14px; font-weight:600; color:var(--teal); text-decoration:none }
+    .form-next-link:hover { text-decoration:underline }
     .form-submit { margin-top:24px; display:inline-flex; align-items:center; gap:6px; font-size:13px; font-weight:800; font-family:var(--body); color:var(--bg); background:var(--teal); padding:16px 32px; border:none; border-radius:4px; cursor:pointer; transition:background 0.2s, transform 0.15s; box-shadow:0 0 16px rgba(60,184,176,0.25) }
     .form-submit:hover { background:#47cec5; transform:translateY(-1px) }
     .form-success { display:none; padding:24px; background:rgba(16,185,129,0.08); border:1px solid rgba(16,185,129,0.2); border-radius:6px; margin-top:24px }
@@ -554,6 +562,11 @@
             <textarea class="form-input" id="notes" name="notes" rows="3" placeholder="Encryption details, compliance certifications, hosting architecture notes, etc." style="resize:vertical"></textarea>
           </div>
 
+          <label class="form-check" for="badge_interest">
+            <input type="checkbox" id="badge_interest" name="badge_interest" value="Yes" />
+            <span>I&rsquo;m interested in independent verification and the Sovereign Badge ($249/year). Optional, and it has no bearing on how your tool is classified.</span>
+          </label>
+
           <button type="submit" class="form-submit">Submit for Listing &rarr;</button>
           <p class="form-note" style="margin-top:12px">We'll verify against primary sources before publishing. You'll receive a confirmation email once your listing is live.</p>
         </form>
@@ -561,6 +574,14 @@
         <div class="form-success" id="form-success">
           <h3>Submission received</h3>
           <p>We'll verify your details against primary sources and add your tool to the Sovereignty Index within 5 business days. You'll receive a confirmation email at the address you provided.</p>
+          <div class="form-next">
+            <div class="form-next-label">Next step, once your listing is verified</div>
+            <h4>The Sovereign Badge</h4>
+            <p>Independent verification of your Canadian data residency and jurisdiction, with a trust mark for your website, proposals and procurement responses. <strong>$249 per year.</strong></p>
+            <p class="form-next-fine">Eligibility depends on what we can verify. Payment has no bearing on Index classification, and a listing never requires a purchase.</p>
+            <a href="#services" class="form-next-link">See what the badge includes &rarr;</a>
+            <a href="https://calendly.com/josh-upperharbour/30min" target="_blank" rel="noopener" class="form-next-link">Book a call &rarr;</a>
+          </div>
         </div>
       </div>
     </div>
