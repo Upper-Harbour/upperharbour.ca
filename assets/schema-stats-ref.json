@@ -1,6 +1,6 @@
 {
   "_note": "Current values in schema blocks. Used by update-schema-stats.js to know what to find-and-replace. Auto-generated — do not edit.",
-  "_updated": "2026-12-19T01:24:41.951Z",
+  "_updated": "2026-12-19T01:48:52.052Z",
   "total": 789,
   "catCount": 41,
   "usCount": 458,
@@ -10,5 +10,5 @@
   "nonExposedPct": 15,
   "exposedPct": 51,
   "nonCanadianPct": 81,
-  "caResExposedPct": 80
+  "caResExposedPct": 81
 }

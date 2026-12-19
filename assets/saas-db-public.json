@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:24:41.811904+00:00",
+  "generated_at": "2026-12-19T01:48:51.908197+00:00",
   "count": 789,
   "fields": [
     "name",
@@ -23,8 +23,8 @@
       "hq": "San Francisco, CA",
       "jurisdiction": "United States",
       "cloudAct": true,
-      "dataResidency": "US/Global regions",
-      "risk": "exposed",
+      "dataResidency": "Canada region available (Montréal; backups in Calgary) on Business+ and Enterprise; US by default",
+      "risk": "review",
       "category": "communication",
       "industries": [
         "technology",
@@ -11218,7 +11218,7 @@
     },
     {
       "name": "Tailscale",
-      "parent": "Tailscale Inc.",
+      "parent": "Tailscale Inc. (Canada); Tailscale US Inc. (Delaware) for accounts from Sept 2024",
       "hq": "Toronto, ON",
       "jurisdiction": "Canada",
       "cloudAct": false,
@@ -11268,7 +11268,7 @@
       "jurisdiction": "Canada",
       "cloudAct": false,
       "dataResidency": "Canada",
-      "risk": "review",
+      "risk": "canadian",
       "category": "ai",
       "industries": [
         "technology",

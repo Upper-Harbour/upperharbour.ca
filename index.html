@@ -250,7 +250,7 @@
         <div class="callout-source">Anton Carniaux, Microsoft France &middot; French Senate testimony, June 2025</div>
       </div>
       <div class="callout-text">
-        <p><strong>Canadian data residency does not equal Canadian data sovereignty.</strong> Data residency is a server configuration. <a href="/resources/data-residency-vs-data-sovereignty-canada" style="color:inherit;border-bottom:1px solid rgba(234,240,244,0.3);text-decoration:none;">Data sovereignty</a> is a legal and corporate structure question. In our dataset, <span class="uh-stat" data-stat="caResExposedPct">80</span>% of tools offering Canadian hosting remain CLOUD Act exposed because their parent companies are US-controlled.</p>
+        <p><strong>Canadian data residency does not equal Canadian data sovereignty.</strong> Data residency is a server configuration. <a href="/resources/data-residency-vs-data-sovereignty-canada" style="color:inherit;border-bottom:1px solid rgba(234,240,244,0.3);text-decoration:none;">Data sovereignty</a> is a legal and corporate structure question. In our dataset, <span class="uh-stat" data-stat="caResExposedPct">81</span>% of tools offering Canadian hosting remain CLOUD Act exposed because their parent companies are US-controlled.</p>
       </div>
     </div>
   </section>
@@ -411,7 +411,7 @@
           </div>
           <div class="score-row">
             <div class="score-badge low">8</div>
-            <div><div class="score-tool">Slack</div><div class="score-detail">US-parented (Salesforce) &middot; Full CLOUD Act exposure &middot; No CA data residency</div></div>
+            <div><div class="score-tool">Slack</div><div class="score-detail">US-parented (Salesforce) &middot; Full CLOUD Act exposure &middot; CA residency on Business+ and Enterprise only</div></div>
           </div>
         </div>
       </div>
@@ -622,7 +622,7 @@
     }
     /* ── Checker database (sample) ── */
     const checkerSampleDB = [
-      {name:"Slack",parent:"Salesforce Inc.",hq:"San Francisco, CA",jurisdiction:"United States",cloudAct:true,dataResidency:"US/Global regions",note:"Acquired by Salesforce (US) in 2021. Formerly Canadian-founded. All data subject to US legal process.",risk:"exposed"},
+      {name:"Slack",parent:"Salesforce Inc.",hq:"San Francisco, CA",jurisdiction:"United States",cloudAct:true,dataResidency:"Canada region (Montréal) on Business+ and Enterprise; US by default",note:"Acquired by Salesforce (US) in 2021. Canadian residency on higher plans does not remove US jurisdiction over the parent.",risk:"review"},
       {name:"Microsoft Teams",parent:"Microsoft Corporation",hq:"Redmond, WA",jurisdiction:"United States",cloudAct:true,dataResidency:"Canada region available",note:"Part of Microsoft 365. Canadian hosting available but US-parent jurisdiction applies.",risk:"review"},
       {name:"Microsoft 365",parent:"Microsoft Corporation",hq:"Redmond, WA",jurisdiction:"United States",cloudAct:true,dataResidency:"Canada region available",note:"Canadian data residency available but parent entity remains subject to US CLOUD Act.",risk:"review"},
       {name:"Google Workspace",parent:"Alphabet Inc.",hq:"Mountain View, CA",jurisdiction:"United States",cloudAct:true,dataResidency:"Canada region available",note:"Canadian data residency available but Alphabet's US incorporation means CLOUD Act exposure persists.",risk:"review"},
