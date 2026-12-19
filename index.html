@@ -28,7 +28,7 @@
   <meta name="twitter:description" content="789 tools mapped to parent jurisdictions, ownership structures, and CLOUD Act exposure. The most comprehensive jurisdictional dataset for Canadian technology sovereignty." />
   <meta name="twitter:image" content="https://www.upperharbour.ca/assets/og-image.png" />
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"Organization","name":"Upper Harbour","url":"https://www.upperharbour.ca","description":"Technology sovereignty intelligence for Canadian organizations. Mapping who controls the infrastructure Canada depends on.","founder":{"@type":"Person","name":"Joshua van Es","url":"https://joshuavanes.ca","sameAs":["https://www.linkedin.com/in/joshuavanes","https://x.com/Joshuavanes","https://muckrack.com/joshua-van-es-1","https://www.crunchbase.com/person/joshua-van-es","https://www.theglobeandmail.com/business/commentary/article-digital-sovereignty-data-tech/","https://thelogic.co/news/canada-tech-sovereignty-buy-canadian/","https://macleans.ca/technology-3/canada-needs-homegrown-ai-infrastructure/","https://opencanada.org/canadas-sovereign-ai-compute-gap-why-were-still-treating-a-strategic-asset-as-a-service/","https://betakit.com/author/joshua-van-es/","https://policyoptions.irpp.org/authors/joshua-van-es/","https://policyoptions.irpp.org/2026/04/canada-digital-sovereignty-software-risk/","https://www.researchgate.net/profile/Josh-Van-Es","https://www.landscapesofinjustice.com/students-josh-van-es/","https://www.wikidata.org/wiki/Q139991937"]},"award":"BetaKit Most Ambitious 2026 — The Sovereign Stack","sameAs":["https://www.linkedin.com/company/upper-harbour/","https://www.crunchbase.com/organization/upper-harbour","https://joshuavanes.ca","https://policyoptions.irpp.org/2026/04/canada-digital-sovereignty-software-risk/","https://policyoptions.irpp.org/authors/joshua-van-es/","https://betakit.com/author/joshua-van-es/","https://mostambitious.betakit.com/2026/upper-harbour/","https://www.wikidata.org/wiki/Q140247444"]}
+  {"@context":"https://schema.org","@type":"Organization","name":"Upper Harbour","url":"https://www.upperharbour.ca","description":"Upper Harbour researches who owns the software Canadian organizations use and where those companies store customer data. Mapping who controls the infrastructure Canada depends on.","founder":{"@type":"Person","name":"Joshua van Es","url":"https://joshuavanes.ca","sameAs":["https://www.linkedin.com/in/joshuavanes","https://x.com/Joshuavanes","https://muckrack.com/joshua-van-es-1","https://www.crunchbase.com/person/joshua-van-es","https://www.theglobeandmail.com/business/commentary/article-digital-sovereignty-data-tech/","https://thelogic.co/news/canada-tech-sovereignty-buy-canadian/","https://macleans.ca/technology-3/canada-needs-homegrown-ai-infrastructure/","https://opencanada.org/canadas-sovereign-ai-compute-gap-why-were-still-treating-a-strategic-asset-as-a-service/","https://betakit.com/author/joshua-van-es/","https://policyoptions.irpp.org/authors/joshua-van-es/","https://policyoptions.irpp.org/2026/04/canada-digital-sovereignty-software-risk/","https://www.researchgate.net/profile/Josh-Van-Es","https://www.landscapesofinjustice.com/students-josh-van-es/","https://www.wikidata.org/wiki/Q139991937"]},"award":"BetaKit Most Ambitious 2026 — The Sovereign Stack","sameAs":["https://www.linkedin.com/company/upper-harbour/","https://www.crunchbase.com/organization/upper-harbour","https://joshuavanes.ca","https://policyoptions.irpp.org/2026/04/canada-digital-sovereignty-software-risk/","https://policyoptions.irpp.org/authors/joshua-van-es/","https://betakit.com/author/joshua-van-es/","https://mostambitious.betakit.com/2026/upper-harbour/","https://www.wikidata.org/wiki/Q140247444"]}
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -191,6 +191,37 @@
       .cta{padding:64px 20px}
       .method-footer{flex-direction:column;align-items:flex-start}
     }
+
+    /* ── Home: Index search as the centrepiece ── */
+    .home-hero-inner{max-width:760px;margin:0 auto;text-align:center}
+    .home-hero .hero-award{margin-left:auto;margin-right:auto}
+    .home-h1{max-width:none}
+    .home-sub{max-width:600px;margin-left:auto;margin-right:auto}
+    .home-search{max-width:640px;margin:36px auto 0;text-align:left}
+    .home-search-label{display:block;font-size:12px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:var(--slate);margin-bottom:10px}
+    .home-search-input{font-size:19px;padding:20px 22px;border-radius:8px}
+    .home-search-meta{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin-top:12px}
+    .home-search-meta a,.home-example-links a,.home-card-links a,.home-more a,.home-more-results a,.home-reason a{color:var(--teal);text-decoration:none}
+    .home-search-meta a:hover,.home-example-links a:hover,.home-card-links a:hover,.home-more a:hover{text-decoration:underline}
+    .home-results{max-width:640px;margin:28px auto 0;text-align:left;min-height:200px}
+    .home-example{border-left:3px solid var(--teal);padding:4px 0 4px 20px}
+    .home-example-label{font-size:11px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+    .home-example p{font-size:16px;line-height:1.65;color:var(--slate);margin-bottom:10px}
+    .home-example-links{display:flex;gap:24px;flex-wrap:wrap;font-size:14px !important;margin-top:14px}
+    .home-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:4px 0 14px}
+    .home-facts span{display:block;font-size:11px;letter-spacing:0.06em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+    .home-facts strong{font-size:14px;font-weight:600;color:var(--ice);line-height:1.4}
+    .home-reason{font-size:13px;color:var(--slate);line-height:1.6;margin:0 0 10px}
+    .home-card-links{font-size:13px;margin:0}
+    .home-more-results{font-size:13px;margin-top:14px}
+    .home-research-grid{grid-template-columns:1fr !important;max-width:760px}
+    .home-more{font-size:14px;margin-top:20px}
+    .home-review{padding:72px 0;border-top:1px solid var(--border)}
+    .home-review .section-body{max-width:620px;margin-bottom:28px}
+    .checker-badge.badge-exposed{background:rgba(239,68,68,0.12);color:#F87171;border:1px solid rgba(239,68,68,0.3)}
+    .checker-badge.badge-canadian{background:rgba(16,185,129,0.12);color:#34D399;border:1px solid rgba(16,185,129,0.3)}
+    .checker-badge.badge-non_exposed{background:rgba(60,184,176,0.12);color:var(--teal);border:1px solid rgba(60,184,176,0.3)}
+    @media (max-width:640px){.home-facts{grid-template-columns:1fr;gap:10px}.home-search-input{font-size:17px;padding:16px 18px}}
   </style>
 </head>
 <body>
@@ -220,29 +251,32 @@
     <a href="/research">Research</a><a href="/tools">Sovereignty Index</a><a href="/signals">Signals</a><a href="/resources">Compliance</a><a href="/harbourscan" class="mobile-cta">Map Your Stack</a>
   </div>
 
-  <!-- ═══════════════ HERO ═══════════════ -->
-  <section class="hero">
+  <!-- ═══════════════ HERO: INDEX SEARCH ═══════════════ -->
+  <section class="hero home-hero">
     <div class="hero-bg"></div>
-    <div class="hero-inner">
-      <div class="hero-eyebrow">Canadian Technology Sovereignty Intelligence</div>
+    <div class="hero-inner home-hero-inner">
       <a class="hero-award" href="https://mostambitious.betakit.com/2026/upper-harbour/" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15a6 6 0 100-12 6 6 0 000 12z"/><path stroke-linecap="round" stroke-linejoin="round" d="M8.5 14.5L7 22l5-3 5 3-1.5-7.5"/></svg>One of Canada&rsquo;s Most Ambitious Companies &middot; BetaKit 2026</a>
-      <h1 class="hero-h1">We mapped Canada&rsquo;s <em>technology dependency.</em></h1>
-      <p class="hero-sub">Canadian organizations rely on software controlled by foreign companies, governed by foreign laws, and subject to foreign data access regimes. Upper Harbour maps every layer of the stack &mdash; from infrastructure to the applications your team uses every day.</p>
-      <p class="hero-connector">Powered by the <a href="/research/canadian-technology-sovereignty-index">Canadian Technology Sovereignty Index</a> &mdash; <span class="uh-stat" data-stat="totalTools">789</span> tools mapped to parent jurisdictions, ownership structures, and CLOUD Act exposure.</p>
-      <div class="hero-stats">
-        <div class="h-stat"><div class="h-stat-num teal" data-target="789" data-stat="totalTools">0</div><div class="h-stat-label">Tools mapped</div></div>
-        <div class="h-stat"><div class="h-stat-num red" data-target="82" data-suffix="%" data-stat="foreignPct">0%</div><div class="h-stat-label">Under foreign<br/>jurisdiction</div></div>
-        <div class="h-stat"><div class="h-stat-num gold" data-target="88" data-suffix="%" data-stat="caResExposedPct">0%</div><div class="h-stat-label">CA-resident tools still<br/>CLOUD Act exposed</div></div>
-        <div class="h-stat"><div class="h-stat-num teal" data-target="18" data-suffix="%" data-stat="canadianPct">0%</div><div class="h-stat-label">Truly Canadian-owned<br/>&amp; operated</div></div>
+      <h1 class="hero-h1 home-h1">Who owns the software you use?</h1>
+      <p class="hero-sub home-sub">Look up a product to see who ultimately owns it, where that company is incorporated and whether it offers Canadian data storage.</p>
+
+      <div class="home-search">
+        <label class="home-search-label" for="homeSearch">Search by product or company</label>
+        <input type="text" class="checker-input home-search-input" id="homeSearch" placeholder="Slack, Microsoft 365, Clio&hellip;" autocomplete="off" spellcheck="false" />
+        <div class="home-search-meta"><span><span class="uh-stat" data-stat="totalTools">789</span> products in the Canadian Technology Sovereignty Index</span><a href="/harbourscan">Check several products at once &rarr;</a></div>
       </div>
-      <div class="hero-actions">
-        <a href="/harbourscan" class="btn-primary">Check your stack &mdash; free &rarr;</a>
-        <a href="/research" class="btn-ghost">Explore the Research</a>
+
+      <div id="homeResults" class="home-results" aria-live="polite">
+        <div class="home-example">
+          <div class="home-example-label">An example</div>
+          <p>Slack gives some customers the option of storing messages and files in Montr&eacute;al, with backups in Calgary. Its parent company, Salesforce, is incorporated in Delaware.</p>
+          <p>If you were buying Slack for a Canadian hospital, you&rsquo;d probably want to know both.</p>
+          <p class="home-example-links"><a href="/tools/slack">Read the Slack analysis &rarr;</a><a href="/methodology">How we classify products &rarr;</a></p>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- ═══════════════ MICROSOFT QUOTE ═══════════════ -->
+  <!-- ═══════════════ WHY OWNERSHIP MATTERS ═══════════════ -->
   <section class="callout-section">
     <div class="callout-inner reveal">
       <div class="callout-quote">
@@ -250,201 +284,8 @@
         <div class="callout-source">Anton Carniaux, Microsoft France &middot; French Senate testimony, June 2025</div>
       </div>
       <div class="callout-text">
-        <p><strong>Canadian data residency does not equal Canadian data sovereignty.</strong> Data residency is a server configuration. <a href="/resources/data-residency-vs-data-sovereignty-canada" style="color:inherit;border-bottom:1px solid rgba(234,240,244,0.3);text-decoration:none;">Data sovereignty</a> is a legal and corporate structure question. In our dataset, <span class="uh-stat" data-stat="caResExposedPct">81</span>% of tools offering Canadian hosting remain CLOUD Act exposed because their parent companies are US-controlled.</p>
+        <p>A Canadian data centre tells you where records are kept. It does not tell you whose law governs the company that keeps them. In the Index, <span class="uh-stat" data-stat="caResExposedPct">81</span>% of foreign-owned products that offer Canadian storage remain subject to the US CLOUD Act through their parent. <a href="/resources/data-residency-vs-data-sovereignty-canada" style="color:inherit;border-bottom:1px solid rgba(234,240,244,0.3);text-decoration:none;">Residency and sovereignty, explained &rarr;</a></p>
       </div>
-    </div>
-  </section>
-
-  <!-- ═══════════════ CHECKER (moved up for engagement) ═══════════════ -->
-
-  <!-- ═══════════════ SOVEREIGNTY STACK TEASER ═══════════════ -->
-  <section style="padding:48px 0 64px;border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
-    <div style="max-width:1120px;margin:0 auto;padding:0 52px;">
-      <div class="section-label reveal">The Sovereignty Stack</div>
-      <h2 class="section-title reveal">Where sovereignty risk <em>actually sits.</em></h2>
-
-      <div class="stack-teaser-grid reveal" style="display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;margin-top:32px;">
-
-        <!-- Left: unmistakable stack diagram with annotation -->
-        <div style="font-family:var(--mono);max-width:480px;position:relative;">
-          <!-- Stack frame -->
-          <div style="margin-right:60px;">
-            <!-- SaaS layer -->
-            <div style="padding:20px 24px;background:rgba(224,96,80,0.05);position:relative;">
-              <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:6px;">
-                <span style="font-size:10px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--red);">Applications (SaaS)</span>
-                <span style="font-family:var(--mono);font-size:9px;color:var(--red);letter-spacing:0.5px;">&#x2718; NO POLICY</span>
-              </div>
-              <div style="font-family:var(--body);font-size:13px;color:var(--ice);margin-bottom:4px;">Slack &middot; Salesforce &middot; Microsoft 365 &middot; Zoom &middot; Workday &middot; Jira</div>
-              <div style="font-size:10px;color:var(--muted);">82% under foreign jurisdiction</div>
-              <!-- Line to bracket -->
-              <div style="position:absolute;right:-60px;top:50%;width:52px;height:1px;background:rgba(234,240,244,0.12);"></div>
-              <div style="position:absolute;right:-64px;top:50%;width:5px;height:5px;border-radius:50%;background:rgba(234,240,244,0.2);transform:translate(50%,-50%);"></div>
-            </div>
-            <div style="background:var(--bg);padding:6px 0;text-align:center;border-top:1px solid rgba(234,240,244,0.06);border-bottom:1px solid rgba(234,240,244,0.06);"><span style="font-size:10px;color:rgba(234,240,244,0.25);letter-spacing:3px;">&#x25B2;&#x25BC;</span></div>
-            <!-- PaaS layer -->
-            <div style="padding:14px 24px;background:rgba(201,168,76,0.03);display:flex;align-items:center;justify-content:space-between;position:relative;">
-              <span style="font-size:10px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--gold);">Platforms</span>
-              <span style="font-family:var(--mono);font-size:9px;color:var(--gold);letter-spacing:0.5px;">~ PARTIAL</span>
-              <div style="position:absolute;right:-60px;top:50%;width:52px;height:1px;background:rgba(234,240,244,0.12);"></div>
-              <div style="position:absolute;right:-64px;top:50%;width:5px;height:5px;border-radius:50%;background:rgba(234,240,244,0.2);transform:translate(50%,-50%);"></div>
-            </div>
-            <div style="background:var(--bg);padding:6px 0;text-align:center;border-top:1px solid rgba(234,240,244,0.06);border-bottom:1px solid rgba(234,240,244,0.06);"><span style="font-size:10px;color:rgba(234,240,244,0.25);letter-spacing:3px;">&#x25B2;&#x25BC;</span></div>
-            <!-- IaaS layer -->
-            <div style="padding:14px 24px;background:rgba(60,184,176,0.03);display:flex;align-items:center;justify-content:space-between;position:relative;">
-              <span style="font-size:10px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--teal);">Infrastructure</span>
-              <span style="font-family:var(--mono);font-size:9px;color:var(--teal);letter-spacing:0.5px;">&#x2714; RFI ACTIVE</span>
-              <div style="position:absolute;right:-60px;top:50%;width:52px;height:1px;background:rgba(234,240,244,0.12);"></div>
-              <div style="position:absolute;right:-64px;top:50%;width:5px;height:5px;border-radius:50%;background:rgba(234,240,244,0.2);transform:translate(50%,-50%);"></div>
-            </div>
-            <div style="background:var(--bg);padding:6px 0;text-align:center;border-top:1px solid rgba(234,240,244,0.06);border-bottom:1px solid rgba(234,240,244,0.06);"><span style="font-size:10px;color:rgba(234,240,244,0.25);letter-spacing:3px;">&#x25B2;&#x25BC;</span></div>
-            <!-- Hardware layer -->
-            <div style="padding:14px 24px;background:rgba(60,184,176,0.04);display:flex;align-items:center;justify-content:space-between;position:relative;">
-              <span style="font-size:10px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--teal);">Hardware &amp; Data Centres</span>
-              <span style="font-family:var(--mono);font-size:9px;color:var(--teal);letter-spacing:0.5px;">&#x2714; $2B INVESTED</span>
-              <div style="position:absolute;right:-60px;top:50%;width:52px;height:1px;background:rgba(234,240,244,0.12);"></div>
-              <div style="position:absolute;right:-64px;top:50%;width:5px;height:5px;border-radius:50%;background:rgba(234,240,244,0.2);transform:translate(50%,-50%);"></div>
-            </div>
-          </div>
-          <!-- Vertical bracket line -->
-          <div style="position:absolute;right:-8px;top:30px;bottom:18px;width:1px;background:rgba(234,240,244,0.12);"></div>
-          <!-- Annotation label -->
-          <div style="position:absolute;right:-12px;top:50%;transform:rotate(-90deg) translateX(50%);transform-origin:right center;white-space:nowrap;font-size:8px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);opacity:0.6;">Independent jurisdiction risk at every layer</div>
-        </div>
-
-        <!-- Right: text + CTA -->
-        <div>
-          <p style="font-size:16px;color:var(--slate);line-height:1.75;margin-bottom:24px;">Sovereignty debates focus on infrastructure. But the legal jurisdiction governing your data often sits one layer up &mdash; in the software your organization uses every day.</p>
-          <a href="/research/sovereignty-stack" style="font-size:13px;font-weight:700;color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3);transition:border-color 0.2s;">Explore the Sovereignty Stack &rarr;</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="checker" id="check">
-    <div class="checker-inner reveal">
-      <div class="section-label">Sovereignty Check</div>
-      <h2 class="checker-title">Is your SaaS tool under <em>foreign jurisdiction?</em></h2>
-      <p class="checker-sub">Type a tool your organization uses. We&rsquo;ll show you the parent company, jurisdiction, and CLOUD Act status.</p>
-      <div class="checker-input-wrap"><input type="text" class="checker-input" id="checkerInput" placeholder="Try Slack, Notion, Zoom, Shopify&hellip;" autocomplete="off" /></div>
-      <p style="font-size:11px;color:var(--muted);margin-top:12px;opacity:0.7">This checker uses a 20-tool sample only. The full database covers <span class="uh-stat" data-stat="totalTools">789</span> tools. <a href="/tools" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.2)">Search the full Sovereignty Index</a> &middot; <a href="/harbourscan" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.2)">Run a full HarbourScan</a></p>
-      <div id="checkerResults"></div>
-    </div>
-  </section>
-
-  <!-- ═══════════════ METHODOLOGY ═══════════════ -->
-  <section class="method-section">
-    <div class="container">
-      <div class="section-label reveal">Methodology</div>
-      <h2 class="section-title reveal">How we classify <em>technology sovereignty.</em></h2>
-      <p class="section-body reveal">Our methodology is open, transparent, and designed to be cited. Every classification is traceable to public corporate filings, ownership records, and legal structures.</p>
-      <div class="method-grid">
-        <div class="method-card reveal">
-          <div class="method-num">01 &mdash; Entity</div>
-          <div class="method-title">Trace ownership to the parent</div>
-          <div class="method-desc">For each tool, we identify the ultimate parent entity through subsidiaries, holding companies, and corporate structures &mdash; and determine its jurisdiction of incorporation.</div>
-        </div>
-        <div class="method-card reveal">
-          <div class="method-num">02 &mdash; Jurisdiction</div>
-          <div class="method-title">Determine legal authority</div>
-          <div class="method-desc">We assess which country&rsquo;s laws govern the entity that controls the data. A Canadian subsidiary of a US parent remains subject to US law, including the CLOUD Act.</div>
-        </div>
-        <div class="method-card reveal">
-          <div class="method-num">03 &mdash; Exposure</div>
-          <div class="method-title">Assess compelled disclosure risk</div>
-          <div class="method-desc">We evaluate CLOUD Act exposure (US), Investigatory Powers Act (UK), and Assistance and Access Act (AU) &mdash; three regimes with extraterritorial compelled-assistance powers that can reach data stored in Canada.</div>
-        </div>
-        <div class="method-card reveal">
-          <div class="method-num">04 &mdash; Residency</div>
-          <div class="method-title">Map data residency options</div>
-          <div class="method-desc">We document whether Canadian data residency is available, default or opt-in, and whether it provides meaningful protection given the provider&rsquo;s jurisdictional status.</div>
-        </div>
-        <div class="method-card reveal">
-          <div class="method-num">05 &mdash; Control</div>
-          <div class="method-title">Classify Canadian control</div>
-          <div class="method-desc">Canadian-controlled means Canadian-incorporated, majority Canadian-owned, and no corporate chain creating foreign jurisdictional exposure. Not just a Canadian mailing address.</div>
-        </div>
-        <div class="method-card reveal">
-          <div class="method-num">06 &mdash; Score</div>
-          <div class="method-title">Assign a Sovereignty Score</div>
-          <div class="method-desc">Each tool receives a composite score reflecting jurisdiction, ownership structure, compelled disclosure status, data residency, and availability of Canadian-controlled alternatives.</div>
-        </div>
-      </div>
-      <div class="method-footer reveal">
-        <div class="method-footer-text" style="display:flex;flex-direction:column;gap:6px">
-          <span style="font-size:13px;color:var(--muted);font-family:var(--mono);font-weight:600;letter-spacing:0.1em;text-transform:uppercase;font-size:10px;margin-bottom:4px">Four Classification Tiers</span>
-          <span style="font-size:14px"><strong style="color:var(--red)">Exposed</strong> <span style="color:var(--muted)">&mdash; US-parented, CLOUD Act applies</span></span>
-          <span style="font-size:14px"><strong style="color:var(--gold)">Review</strong> <span style="color:var(--muted)">&mdash; Complex jurisdiction or compelled disclosure</span></span>
-          <span style="font-size:14px"><strong style="color:var(--slate)">Non-Exposed</strong> <span style="color:var(--muted)">&mdash; Foreign, no compelled disclosure</span></span>
-          <span style="font-size:14px"><strong style="color:var(--teal)">Canadian</strong> <span style="color:var(--muted)">&mdash; Canadian-incorporated, no foreign exposure</span></span>
-        </div>
-        <a href="/methodology">Full methodology &rarr;</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════════════ SOVEREIGNTY SCORE ═══════════════ -->
-  <section class="score-section">
-    <div class="container">
-      <div class="section-label reveal">The Sovereignty Score</div>
-      <h2 class="section-title reveal">A single, citable number for <em>every tool</em> in the Canadian stack.</h2>
-      <div class="score-grid">
-        <div class="score-text reveal">
-          <h3>Designed for procurement decisions, compliance audits, and policy analysis.</h3>
-          <p>The Upper Harbour Sovereignty Score rates tools on a 0&ndash;100 scale based on jurisdiction, ownership, compelled disclosure exposure, data residency, and compliance documentation.</p>
-          <p>We&rsquo;re building toward a standard that procurement officers can cite in RFPs, compliance teams can reference in TIAs, and policymakers can use to measure Canada&rsquo;s technology dependency at scale.</p>
-          <a href="/methodology" class="learn">How the score works &rarr;</a>
-        </div>
-        <div class="score-demo reveal">
-          <div class="score-demo-header"><span>Sovereignty Score &mdash; Sample</span></div>
-          <div class="score-row">
-            <div class="score-badge high">92</div>
-            <div><div class="score-tool">Clio</div><div class="score-detail">Canadian-owned &middot; Canadian-operated &middot; No compelled disclosure exposure</div></div>
-          </div>
-          <div class="score-row">
-            <div class="score-badge mid">44</div>
-            <div><div class="score-tool">Shopify</div><div class="score-detail">Canadian-founded &middot; US-listed &middot; Partial exposure via infrastructure dependencies</div></div>
-          </div>
-          <div class="score-row">
-            <div class="score-badge low">12</div>
-            <div><div class="score-tool">Microsoft 365</div><div class="score-detail">US-parented &middot; Full CLOUD Act exposure &middot; CA residency does not change jurisdiction</div></div>
-          </div>
-          <div class="score-row">
-            <div class="score-badge low">8</div>
-            <div><div class="score-tool">Slack</div><div class="score-detail">US-parented (Salesforce) &middot; Full CLOUD Act exposure &middot; CA residency on Business+ and Enterprise only</div></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════════════ HOW IT WORKS (3 TIERS) ═══════════════ -->
-  <section class="how">
-    <div class="container">
-      <div class="section-label reveal">What You Can Do</div>
-      <h2 class="section-title reveal">From exposure mapping to <em>compliance documentation.</em></h2>
-      <p class="section-body reveal">Our research identifies the problem. Our tools help you act on it.</p>
-      <div class="flow">
-        <div class="flow-step reveal">
-          <div class="flow-num">01 &mdash; Scan</div>
-          <div class="flow-title">See where you stand</div>
-          <div class="flow-body">Run <a href="/harbourscan">HarbourScan</a> to see your organization&rsquo;s jurisdictional exposure. Which tools are under foreign jurisdiction? Where are your compliance gaps? What Canadian alternatives exist? Free, browser-based, 10 minutes.</div>
-          <div class="flow-price">Free</div>
-        </div>
-        <div class="flow-step reveal">
-          <div class="flow-num">02 &mdash; Document</div>
-          <div class="flow-title">Meet your legal obligations</div>
-          <div class="flow-body">Canadian organizations are required under Quebec&rsquo;s Law 25 to complete Transfer Impact Assessments. BC&rsquo;s FIPPA requires Privacy Impact Assessments. Our compliance reports are pre-built with jurisdictional data from 789 mapped tools. Immediate PDF delivery.</div>
-          <div class="flow-price">From $99</div>
-        </div>
-        <div class="flow-step reveal">
-          <div class="flow-num">03 &mdash; Consult</div>
-          <div class="flow-title">When you need more than a report</div>
-          <div class="flow-body">Full sovereignty assessments, remediation roadmaps, vendor migration strategy, board-ready documentation, and ongoing monitoring. We scope it based on your scan results and your regulatory obligations.</div>
-          <div class="flow-price">Custom</div>
-        </div>
-      </div>
-      <div class="flow-connector reveal"><a href="/harbourscan" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3)">Start with a free scan &rarr;</a></div>
     </div>
   </section>
 
@@ -452,50 +293,23 @@
   <section class="research">
     <div class="container">
       <div class="section-label reveal">Research</div>
-      <h2 class="section-title reveal">The data is public. The findings are <em>free.</em></h2>
-      <p class="section-body reveal">Our research is designed to be cited, shared, and built upon. We believe transparency strengthens the entire ecosystem.</p>
-      <div class="research-grid">
-        <a href="/research/canadian-technology-sovereignty-index" class="research-card reveal" style="border-left:3px solid var(--teal);background:var(--surface-2)">
-          <div class="research-card-label">Flagship &middot; <span class="uh-stat" data-stat="totalTools">789</span> Tools</div>
-          <h3 style="font-size:22px">Canadian Technology Sovereignty Index</h3>
-          <p>The most comprehensive mapping of SaaS and cloud infrastructure tools used by Canadian organizations to their parent jurisdictions, ownership structures, and CLOUD Act status.</p>
-        </a>
-        <a href="/research/provincial-exposure-index" class="research-card reveal">
-          <div class="research-card-label">Provincial Analysis</div>
-          <h3>Provincial Exposure Index</h3>
-          <p>Province-by-province analysis of regulatory frameworks, enforcement posture, and the gap between legislative requirements and organizational compliance.</p>
-        </a>
-        <a href="/research/sovereignty-policy-scorecard" class="research-card reveal">
-          <div class="research-card-label">Policy</div>
-          <h3>Sovereignty Policy Scorecard</h3>
-          <p>Evaluating federal and provincial policy decisions against sovereignty outcomes &mdash; which policies strengthen Canadian control, and which leave gaps.</p>
-        </a>
-        <a href="/research/government-saas-audit" class="research-card reveal">
+      <div class="research-grid home-research-grid">
+        <a href="/research/government-saas-audit" class="research-card reveal" style="border-left:3px solid var(--teal);background:var(--surface-2)">
           <div class="research-card-label">Government</div>
-          <h3>Government SaaS Audit</h3>
-          <p>Mapping the technology procurement decisions of federal and provincial governments &mdash; and the jurisdictional exposure those decisions create.</p>
-        </a>
-        <a href="/research/cloud-infrastructure-sovereignty" class="research-card reveal">
-          <div class="research-card-label">Infrastructure &middot; New</div>
-          <h3>Cloud Infrastructure Sovereignty</h3>
-          <p>Your SaaS runs on infrastructure. We mapped 25 cloud providers &mdash; 7 Canadian sovereign alternatives exist. Most organizations never assess this layer.</p>
+          <h3 style="font-size:22px">Which software does the Canadian government use?</h3>
+          <p>We went through federal and provincial procurement records to identify the software governments buy and the companies behind it.</p>
         </a>
       </div>
+      <p class="home-more reveal"><a href="/research">All research &rarr;</a></p>
     </div>
   </section>
 
-  <!-- ═══════════════ COMPLIANCE OBLIGATION ═══════════════ -->
-  <section class="proof">
+  <!-- ═══════════════ REVIEW INVITATION ═══════════════ -->
+  <section class="home-review">
     <div class="container">
-      <div class="section-label reveal">The Compliance Obligation</div>
-      <h2 class="section-title reveal">The documentation requirement <em>is already law.</em></h2>
-      <div class="proof-grid">
-        <div class="proof-card reveal"><div class="proof-src">Law 25 (Quebec)</div><div class="proof-quote">Transfer Impact Assessment required for every cross-border SaaS tool processing personal information of Quebec residents. In effect since September 2023.</div></div>
-        <div class="proof-card reveal"><div class="proof-src">PIPEDA (Federal)</div><div class="proof-quote">Organizations are accountable for personal information transferred to third parties for processing, including cross-border transfers. The CPPA would make TIAs mandatory federally.</div></div>
-        <div class="proof-card reveal"><div class="proof-src">Government Procurement</div><div class="proof-quote">Federal and provincial RFPs increasingly require documented data sovereignty positioning and SaaS compliance evidence. The Government of Canada&rsquo;s Digital Sovereignty Framework identifies foreign technology dependencies as strategic risk.</div></div>
-      </div>
-      <p class="reveal" style="font-size:15px;color:var(--ice);font-weight:600;margin-top:32px;line-height:1.7;max-width:680px;">Organizations increasingly discover this gap only when a regulator, partner, or procurement review demands documentation &mdash; and they don&rsquo;t have it.</p>
-      <p class="reveal" style="font-size:13px;color:var(--slate);margin-top:16px;line-height:1.7;max-width:680px;">A 2026 Kiteworks survey of Canadian security and compliance professionals found that 23% had already experienced a data sovereignty incident, 56% reported a shortage of compliance expertise, and more than half said their customers now ask about sovereignty practices. <span style="color:var(--muted);">(Kiteworks, 2026 Data Sovereignty Report)</span></p>
+      <h2 class="section-title reveal">Have a list you&rsquo;d like us to review?</h2>
+      <p class="section-body reveal">Send us the products you use. We&rsquo;ll identify the questions worth taking back to your suppliers and explain which ones we&rsquo;d raise first.</p>
+      <p class="reveal"><a href="/pricing" class="btn-primary">See what the review includes &rarr;</a></p>
     </div>
   </section>
 
@@ -509,59 +323,13 @@
     </div>
   </section>
 
-  <!-- ═══════════════ CASE STUDY ═══════════════ -->
-  <section class="case-study">
-    <a href="/research/athena-collective-law-25-compliance" style="text-decoration:none;display:block;background:var(--surface);border:1px solid var(--border-md);border-left:3px solid var(--gold);border-radius:0 10px 10px 0;padding:36px 40px;transition:border-color 0.3s,transform 0.2s;" onmouseover="this.style.borderColor='rgba(201,168,76,0.4)';this.style.transform='translateY(-1px)'" onmouseout="this.style.borderColor='var(--border-md)';this.style.borderLeftColor='var(--gold)';this.style.transform='none'">
-      <div style="display:flex;gap:24px;align-items:flex-start;">
-        <img src="/assets/mikayla-stewart.jpeg" alt="Mikayla Stewart" style="width:56px;height:56px;border-radius:50%;object-fit:cover;flex-shrink:0;border:2px solid var(--border-md);" />
-        <div>
-          <p style="font-family:var(--display);font-size:17px;font-style:italic;color:var(--ice);line-height:1.6;margin-bottom:14px;">&ldquo;We were quoted $20,000+ from a privacy consultant. The sovereignty audit gave us everything &mdash; the jurisdictional map, the TIAs, the full compliance record &mdash; for a fraction of the cost.&rdquo;</p>
-          <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;">
-            <div>
-              <span style="font-size:13px;font-weight:600;color:var(--slate);">Mikayla Stewart, Co-Founder</span>
-              <span style="font-size:13px;color:var(--muted);"> &middot; Athena Collective</span>
-            </div>
-            <span style="font-family:var(--mono);font-size:11px;font-weight:600;color:var(--gold);display:inline-flex;align-items:center;gap:4px;">Read case study &rarr;</span>
-          </div>
-        </div>
-      </div>
-    </a>
-  </section>
-
-  <!-- ═══════════════ CTA ═══════════════ -->
-  <section class="cta" id="cta">
-    <div class="cta-eyebrow">Get Started</div>
-    <h2 class="cta-title">Know your exposure <em>before someone asks.</em></h2>
-    <p class="cta-sub">Run a free HarbourScan to map your jurisdictional exposure in minutes. Need compliance documentation? Get in touch.</p>
-    <div style="display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-bottom:24px">
-      <a href="/harbourscan" class="cta-btn">Map Your Stack &mdash; free &rarr;</a>
-      <a href="/cdn-cgi/l/email-protection#fa90958992ba8f8a8a9f88929b8898958f88d4999b" target="_blank" class="cta-btn cta-btn-gold">Get in touch</a>
-    </div>
-    <p class="cta-or">Or send us a message.</p>
-    <div class="cta-form">
-      <div id="ctaFormWrap">
-        <form action="https://formspree.io/f/mgolzdwe" method="POST" onsubmit="handleCta(event)">
-          <div class="cta-form-row">
-            <input type="text" name="name" class="cta-field" placeholder="Name" required />
-            <input type="email" name="email" class="cta-field" placeholder="Email" required />
-          </div>
-          <textarea name="message" class="cta-field" placeholder="How can we help?" rows="3" style="resize:vertical;font-family:var(--body);"></textarea>
-          <input type="hidden" name="page" value="homepage" />
-          <button type="submit" class="cta-btn" style="width:100%">Send →</button>
-        </form>
-      </div>
-      <div id="ctaSuccess" style="display:none;padding:24px;background:rgba(60,184,176,0.08);border:1px solid rgba(60,184,176,0.3);border-radius:6px">
-        <p style="font-size:15px;color:var(--teal);font-weight:600">Thank you. We&rsquo;ll be in touch within 24 hours.</p>
-      </div>
-    </div>
-  </section>
 
   <!-- ═══════════════ FOOTER ═══════════════ -->
   <footer>
     <div class="footer-inner">
       <div>
         <div class="footer-logo"><svg width="22" height="22" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="hg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1C4F5E"/><stop offset="100%" stop-color="#32A8A4"/></linearGradient></defs><path d="M 0,0 L 80,0 L 80,54 Q 80,80 54,80 L 26,80 Q 0,80 0,54 Z M 20,0 L 60,0 L 60,48 Q 60,64 40,64 Q 20,64 20,48 Z" fill="#EAF0F4" fill-rule="evenodd"/><path d="M 20,17 L 33,28 L 60,10 L 60,48 Q 60,64 40,64 Q 20,64 20,48 Z" fill="url(#hg2)"/></svg><span style="display:inline-flex;align-items:baseline;gap:0"><span style="font-size:14px;font-weight:400;color:var(--slate);font-family:var(--body)">Upper</span><span style="font-size:14px;font-weight:800;color:var(--ice);letter-spacing:-0.5px;margin-left:4px;font-family:var(--body)">Harbour</span></span></div>
-        <p class="footer-desc">Technology sovereignty intelligence for Canadian organizations.</p>
+        <p class="footer-desc">Upper Harbour researches who owns the software Canadian organizations use and where those companies store customer data.</p>
       </div>
       <div>
         <div class="footer-col-title">Platform</div>
@@ -595,76 +363,65 @@
 
   <script src="/assets/uh-stats.js"></script>
   <script>
-    async function handleCta(e) {
-      e.preventDefault();
-      const form = e.target, data = new FormData(form);
-      try {
-        const res = await fetch(form.action, { method: 'POST', body: data, headers: { 'Accept': 'application/json' } });
-        if (res.ok) { document.getElementById('ctaFormWrap').style.display = 'none'; document.getElementById('ctaSuccess').style.display = 'block'; }
-        else { alert('Something went wrong. Please email josh@upperharbour.ca directly.'); }
-      } catch(err) { alert('Something went wrong. Please email josh@upperharbour.ca directly.'); }
-    }
     document.querySelectorAll('.reveal').forEach(el => {
       new IntersectionObserver(entries => { entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); }); }, { threshold: 0.1 }).observe(el);
     });
-    function animateCounters() {
-      document.querySelectorAll('[data-target]').forEach(el => {
-        const target = parseInt(el.dataset.target), suffix = el.dataset.suffix || '', duration = 1800, start = performance.now();
-        function update(now) { const p = Math.min((now - start) / duration, 1), eased = 1 - Math.pow(1 - p, 3); el.textContent = Math.round(target * eased) + suffix; if (p < 1) requestAnimationFrame(update); }
-        requestAnimationFrame(update);
-      });
-    }
-    const statsEl = document.querySelector('.hero-stats');
-    if (statsEl) {
-      let animated = false;
-      new IntersectionObserver(entries => { entries.forEach(e => { if (e.isIntersecting && !animated) { animated = true; animateCounters(); } }); }, { threshold: 0.15 }).observe(statsEl);
-      setTimeout(() => { if (!animated) { animated = true; animateCounters(); } }, 800);
-    }
-    /* ── Checker database (sample) ── */
-    const checkerSampleDB = [
-      {name:"Slack",parent:"Salesforce Inc.",hq:"San Francisco, CA",jurisdiction:"United States",cloudAct:true,dataResidency:"Canada region (Montréal) on Business+ and Enterprise; US by default",note:"Acquired by Salesforce (US) in 2021. Canadian residency on higher plans does not remove US jurisdiction over the parent.",risk:"review"},
-      {name:"Microsoft Teams",parent:"Microsoft Corporation",hq:"Redmond, WA",jurisdiction:"United States",cloudAct:true,dataResidency:"Canada region available",note:"Part of Microsoft 365. Canadian hosting available but US-parent jurisdiction applies.",risk:"review"},
-      {name:"Microsoft 365",parent:"Microsoft Corporation",hq:"Redmond, WA",jurisdiction:"United States",cloudAct:true,dataResidency:"Canada region available",note:"Canadian data residency available but parent entity remains subject to US CLOUD Act.",risk:"review"},
-      {name:"Google Workspace",parent:"Alphabet Inc.",hq:"Mountain View, CA",jurisdiction:"United States",cloudAct:true,dataResidency:"Canada region available",note:"Canadian data residency available but Alphabet's US incorporation means CLOUD Act exposure persists.",risk:"review"},
-      {name:"Zoom",parent:"Zoom Video Communications",hq:"San Jose, CA",jurisdiction:"United States",cloudAct:true,dataResidency:"US primary",note:"US-incorporated. Encryption keys and metadata under US legal jurisdiction.",risk:"exposed"},
-      {name:"Notion",parent:"Notion Labs Inc.",hq:"San Francisco, CA",jurisdiction:"United States",cloudAct:true,dataResidency:"US only",note:"US-incorporated with no Canadian data residency option.",risk:"exposed"},
-      {name:"Salesforce",parent:"Salesforce Inc.",hq:"San Francisco, CA",jurisdiction:"United States",cloudAct:true,dataResidency:"Canada region available",note:"Canadian data centre available but US-parent entity subject to CLOUD Act.",risk:"review"},
-      {name:"HubSpot",parent:"HubSpot Inc.",hq:"Cambridge, MA",jurisdiction:"United States",cloudAct:true,dataResidency:"US/EU",note:"US-incorporated. CRM and marketing data under US jurisdiction.",risk:"exposed"},
-      {name:"AWS",parent:"Amazon.com Inc.",hq:"Seattle, WA",jurisdiction:"United States",cloudAct:true,dataResidency:"Canada region (ca-central-1)",note:"Canadian region available but Amazon's US incorporation means CLOUD Act applies.",risk:"review"},
-      {name:"Shopify",parent:"Shopify Inc.",hq:"Ottawa, ON",jurisdiction:"Canada",cloudAct:false,dataResidency:"Canada/US",note:"Canadian-headquartered and TSX-listed.",risk:"canadian"},
-      {name:"Dropbox",parent:"Dropbox Inc.",hq:"San Francisco, CA",jurisdiction:"United States",cloudAct:true,dataResidency:"US only",note:"US-incorporated. All file storage subject to US legal process.",risk:"exposed"},
-      {name:"GitHub",parent:"Microsoft Corporation",hq:"San Francisco, CA",jurisdiction:"United States",cloudAct:true,dataResidency:"US",note:"Owned by Microsoft (US). Source code under US jurisdiction.",risk:"exposed"},
-      {name:"1Password",parent:"AgileBits Inc.",hq:"Toronto, ON",jurisdiction:"Canada",cloudAct:false,dataResidency:"Canada available",note:"Canadian-headquartered. Zero-knowledge architecture.",risk:"canadian"},
-      {name:"Clio",parent:"Themis Solutions Inc.",hq:"Burnaby, BC",jurisdiction:"Canada",cloudAct:false,dataResidency:"Canada",note:"Canadian-headquartered legal practice management.",risk:"canadian"},
-      {name:"Cohere",parent:"Cohere Inc.",hq:"Toronto, ON",jurisdiction:"Canada",cloudAct:false,dataResidency:"Multiple including Canada",note:"Canadian-headquartered AI company.",risk:"canadian"},
-      {name:"OpenAI",parent:"OpenAI Inc.",hq:"San Francisco, CA",jurisdiction:"United States",cloudAct:true,dataResidency:"US",note:"US-incorporated. ChatGPT and API data under US jurisdiction.",risk:"exposed"},
-      {name:"Hootsuite",parent:"Hootsuite Inc.",hq:"Vancouver, BC",jurisdiction:"Canada",cloudAct:false,dataResidency:"US/Canada",note:"Canadian-headquartered.",risk:"canadian"},
-      {name:"Figma",parent:"Figma Inc.",hq:"San Francisco, CA",jurisdiction:"United States",cloudAct:true,dataResidency:"US only",note:"US-incorporated. Design files under US jurisdiction.",risk:"exposed"},
-      {name:"Canva",parent:"Canva Pty Ltd",hq:"Sydney, Australia",jurisdiction:"Australia",cloudAct:false,dataResidency:"US",note:"Australian-incorporated. Subject to AU Assistance and Access Act.",risk:"review"},
-      {name:"Jane App",parent:"Jane Software Inc.",hq:"North Vancouver, BC",jurisdiction:"Canada",cloudAct:false,dataResidency:"Canada",note:"Canadian-founded clinic management.",risk:"canadian"}
-    ];
-    const input = document.getElementById('checkerInput'), results = document.getElementById('checkerResults');
-    let debounce;
-    input.addEventListener('input', () => {
-      clearTimeout(debounce);
-      debounce = setTimeout(() => {
-        const q = input.value.trim().toLowerCase();
-        if (q.length < 2) { results.innerHTML = ''; return; }
-        const matches = checkerSampleDB.filter(t => t.name.toLowerCase().includes(q)).slice(0, 3);
-        if (!matches.length) { results.innerHTML = '<div class="checker-noresult">Not in this 20-tool sample. <a href="/tools">Search the full <span class="uh-stat" data-stat="totalTools">789</span>-tool Sovereignty Index</a> or <a href="/harbourscan">run a full HarbourScan</a>.</div>'; return; }
-        results.innerHTML = matches.map(function(t) {
-          var bc = t.risk === 'exposed' ? 'badge-exposed' : t.risk === 'review' ? 'badge-review' : t.risk === 'canadian' ? 'badge-canadian' : 'badge-non_exposed';
-          var bt = t.risk === 'exposed' ? 'CLOUD Act Exposed' : t.risk === 'review' ? 'Review Required' : t.risk === 'canadian' ? 'Canadian-controlled' : 'Non-Exposed';
-          return '<div class="checker-result"><div class="checker-result-header"><span class="checker-result-name">' + t.name + '</span><span class="checker-badge ' + bc + '">' + bt + '</span></div>' +
-            '<div class="checker-result-row"><span>Parent entity</span><span>' + t.parent + '</span></div>' +
-            '<div class="checker-result-row"><span>Headquarters</span><span>' + t.hq + '</span></div>' +
-            '<div class="checker-result-row"><span>Jurisdiction</span><span>' + t.jurisdiction + '</span></div>' +
-            '<div class="checker-result-row"><span>CLOUD Act</span><span>' + (t.cloudAct ? 'Yes \u2014 subject to US legal process' : 'No direct exposure') + '</span></div>' +
-            '<div class="checker-result-row"><span>Data residency</span><span>' + t.dataResidency + '</span></div>' +
-            '<p style="font-size:12px;color:var(--slate);margin-top:10px;line-height:1.55">' + t.note + '</p></div>';
-        }).join('') + '<p style="font-size:11px;color:var(--muted);margin-top:16px">Indicative only. <a href="/harbourscan" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.2)">Run a full HarbourScan</a> for complete assessment.</p>';
-      }, 200);
-    });
+
+    /* ── Index search: the same public list the /tools page uses ── */
+    (function () {
+      var input = document.getElementById('homeSearch'), box = document.getElementById('homeResults');
+      if (!input || !box) return;
+      var example = box.innerHTML, db = null, loading = null, timer;
+      var PAGES = ["1password", "asana", "aws", "bell-cloud", "canva", "clio", "confluence", "docusign", "dropbox", "estruxture", "figma", "freshbooks", "genius-erp", "github", "google-workspace", "hootsuite", "hubspot", "hypertec-cloud", "jira", "mailchimp", "micrologic", "microsoft-365", "monday", "notion", "openai", "opentext-sovereign-cloud", "quickbooks", "salesforce", "servicenow", "shopify", "slack", "telus-cloud", "thinkon", "trello", "workday", "zendesk", "zoom"];
+      var LABEL = { exposed: 'CLOUD Act exposed', review: 'Review', non_exposed: 'Foreign, not exposed', canadian: 'Canadian' };
+      var REASON = {
+        exposed: 'The parent company is subject to the US CLOUD Act and there is no meaningful Canadian storage option.',
+        review: 'Needs a closer look: a foreign parent with Canadian storage available, or ownership and hosting details that vary by plan or contract.',
+        non_exposed: 'Foreign-owned, in a jurisdiction without a CLOUD Act equivalent.',
+        canadian: 'The ultimate parent is incorporated in Canada. Hosting is recorded separately.'
+      };
+      function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+      function slug(n) { return n.toLowerCase().trim().replace(/[^\w\s-]/g, '').replace(/[\s_]+/g, '-').replace(/^-+|-+$/g, ''); }
+      function load() {
+        if (db) return Promise.resolve(db);
+        if (!loading) loading = fetch('/assets/saas-db-public.json', { cache: 'default' }).then(function (r) { return r.json(); }).then(function (d) { db = d.tools || d; return db; });
+        return loading;
+      }
+      function card(t) {
+        var s = slug(t.name), more = PAGES.indexOf(s) !== -1
+          ? '<a href="/tools/' + s + '">Read the ' + esc(t.name) + ' analysis &rarr;</a>'
+          : '<a href="/tools?q=' + encodeURIComponent(t.name) + '">Open in the Index &rarr;</a>';
+        return '<div class="checker-result home-card"><div class="checker-result-header"><span class="checker-result-name">' + esc(t.name) + '</span>' +
+          '<span class="checker-badge badge-' + esc(t.risk) + '">' + esc(LABEL[t.risk] || t.risk) + '</span></div>' +
+          '<div class="home-facts">' +
+          '<div><span>Parent company</span><strong>' + esc(t.parent) + '</strong></div>' +
+          '<div><span>Place of incorporation</span><strong>' + esc(t.jurisdiction) + '</strong></div>' +
+          '<div><span>Canadian storage</span><strong>' + esc(t.dataResidency || 'Not recorded') + '</strong></div>' +
+          '</div><p class="home-reason">' + esc(REASON[t.risk] || '') + '</p><p class="home-card-links">' + more + '</p></div>';
+      }
+      function render() {
+        var q = input.value.trim().toLowerCase();
+        if (q.length < 2) { box.innerHTML = example; return; }
+        load().then(function (tools) {
+          if (input.value.trim().toLowerCase() !== q) return;
+          var starts = [], has = [];
+          tools.forEach(function (t) {
+            var n = (t.name || '').toLowerCase(), p = (t.parent || '').toLowerCase();
+            if (n.indexOf(q) === 0) starts.push(t); else if (n.indexOf(q) !== -1 || p.indexOf(q) !== -1) has.push(t);
+          });
+          var m = starts.concat(has);
+          if (!m.length) {
+            box.innerHTML = '<div class="checker-result home-card"><p class="home-reason" style="margin:0">We haven&rsquo;t researched &ldquo;' + esc(input.value.trim()) + '&rdquo; yet. That says nothing about the product either way. <a href="/tools?q=' + encodeURIComponent(input.value.trim()) + '">Suggest a product &rarr;</a></p></div>';
+            return;
+          }
+          box.innerHTML = m.slice(0, 3).map(card).join('') + (m.length > 3 ? '<p class="home-more-results"><a href="/tools?q=' + encodeURIComponent(input.value.trim()) + '">See all ' + m.length + ' matches in the Index &rarr;</a></p>' : '');
+        }).catch(function () {
+          box.innerHTML = '<div class="checker-result home-card"><p class="home-reason" style="margin:0">The Index could not be loaded just now. <a href="/tools">Open the Index page &rarr;</a></p></div>';
+        });
+      }
+      input.addEventListener('focus', function () { load().catch(function () {}); });
+      input.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(render, 150); });
+    })();
   </script>
 <script src="/assets/track.js" defer></script>
 </body>
