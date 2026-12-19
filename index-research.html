@@ -522,7 +522,7 @@
     <p class="cta-sub">Run a free HarbourScan to map your jurisdictional exposure in minutes. Need compliance documentation? Get in touch.</p>
     <div style="display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-bottom:24px">
       <a href="/harbourscan" class="cta-btn">Check your software &mdash; free &rarr;</a>
-      <a href="mailto:josh@upperharbour.com" target="_blank" class="cta-btn cta-btn-gold">Get in touch</a>
+      <a href="mailto:josh@upperharbour.ca" target="_blank" class="cta-btn cta-btn-gold">Get in touch</a>
     </div>
     <p class="cta-or">Or send us a message.</p>
     <div class="cta-form">
@@ -571,7 +571,7 @@
           <li><a href="https://joshuavanes.ca" target="_blank">joshuavanes.ca</a></li>
           <li><a href="https://www.upperharbour.ca">upperharbour.ca</a></li>
           <li><a href="https://www.linkedin.com/company/upper-harbour/" target="_blank">LinkedIn</a></li>
-          <li><a href="mailto:josh@upperharbour.com">Contact</a></li>
+          <li><a href="mailto:josh@upperharbour.ca">Contact</a></li>
         </ul>
       </div>
     </div>
@@ -588,8 +588,8 @@
       try {
         const res = await fetch(form.action, { method: 'POST', body: data, headers: { 'Accept': 'application/json' } });
         if (res.ok) { document.getElementById('ctaFormWrap').style.display = 'none'; document.getElementById('ctaSuccess').style.display = 'block'; }
-        else { alert('Something went wrong. Please email josh@upperharbour.com directly.'); }
-      } catch(err) { alert('Something went wrong. Please email josh@upperharbour.com directly.'); }
+        else { alert('Something went wrong. Please email josh@upperharbour.ca directly.'); }
+      } catch(err) { alert('Something went wrong. Please email josh@upperharbour.ca directly.'); }
     }
     document.querySelectorAll('.reveal').forEach(el => {
       new IntersectionObserver(entries => { entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); }); }, { threshold: 0.1 }).observe(el);
