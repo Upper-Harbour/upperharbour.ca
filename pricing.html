@@ -43,9 +43,10 @@
     .tier-eyebrow.gold{color:var(--gold)}
     .tier-name{font-family:var(--display);font-size:24px;font-weight:700;color:var(--ice);margin-bottom:8px;line-height:1.15}
     .tier-situation{font-size:14px;color:var(--gold);font-style:italic;font-family:var(--display);margin-bottom:16px;line-height:1.4}
-    .tier-price{font-family:var(--mono);font-size:28px;font-weight:700;color:var(--ice);margin-bottom:4px}
+    .tier-price{font-family:var(--mono);font-size:24px;font-weight:700;color:var(--ice);margin-bottom:4px;white-space:nowrap}
     .tier-price-note{font-size:12px;color:var(--muted);margin-bottom:24px}
-    .tier-desc{font-size:14px;color:var(--slate);line-height:1.7;margin-bottom:24px;flex:1}
+    .tier-desc{font-size:15px;color:var(--slate);line-height:1.65;margin-bottom:20px}
+    .tier-includes{flex:1}
     .tier-includes{list-style:none;display:flex;flex-direction:column;gap:10px;margin-bottom:28px}
     .tier-includes li{font-size:13px;color:var(--slate);line-height:1.5;padding-left:18px;position:relative}
     .tier-includes li::before{content:'→';position:absolute;left:0;color:var(--teal);font-size:12px}
@@ -72,7 +73,7 @@
     /* ── Additional services ──────────────────────────────── */
     .additional{max-width:900px;margin:0 auto;padding:0 52px 80px}
     .additional h2{font-family:var(--display);font-size:28px;font-weight:700;color:var(--ice);margin-bottom:24px}
-    .add-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .add-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
     .add-card{background:var(--surface);border:1px solid var(--border-md);border-radius:8px;padding:24px}
     .add-card-name{font-family:var(--mono);font-size:10px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:var(--teal);margin-bottom:8px}
     .add-card h3{font-size:16px;font-weight:700;color:var(--ice);margin-bottom:6px}
@@ -133,13 +134,12 @@
       <div class="tier-eyebrow">Start Here</div>
       <div class="tier-name">HarbourScan</div>
       <div class="tier-price">Free</div>
-      <div class="tier-price-note">Self-serve assessment &middot; 10 minutes &middot; Browser-based</div>
-      <div class="tier-desc">Map your organization&rsquo;s SaaS stack against the Sovereignty Index. See which tools are CLOUD Act exposed, which need TIAs, and where the gaps are. No signup needed to see your results.</div>
+      <div class="tier-price-note">About 10 minutes &middot; No signup to see results</div>
+      <div class="tier-desc">Identify who owns the software your organization uses and where each provider offers data storage.</div>
       <ul class="tier-includes">
-        <li>Jurisdictional map of your SaaS stack</li>
-        <li>CLOUD Act exposure flags</li>
-        <li>Missing TIA / DPA identification</li>
-        <li>Exportable summary report</li>
+        <li>Owner and jurisdiction of each product</li>
+        <li>Which products fall under the US CLOUD Act</li>
+        <li>A summary you can export</li>
       </ul>
       <a href="/harbourscan" class="tier-cta tier-cta-primary">Check your software &rarr;</a>
     </div>
@@ -148,17 +148,15 @@
     <div class="tier">
       <div class="tier-eyebrow">Assessment</div>
       <div class="tier-name">Sovereignty Snapshot</div>
-      <div class="tier-price">From $350</div>
+      <div class="tier-price">$350</div>
       <div class="tier-price-note">Delivered in 5 business days</div>
-      <div class="tier-desc">A professional sovereignty assessment of your organization&rsquo;s SaaS environment. The document you produce when a regulator, partner, or procurement officer asks how you manage cross-border data exposure. This is often the first document organizations produce once sovereignty becomes a procurement or regulatory question.</div>
+      <div class="tier-desc">A written assessment of your software providers, their ownership and the questions we recommend raising with each.</div>
       <ul class="tier-includes">
-        <li>Full jurisdictional exposure map</li>
-        <li>CLOUD Act risk classification</li>
-        <li>Sovereignty Score for each tool</li>
-        <li>Gap identification with priority ranking</li>
+        <li>Ownership and jurisdiction of every product</li>
+        <li>Gaps ranked by priority</li>
         <li>Executive summary (PDF)</li>
       </ul>
-      <a href="https://buy.stripe.com/5kQaEX9kv5TpfQWfFY6Zy00" target="_blank" rel="noopener" class="tier-cta tier-cta-primary">Buy Snapshot &mdash; $350 &rarr;</a>
+      <a href="https://buy.stripe.com/5kQaEX9kv5TpfQWfFY6Zy00" target="_blank" rel="noopener" class="tier-cta tier-cta-primary">Order a Snapshot &rarr;</a>
     </div>
 
     <!-- Tier 2: Documentation -->
@@ -167,14 +165,11 @@
       <div class="tier-name">Compliance Documentation</div>
       <div class="tier-price">From $2,500</div>
       <div class="tier-price-note">Delivered in 10&ndash;15 business days</div>
-      <div class="tier-desc">The structured compliance record you need when regulators, auditors, or procurement evaluators ask how you manage cross-border data exposure &mdash; documentation they expect to see, and increasingly require. Board-ready deliverables that demonstrate defensible process.</div>
+      <div class="tier-desc">A detailed review of your organization&rsquo;s software arrangements and preparation of the supporting privacy documentation.</div>
       <ul class="tier-includes">
         <li>Everything in the Snapshot</li>
-        <li>TIA guidance for each flagged tool</li>
-        <li>Register of Processing Activities (ROPA)</li>
-        <li>Prioritized remediation roadmap</li>
-        <li>Regulatory framework mapping (Law 25, PIPEDA)</li>
-        <li>Board-ready deliverable (PDF + editable)</li>
+        <li>Transfer assessment material for each flagged product</li>
+        <li>Register of processing activities and recommended changes</li>
       </ul>
       <a href="/cdn-cgi/l/email-protection#fa90958992ba8f8a8a9f88929b8898958f88d4999b" target="_blank" class="tier-cta tier-cta-gold">Get in touch &rarr;</a>
     </div>
@@ -183,16 +178,13 @@
     <div class="tier">
       <div class="tier-eyebrow">Ongoing</div>
       <div class="tier-name">Sovereignty Monitoring</div>
-      <div class="tier-price">From $200/mo</div>
-      <div class="tier-price-note">Monthly or annual billing &middot; Typically follows Snapshot or Documentation</div>
-      <div class="tier-desc">Your sovereignty posture evolves as vendors get acquired, hosting changes, and regulations shift. Sovereignty Monitoring keeps your compliance documentation current without your team tracking every change. Without it, your documentation quietly becomes outdated as vendors change.</div>
+      <div class="tier-price">From $200/month</div>
+      <div class="tier-price-note">Monthly or annual billing</div>
+      <div class="tier-desc">We monitor changes in vendor ownership, hosting arrangements and relevant regulatory requirements, and notify you when they affect your organization.</div>
       <ul class="tier-includes">
-        <li>Continuous vendor ownership monitoring</li>
-        <li>Hosting and infrastructure change alerts</li>
-        <li>Regulatory development tracking</li>
-        <li>Sovereignty Score updates</li>
-        <li>Quarterly compliance status report</li>
-        <li>Priority support</li>
+        <li>Ownership and hosting change alerts</li>
+        <li>Regulatory developments that affect your list</li>
+        <li>Quarterly status report</li>
       </ul>
       <a href="/cdn-cgi/l/email-protection#fa90958992ba8f8a8a9f88929b8898958f88d4999b" target="_blank" class="tier-cta tier-cta-ghost">Get in touch &rarr;</a>
     </div>
@@ -248,7 +240,7 @@
     </div>
     <div class="faq-item">
       <div class="faq-q">Can I start with HarbourScan and upgrade later?</div>
-      <div class="faq-a">Absolutely. Most clients do exactly this. Map your stack first to see your exposure, then request a scoping call if you need professional assessment or compliance documentation.</div>
+      <div class="faq-a">Yes. Run the scan first to see what it shows, then request a scoping call if you need professional assessment or compliance documentation.</div>
     </div>
     <div class="faq-item">
       <div class="faq-q">Who is this for?</div>
