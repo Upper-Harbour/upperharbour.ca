@@ -353,10 +353,10 @@
           document.getElementById('migSuccess').style.display = 'block';
           if (typeof gtag === 'function') gtag('event', 'migration_request', { event_category: 'conversion' });
         } else {
-          alert('Something went wrong. Please try again or email josh@upperharbour.ca directly.');
+          alert('Something went wrong. Please try again or email josh@upperharbour.com directly.');
         }
       }).catch(function() {
-        alert('Something went wrong. Please try again or email josh@upperharbour.ca directly.');
+        alert('Something went wrong. Please try again or email josh@upperharbour.com directly.');
       });
     }
     document.getElementById('migForm').addEventListener('submit', handleMigForm);
