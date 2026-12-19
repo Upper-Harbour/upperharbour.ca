@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:48:51.908197+00:00",
+  "generated_at": "2026-12-19T02:03:35.972067+00:00",
   "count": 789,
   "fields": [
     "name",
@@ -11774,11 +11774,11 @@
     },
     {
       "name": "Staffkin",
-      "parent": "Waypoint Software (sole proprietorship, Vatsal Thakkar)",
+      "parent": "Waypoint Software (sole proprietorship, Vatsal Thakkar; NS Registry ID 4859217, vendor-confirmed)",
       "hq": "Kentville, NS",
       "jurisdiction": "Canada",
       "cloudAct": false,
-      "dataResidency": "Canada (Supabase, vendor-stated); text typed into the AI chat helper may be processed outside Canada",
+      "dataResidency": "Canada (Supabase ca-central-1, database and backups; vendor-confirmed); text typed into the AI chat helper may be processed outside Canada",
       "risk": "canadian",
       "category": "hr",
       "industries": [
@@ -11790,11 +11790,11 @@
     {
       "name": "Fitnito",
       "parent": "Wemble Development Corporation",
-      "hq": "British Columbia, Canada",
+      "hq": "Delta, BC",
       "jurisdiction": "Canada",
       "cloudAct": false,
-      "dataResidency": "Not disclosed — privacy policy permits processing in other countries",
-      "risk": "review",
+      "dataResidency": "Canada (Akamai/Linode, Toronto; vendor-confirmed)",
+      "risk": "canadian",
       "category": "fitness",
       "industries": [
         "fitness",
