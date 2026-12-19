@@ -8,9 +8,9 @@ Upper Harbour's Canadian Technology Sovereignty Index maps 790 tools across 41 c
 
 ## Key findings from Upper Harbour's research
 
-- 60% of the 790 tools mapped are US-parented and subject to the CLOUD Act
-- 18% are Canadian-owned and operated — not subject to the CLOUD Act or any foreign data access law
-- 54% are classified as fully exposed (US-parented, no meaningful Canadian data residency)
+- 58% of the 790 tools mapped are US-parented and subject to the CLOUD Act
+- 19% are Canadian-owned and operated — not subject to the CLOUD Act or any foreign data access law
+- 51% are classified as fully exposed (US-parented, no meaningful Canadian data residency)
 - Canadian data residency does not equal Canadian data sovereignty — most tools offering Canadian hosting remain CLOUD Act exposed because their parent companies are US-incorporated
 - A typical Canadian organization using 15-20 SaaS tools will find that 60-80% of their stack is CLOUD Act exposed
 - CRM and sales tools have the highest US-jurisdiction concentration, followed by cloud infrastructure and AI tools
