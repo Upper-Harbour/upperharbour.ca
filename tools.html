@@ -27,7 +27,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,700;0,6..72,900;1,6..72,400;1,6..72,700&family=DM+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-    :root{--midnight:#0A1018;--navy:#0F1C2E;--surface:#131E2D;--teal:#3CB8B0;--ice:#EAF0F4;--slate:#7A92A8;--gold:#C9A84C;--red:#E06050;--muted:#6B7B8D;--border:rgba(234,240,244,0.07);--border-md:rgba(234,240,244,0.13);--serif:'Newsreader',Georgia,serif;--font:'DM Sans',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;--mono:'JetBrains Mono','SF Mono','Consolas',monospace}
+    :root{--midnight:#0A1018;--navy:#0F1C2E;--surface:#131E2D;--teal:#3CB8B0;--ice:#EAF0F4;--slate:#A6B5C5;--gold:#C9A84C;--red:#E06050;--muted:#8696A8;--border:rgba(234,240,244,0.07);--border-md:rgba(234,240,244,0.13);--serif:'Newsreader',Georgia,serif;--font:'DM Sans',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;--mono:'JetBrains Mono','SF Mono','Consolas',monospace}
     html{scroll-behavior:smooth}body{font-family:var(--font);background:var(--midnight);color:var(--ice);line-height:1.6;overflow-x:hidden}
     .hero{padding:150px 52px 48px;max-width:1120px;margin:0 auto}
     .hero-eyebrow{font-family:var(--mono);font-size:10px;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;color:#2A8A84;margin-bottom:20px;display:inline-flex;align-items:center;gap:10px}
@@ -173,6 +173,11 @@
       .featured{padding:0 20px 32px}.feat-grid{grid-template-columns:1fr 1fr}.browse-all{padding:0 20px 24px}
     }
 
+
+    .index-panel{max-width:1120px;margin:16px auto 0;padding:0 52px 32px}
+    .index-search{background:var(--surface);border:1px solid rgba(60,184,176,0.45);border-radius:8px 8px 0 0;padding:24px}
+    .index-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border-md);border:1px solid var(--border-md);border-top:none;border-radius:0 0 8px 8px;overflow:hidden}
+    @media(max-width:768px){.index-panel{padding:0 20px 24px}.index-stats{grid-template-columns:repeat(2,1fr)}.index-search{padding:16px}}
   </style>
   <script type="application/ld+json">
   {
@@ -208,29 +213,21 @@
   </nav>
   <div class="nav-mobile-menu"><a href="/tools">Software Index</a><a href="/research">Research</a><a href="/pricing">Services &amp; pricing</a><a href="/founder">About</a><a href="/vendors">For vendors</a><a href="/harbourscan" class="mobile-cta">Check your software</a></div>
   <div class="hero">
-    <div class="hero-eyebrow">Canadian Technology Sovereignty Index</div>
     <h1>Canadian Technology Sovereignty Index</h1>
     <p class="hero-sub">Look up a product to see who ultimately owns it, where that company is incorporated and whether it offers Canadian data storage.</p>
     <div class="hero-meta">
-      <div class="hero-meta-item">Tools tracked: <strong id="metaTotal">—</strong></div>
+      <strong id="metaTotal" hidden>—</strong>
       <div class="hero-meta-item">Last updated: <strong id="metaUpdated">—</strong></div>
     </div>
   </div>
 
   <!-- Stats + Search combined -->
-  <div style="max-width:1120px;margin:0 auto;padding:0 52px 32px;margin-top:16px;">
-    <!-- Stats -->
-    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border-md);border:1px solid var(--border-md);border-radius:8px 8px 0 0;overflow:hidden;">
-      <div class="stat-cell"><div class="stat-num" id="statTotal">—</div><div class="stat-label">Tools tracked</div></div>
-      <div class="stat-cell"><div class="stat-num" id="statExposed" style="color:var(--red)">—</div><div class="stat-label">CLOUD Act Exposed</div></div>
-      <div class="stat-cell"><div class="stat-num" id="statReview" style="color:var(--gold)">—</div><div class="stat-label">Review Required</div></div>
-      <div class="stat-cell"><div class="stat-num" id="statCanadian" style="color:var(--teal)">—</div><div class="stat-label">Canadian-Owned</div></div>
-    </div>
+  <div class="index-panel">
     <!-- Search + filters unified bar -->
-    <div style="background:var(--surface);border:1px solid var(--border-md);border-top:none;border-radius:0 0 8px 8px;padding:24px;">
+    <div class="index-search">
       <div class="search-wrap" style="max-width:100%;margin-bottom:14px;">
         <svg class="search-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="left:20px;"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
-        <input type="text" id="toolSearch" aria-label="Search tools" placeholder="Search 789 tools — try Slack, Salesforce, Clio, Zoom…" autocomplete="off" style="font-size:18px;padding:20px 24px 20px 56px;background:var(--midnight);border:1px solid rgba(60,184,176,0.2);border-radius:8px;width:100%;" />
+        <input type="text" id="toolSearch" aria-label="Search tools" placeholder="Search by product or company — try Slack, Salesforce, Clio, Zoom…" autocomplete="off" style="font-size:18px;padding:20px 24px 20px 56px;background:var(--midnight);border:1px solid rgba(60,184,176,0.2);border-radius:8px;width:100%;" />
       </div>
       <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
         <button class="filter-btn active" onclick="setFilter('all',this)">All</button>
@@ -241,10 +238,17 @@
         <div class="search-count" id="searchCount" style="margin-left:auto;"></div>
       </div>
     </div>
+    <!-- Stats -->
+    <div class="index-stats">
+      <div class="stat-cell"><div class="stat-num" id="statTotal">—</div><div class="stat-label">Tools tracked</div></div>
+      <div class="stat-cell"><div class="stat-num" id="statExposed" style="color:var(--red)">—</div><div class="stat-label">CLOUD Act Exposed</div></div>
+      <div class="stat-cell"><div class="stat-num" id="statReview" style="color:var(--gold)">—</div><div class="stat-label">Review Required</div></div>
+      <div class="stat-cell"><div class="stat-num" id="statCanadian" style="color:var(--teal)">—</div><div class="stat-label">Canadian-Owned</div></div>
+    </div>
   </div>
 
   <div class="featured" id="featuredSection">
-    <div class="featured-title">Notable tools in the database</div>
+    <div class="featured-title">Selected products</div>
     <div class="feat-grid" id="featGrid"></div>
     <div style="text-align:center;margin-top:24px;">
       <button onclick="showFullList()" style="font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:var(--slate);background:transparent;border:1px solid var(--border-md);padding:12px 28px;border-radius:6px;cursor:pointer;transition:all 0.2s;">Browse all tools &darr;</button>
@@ -258,8 +262,8 @@
   <div class="cta-strip">
     <div class="cta-inner">
       <div class="cta-text">
-        <h3>Run a full sovereignty assessment.</h3>
-        <p>Looking up individual tools is step one. HarbourScan maps your entire SaaS stack against Canadian compliance requirements.</p>
+        <h3>Review your organization&rsquo;s software.</h3>
+        <p>HarbourScan checks a whole list of products at once and shows who owns each one and where it offers data storage.</p>
       </div>
       <a href="/harbourscan" class="btn-teal">Check your software →</a>
     </div>

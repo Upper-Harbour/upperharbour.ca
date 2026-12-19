@@ -206,7 +206,7 @@
     .home-results{max-width:640px;margin:28px auto 0;text-align:left;min-height:200px}
     .home-example{border-left:3px solid var(--teal);padding:4px 0 4px 20px}
     .home-example-label{font-size:11px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
-    .home-example p{font-size:16px;line-height:1.65;color:var(--slate);margin-bottom:10px}
+    .home-example p{font-size:17px;line-height:1.7;color:var(--slate);margin-bottom:10px}
     .home-example-links{display:flex;gap:24px;flex-wrap:wrap;font-size:14px !important;margin-top:14px}
     .home-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:4px 0 14px}
     .home-facts span{display:block;font-size:11px;letter-spacing:0.06em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
@@ -214,7 +214,8 @@
     .home-reason{font-size:13px;color:var(--slate);line-height:1.6;margin:0 0 10px}
     .home-card-links{font-size:13px;margin:0}
     .home-more-results{font-size:13px;margin-top:14px}
-    .home-research-grid{grid-template-columns:1fr !important;max-width:760px}
+    .home-research-grid{grid-template-columns:repeat(3,1fr) !important}
+    @media (max-width:900px){.home-research-grid{grid-template-columns:1fr !important}}
     .home-more{font-size:14px;margin-top:20px}
     .home-review{padding:72px 0;border-top:1px solid var(--border)}
     .home-review .section-body{max-width:620px;margin-bottom:28px}
@@ -259,9 +260,7 @@
 
       <div id="homeResults" class="home-results" aria-live="polite">
         <div class="home-example">
-          <div class="home-example-label">An example</div>
-          <p>Slack gives some customers the option of storing messages and files in Montr&eacute;al, with backups in Calgary. Its parent company, Salesforce, is incorporated in Delaware.</p>
-          <p>If you were buying Slack for a Canadian hospital, you&rsquo;d probably want to know both.</p>
+          <p>Slack offers Canadian customers the option of storing their messages and files in Montr&eacute;al, with backups in Calgary. Its parent company, Salesforce, is incorporated in Delaware. Both facts are relevant to a Canadian organization assessing its use of the platform.</p>
           <p class="home-example-links"><a href="/tools/slack">Read the Slack analysis &rarr;</a><a href="/methodology">How we classify products &rarr;</a></p>
         </div>
       </div>
@@ -286,10 +285,20 @@
     <div class="container">
       <div class="section-label reveal">Research</div>
       <div class="research-grid home-research-grid">
-        <a href="/research/government-saas-audit" class="research-card reveal" style="border-left:3px solid var(--teal);background:var(--surface-2)">
+        <a href="/research/government-saas-audit" class="research-card reveal">
           <div class="research-card-label">Government</div>
-          <h3 style="font-size:22px">Which software does the Canadian government use?</h3>
+          <h3>Which software does the Canadian government use?</h3>
           <p>We went through federal and provincial procurement records to identify the software governments buy and the companies behind it.</p>
+        </a>
+        <a href="/research/sovereignty-acquisition-tracker" class="research-card reveal">
+          <div class="research-card-label">Ownership</div>
+          <h3>Foreign acquisitions of Canadian technology companies</h3>
+          <p>A running record of Canadian software companies that have changed hands, with the buyer, the date and the ownership before and after.</p>
+        </a>
+        <a href="/research/canadian-technology-sovereignty-index" class="research-card reveal">
+          <div class="research-card-label">The Index</div>
+          <h3>The Canadian Technology Sovereignty Index</h3>
+          <p>What the ownership records of <span class="uh-stat" data-stat="totalTools">789</span> products show about where Canadian organizations&rsquo; software is controlled.</p>
         </a>
       </div>
       <p class="home-more reveal"><a href="/research">All research &rarr;</a></p>
