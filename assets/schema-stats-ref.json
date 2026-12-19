@@ -1,14 +1,14 @@
 {
   "_note": "Current values in schema blocks. Used by update-schema-stats.js to know what to find-and-replace. Auto-generated — do not edit.",
-  "_updated": "2026-07-26T20:07:45.003Z",
-  "total": 780,
+  "_updated": "2026-12-19T00:35:22.102Z",
+  "total": 790,
   "catCount": 41,
-  "usCount": 456,
+  "usCount": 458,
   "usPct": 58,
   "canadianPct": 19,
-  "reviewPct": 14,
-  "nonExposedPct": 16,
-  "exposedPct": 52,
+  "reviewPct": 15,
+  "nonExposedPct": 15,
+  "exposedPct": 51,
   "nonCanadianPct": 81,
-  "caResExposedPct": 80
+  "caResExposedPct": 79
 }

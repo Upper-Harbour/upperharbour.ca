@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-07-26T09:20:11.365773+00:00",
-  "count": 780,
+  "generated_at": "2026-12-19T00:35:21.998286+00:00",
+  "count": 790,
   "fields": [
     "name",
     "parent",
@@ -8481,12 +8481,12 @@
     },
     {
       "name": "Kashoo",
-      "parent": "Kashoo Inc.",
+      "parent": "Kashoo Systems Inc. (DataTax / Harvest group)",
       "hq": "Vancouver, BC",
       "jurisdiction": "Canada",
       "cloudAct": false,
       "dataResidency": "Canada",
-      "risk": "canadian",
+      "risk": "review",
       "category": "accounting",
       "industries": [
         "accounting"
@@ -9439,7 +9439,7 @@
       "hq": "Stuttgart, Germany",
       "jurisdiction": "Germany",
       "cloudAct": false,
-      "dataResidency": "Self-hosted/EU",
+      "dataResidency": "Deployment-dependent (self-hosted or third-party host)",
       "risk": "non_exposed",
       "category": "file_storage",
       "industries": [
@@ -11785,6 +11785,153 @@
         "clinics"
       ],
       "slug": "ginger-desk"
+    },
+    {
+      "name": "Staffkin",
+      "parent": "Waypoint Software (sole proprietorship, Vatsal Thakkar)",
+      "hq": "Kentville, NS",
+      "jurisdiction": "Canada",
+      "cloudAct": false,
+      "dataResidency": "Canada (Supabase, vendor-stated); text typed into the AI chat helper may be processed outside Canada",
+      "risk": "canadian",
+      "category": "hr",
+      "industries": [
+        "hr",
+        "technology"
+      ],
+      "slug": "staffkin"
+    },
+    {
+      "name": "Fitnito",
+      "parent": "Wemble Development Corporation",
+      "hq": "British Columbia, Canada",
+      "jurisdiction": "Canada",
+      "cloudAct": false,
+      "dataResidency": "Not disclosed — privacy policy permits processing in other countries",
+      "risk": "review",
+      "category": "fitness",
+      "industries": [
+        "fitness",
+        "wellness"
+      ],
+      "slug": "fitnito"
+    },
+    {
+      "name": "TrulySmall",
+      "parent": "Kashoo Systems Inc. (DataTax / Harvest group)",
+      "hq": "Vancouver, BC",
+      "jurisdiction": "Canada",
+      "cloudAct": false,
+      "dataResidency": "Google Cloud — region not stated; no Canadian residency commitment",
+      "risk": "review",
+      "category": "accounting",
+      "industries": [
+        "accounting",
+        "finance"
+      ],
+      "slug": "trulysmall"
+    },
+    {
+      "name": "NorthBooks",
+      "parent": "NorthBooks Inc.",
+      "hq": "Ontario, Canada",
+      "jurisdiction": "Canada",
+      "cloudAct": false,
+      "dataResidency": "Canada (Supabase on AWS Canada Central, ca-central-1)",
+      "risk": "canadian",
+      "category": "accounting",
+      "industries": [
+        "accounting",
+        "finance"
+      ],
+      "slug": "northbooks"
+    },
+    {
+      "name": "IXL",
+      "parent": "IXL Learning, Inc.",
+      "hq": "San Mateo, CA",
+      "jurisdiction": "United States",
+      "cloudAct": true,
+      "dataResidency": "United States (and other countries where IXL or its providers operate); no Canadian option",
+      "risk": "exposed",
+      "category": "education",
+      "industries": [
+        "education"
+      ],
+      "slug": "ixl"
+    },
+    {
+      "name": "Fongo",
+      "parent": "Fongo Inc.",
+      "hq": "Waterloo, ON",
+      "jurisdiction": "Canada",
+      "cloudAct": false,
+      "dataResidency": "Not disclosed",
+      "risk": "canadian",
+      "category": "communication",
+      "industries": [
+        "technology",
+        "general"
+      ],
+      "slug": "fongo"
+    },
+    {
+      "name": "Psychology Today",
+      "parent": "Sussex Directories Inc. (Therapy Directory); Sussex Publishers, LLC (publisher)",
+      "hq": "New York, NY (publisher); Grand Cayman notice address (directory)",
+      "jurisdiction": "United States / Cayman Islands",
+      "cloudAct": true,
+      "dataResidency": "Not disclosed",
+      "risk": "review",
+      "category": "healthcare",
+      "industries": [
+        "healthcare",
+        "wellness"
+      ],
+      "slug": "psychology-today"
+    },
+    {
+      "name": "Shelter",
+      "parent": "Next Aura Labs, Inc.",
+      "hq": "Peterborough, ON (team); US corporation",
+      "jurisdiction": "United States",
+      "cloudAct": true,
+      "dataResidency": "United States",
+      "risk": "exposed",
+      "category": "finance",
+      "industries": [
+        "finance"
+      ],
+      "slug": "shelter"
+    },
+    {
+      "name": "Hootenanny",
+      "parent": "Egregius Digital (sole proprietorship)",
+      "hq": "Alberta, Canada",
+      "jurisdiction": "Canada",
+      "cloudAct": false,
+      "dataResidency": "Canada (Google Cloud Toronto/Montréal); authentication and analytics may be processed in the US",
+      "risk": "canadian",
+      "category": "other",
+      "industries": [
+        "general"
+      ],
+      "slug": "hootenanny"
+    },
+    {
+      "name": "Disco",
+      "parent": "Disco Inc.",
+      "hq": "Toronto, ON",
+      "jurisdiction": "Canada",
+      "cloudAct": false,
+      "dataResidency": "Principally United States",
+      "risk": "canadian",
+      "category": "education",
+      "industries": [
+        "education",
+        "technology"
+      ],
+      "slug": "disco"
     }
   ]
 }
