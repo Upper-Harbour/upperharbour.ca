@@ -165,13 +165,13 @@
       .rvs-shield { flex: 1 1 280px; max-width: 360px; background: rgba(12,18,25,0.6); border: 1px solid rgba(234,240,244,0.1); border-radius: 8px; padding: 20px; position: relative; }
       .rvs-shield-residency { border-left: 3px solid var(--teal); }
       .rvs-shield-sovereignty { border-left: 3px solid var(--red); }
-      .rvs-shield-label { font-family: var(--mono, 'Courier New', monospace); font-size: 10px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--slate); margin-bottom: 8px; }
+      .rvs-shield-label { font-family: var(--mono, 'Courier New', monospace); font-size:13px; color: var(--slate); margin-bottom: 8px; }
       .rvs-shield-residency .rvs-shield-label { color: var(--teal); }
       .rvs-shield-sovereignty .rvs-shield-label { color: var(--red); }
       .rvs-shield-title { font-size: 18px; font-weight: 700; color: var(--ice); margin-bottom: 12px; }
       .rvs-shield-answer { font-size: 14px; color: var(--ice); line-height: 1.5; margin-bottom: 12px; }
       .rvs-shield-answer strong { color: var(--ice); }
-      .rvs-shield-verdict { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.5px; padding: 4px 10px; border-radius: 3px; text-transform: uppercase; }
+      .rvs-shield-verdict { display: inline-block; font-size:13px; font-weight: 700; padding: 4px 10px; border-radius: 3px; }
       .rvs-verdict-ok { background: rgba(60,184,176,0.15); color: var(--teal); }
       .rvs-verdict-fail { background: rgba(224,96,80,0.15); color: var(--red); }
       .rvs-building { text-align: center; padding: 16px 0 24px; border-bottom: 1px dashed rgba(234,240,244,0.1); margin-bottom: 24px; }
@@ -281,7 +281,7 @@
     <!-- ═══ VISUAL 3: Provincial patchwork map ═══ -->
     <style>
       .rvs-map-wrap { background: var(--surface); border: 1px solid rgba(234,240,244,0.08); border-radius: 10px; padding: 24px; margin: 24px 0 32px; }
-      .rvs-map-caption { font-size: 11px; color: var(--slate); font-family: var(--mono, 'Courier New', monospace); letter-spacing: 1.2px; text-transform: uppercase; margin-bottom: 16px; text-align: center; }
+      .rvs-map-caption { font-size:13px; color: var(--slate); font-family: var(--mono, 'Courier New', monospace); margin-bottom: 16px; text-align: center; }
       .rvs-map-svg { width: 100%; height: auto; max-width: 620px; display: block; margin: 0 auto; }
       .rvs-map-prov { cursor: default; stroke: #06090E; stroke-width: 0.8; stroke-linejoin: round; transition: filter 0.15s ease, opacity 0.15s ease; }
       .rvs-map-prov:hover { filter: brightness(1.4); }
@@ -299,7 +299,7 @@
       .rvs-legend-swatch { width: 14px; height: 14px; border-radius: 3px; flex-shrink: 0; }
       .rvs-map-summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 20px; padding-top: 20px; border-top: 1px dashed rgba(234,240,244,0.1); }
       .rvs-map-card { background: rgba(6,9,14,0.5); border-left: 2px solid var(--slate); border-radius: 3px; padding: 10px 12px; }
-      .rvs-map-card-province { font-family: var(--mono, monospace); font-size: 9px; letter-spacing: 1.3px; text-transform: uppercase; color: var(--slate); margin-bottom: 2px; }
+      .rvs-map-card-province { font-family: var(--mono, monospace); font-size:13px; color: var(--slate); margin-bottom: 2px; }
       .rvs-map-card-regime { font-size: 12px; font-weight: 700; color: var(--ice); margin-bottom: 3px; line-height: 1.3; }
       .rvs-map-card-note { font-size: 11px; color: var(--muted); line-height: 1.4; }
       .rvs-map-card.strictest { border-left-color: var(--red); }
@@ -382,7 +382,7 @@
       .rvs-tier-full { background: linear-gradient(180deg, rgba(60,184,176,0.18), rgba(60,184,176,0.06)); border-top: 2px solid var(--teal); }
       .rvs-tier-partial { background: linear-gradient(180deg, rgba(201,168,76,0.18), rgba(201,168,76,0.06)); border-top: 2px solid var(--gold); }
       .rvs-tier-neither { background: linear-gradient(180deg, rgba(224,96,80,0.18), rgba(224,96,80,0.06)); border-top: 2px solid var(--red); }
-      .rvs-tier-name { font-family: var(--mono, 'Courier New', monospace); font-size: 10px; letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 4px; }
+      .rvs-tier-name { font-family: var(--mono, 'Courier New', monospace); font-size:13px; margin-bottom: 4px; }
       .rvs-tier-full .rvs-tier-name { color: var(--teal); }
       .rvs-tier-partial .rvs-tier-name { color: var(--gold); }
       .rvs-tier-neither .rvs-tier-name { color: var(--red); }
@@ -392,7 +392,7 @@
       .rvs-tier-checks .chk-no { color: var(--red); }
       .rvs-tier-desc { font-size: 12px; color: var(--slate); line-height: 1.5; margin-top: auto; }
       .rvs-tier-examples { font-size: 11px; color: var(--muted); font-style: italic; margin-top: 8px; padding-top: 8px; border-top: 1px dashed rgba(234,240,244,0.08); }
-      .rvs-axis { display: flex; justify-content: space-between; font-size: 10px; color: var(--muted); font-family: var(--mono, monospace); letter-spacing: 1px; text-transform: uppercase; padding: 0 2px; }
+      .rvs-axis { display: flex; justify-content: space-between; font-size:13px; color: var(--muted); font-family: var(--mono, monospace); padding: 0 2px; }
       @media (max-width: 720px) { .rvs-spectrum-track { flex-direction: column; } .rvs-tier { min-height: 0; } }
     </style>
     <div class="rvs-spectrum">

@@ -44,36 +44,36 @@
     .nav-upper { font-size: 17px; font-weight: 400; color: var(--slate); }
     .nav-harbour { font-size: 17px; font-weight: 800; color: var(--ice); letter-spacing: -0.8px; margin-left: 4px; }
     .nav-divider { width: 1px; height: 18px; background: var(--border-md); margin: 0 14px; }
-    .nav-sub { font-family: var(--mono); font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+    .nav-sub { font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 600;   color: var(--muted); }
     .nav-right { display: flex; align-items: center; gap: 16px; }
-    .nav-signout { font-family: var(--mono); font-size: 11px; font-weight: 600; letter-spacing: 0.05em; color: var(--muted); background: none; border: none; cursor: pointer; padding: 6px 10px; text-transform: uppercase; }
+    .nav-signout { font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 600;  color: var(--muted); background: none; border: none; cursor: pointer; padding: 6px 10px;  }
     .nav-signout:hover { color: var(--ice); }
 
     .layout { max-width: 1100px; margin: 0 auto; padding: 120px 32px 80px; }
 
     /* Auth gate */
     .gate { max-width: 440px; margin: 40px auto 0; background: var(--surface); border: 1px solid var(--border-md); border-radius: 6px; padding: 36px 32px; }
-    .gate .eyebrow { font-family: var(--mono); font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin-bottom: 12px; }
+    .gate .eyebrow { font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 600;   color: var(--muted); margin-bottom: 12px; }
     .gate h1 { font-family: var(--display); font-size: 28px; font-weight: 700; color: var(--ice); line-height: 1.2; margin-bottom: 10px; letter-spacing: -0.4px; }
     .gate p { font-size: 14px; color: var(--slate); margin-bottom: 22px; }
-    .gate label { display: block; font-family: var(--mono); font-size: 10px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
-    .gate input { width: 100%; background: var(--bg); border: 1px solid var(--border-md); color: var(--ice); font-family: var(--mono); font-size: 14px; padding: 12px 14px; border-radius: 4px; outline: none; transition: border-color 0.15s; }
+    .gate label { display: block; font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 600;   color: var(--muted); margin-bottom: 8px; }
+    .gate input { width: 100%; background: var(--bg); border: 1px solid var(--border-md); color: var(--ice); font-family:DM Sans,system-ui,sans-serif; font-size: 14px; padding: 12px 14px; border-radius: 4px; outline: none; transition: border-color 0.15s; }
     .gate input:focus { border-color: var(--teal); }
-    .gate button { margin-top: 18px; width: 100%; background: var(--teal); color: var(--bg); font-family: var(--mono); font-size: 12px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; padding: 13px 16px; border: none; border-radius: 4px; cursor: pointer; transition: opacity 0.15s; }
+    .gate button { margin-top: 18px; width: 100%; background: var(--teal); color: var(--bg); font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 700;   padding: 13px 16px; border: none; border-radius: 4px; cursor: pointer; transition: opacity 0.15s; }
     .gate button:hover { opacity: 0.9; }
     .gate button:disabled { opacity: 0.5; cursor: not-allowed; }
-    .gate .error { margin-top: 14px; font-size: 13px; color: var(--red); font-family: var(--mono); }
+    .gate .error { margin-top: 14px; font-size: 13px; color: var(--red); font-family:DM Sans,system-ui,sans-serif; }
 
     /* Header */
     .page-header { display: flex; align-items: flex-end; justify-content: space-between; margin-bottom: 28px; flex-wrap: wrap; gap: 16px; }
-    .page-header .eyebrow { font-family: var(--mono); font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
+    .page-header .eyebrow { font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 600;   color: var(--muted); margin-bottom: 6px; }
     .page-header h1 { font-family: var(--display); font-size: 32px; font-weight: 700; color: var(--ice); line-height: 1.15; letter-spacing: -0.5px; }
-    .page-header .meta { font-family: var(--mono); font-size: 11px; color: var(--muted); letter-spacing: 0.05em; }
+    .page-header .meta { font-family:DM Sans,system-ui,sans-serif; font-size:13px; color: var(--muted); letter-spacing: 0.05em; }
 
     /* Summary row */
     .summary { display: flex; gap: 12px; margin-bottom: 28px; flex-wrap: wrap; }
     .stat { background: var(--surface); border: 1px solid var(--border-md); border-radius: 4px; padding: 12px 16px; min-width: 120px; }
-    .stat-label { font-family: var(--mono); font-size: 10px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
+    .stat-label { font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 600;   color: var(--muted); margin-bottom: 4px; }
     .stat-value { font-family: var(--display); font-size: 22px; font-weight: 700; color: var(--ice); }
     .stat.pending { border-color: var(--gold-border); background: var(--gold-dim); }
     .stat.pending .stat-value { color: var(--gold); }
@@ -82,7 +82,7 @@
 
     /* Filters */
     .filters { display: flex; gap: 8px; margin-bottom: 20px; flex-wrap: wrap; }
-    .filter { font-family: var(--mono); font-size: 10px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--slate); background: var(--surface); border: 1px solid var(--border-md); border-radius: 4px; padding: 8px 14px; cursor: pointer; transition: all 0.15s; }
+    .filter { font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 600;   color: var(--slate); background: var(--surface); border: 1px solid var(--border-md); border-radius: 4px; padding: 8px 14px; cursor: pointer; transition: all 0.15s; }
     .filter:hover { color: var(--ice); border-color: var(--border-md); }
     .filter.active { color: var(--teal); border-color: var(--teal-border); background: var(--teal-dim); }
 
@@ -107,23 +107,23 @@
     .alert.is-suggestion { background: linear-gradient(180deg, rgba(155,107,255,0.04) 0%, var(--surface) 80px); }
     .alert.is-suggestion .suggestion-ribbon {
       display: inline-flex; align-items: center; gap: 6px;
-      font-family: var(--mono); font-size: 10px; font-weight: 700;
-      letter-spacing: 0.1em; text-transform: uppercase;
+      font-family:DM Sans,system-ui,sans-serif; font-size: 10px; font-weight: 700;
+      letter-spacing:.04em; text-transform: uppercase;
       color: var(--violet); background: var(--violet-dim);
       border: 1px solid var(--violet-border); border-radius: 3px;
       padding: 4px 10px; margin-bottom: 14px;
     }
     .alert:not(.is-suggestion) .suggestion-ribbon { display: none; }
     .suggestion-meta { display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; font-size: 13px; margin-bottom: 14px; padding: 12px 14px; background: var(--bg); border-radius: 4px; border: 1px solid var(--border); }
-    .suggestion-meta .label { font-family: var(--mono); font-size: 10px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); align-self: start; padding-top: 2px; }
+    .suggestion-meta .label { font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 600;   color: var(--muted); align-self: start; padding-top: 2px; }
     .suggestion-meta .value { color: var(--ice); line-height: 1.5; }
     .suggestion-meta .value.empty { color: var(--muted); font-style: italic; }
     .suggestion-rationale { font-size: 13px; color: var(--slate); margin-bottom: 14px; padding: 12px 14px; background: var(--bg); border-radius: 4px; border-left: 2px solid var(--violet); }
-    .suggestion-rationale .label { font-family: var(--mono); font-size: 10px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--violet); margin-bottom: 6px; display: block; }
+    .suggestion-rationale .label { font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 700;   color: var(--violet); margin-bottom: 6px; display: block; }
 
     .alert-header { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 10px; flex-wrap: wrap; }
     .alert-tool { font-family: var(--display); font-size: 19px; font-weight: 700; color: var(--ice); letter-spacing: -0.2px; }
-    .alert-status { font-family: var(--mono); font-size: 10px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; padding: 3px 8px; border-radius: 3px; }
+    .alert-status { font-family:DM Sans,system-ui,sans-serif; font-size: 10px; font-weight: 600; letter-spacing:.04em; text-transform: uppercase; padding: 3px 8px; border-radius: 3px; }
     .alert-status.status-pending_review { background: var(--gold-dim); color: var(--gold); border: 1px solid var(--gold-border); }
     .alert-status.status-approved { background: var(--teal-dim); color: var(--teal); border: 1px solid var(--teal-border); }
     .alert-status.status-dismissed { background: rgba(138,157,176,0.08); color: var(--slate); border: 1px solid var(--border-md); }
@@ -134,18 +134,18 @@
     .alert-status.status-researched_added { background: var(--teal-dim); color: var(--teal); border: 1px solid var(--teal-border); }
     .alert-status.status-researched_rejected { background: rgba(138,157,176,0.08); color: var(--slate); border: 1px solid var(--border-md); }
 
-    .alert-change { display: inline-block; font-family: var(--mono); font-size: 10px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin-bottom: 14px; }
+    .alert-change { display: inline-block; font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 600;   color: var(--muted); margin-bottom: 14px; }
     .alert-diff { display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; font-size: 13px; margin-bottom: 14px; }
-    .alert-diff .label { font-family: var(--mono); font-size: 10px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); align-self: start; padding-top: 2px; }
+    .alert-diff .label { font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 600;   color: var(--muted); align-self: start; padding-top: 2px; }
     .alert-diff .value { color: var(--ice); line-height: 1.5; }
     .alert-diff .value.old { color: var(--slate); text-decoration: line-through; text-decoration-color: var(--muted); }
     .alert-reason { font-size: 13px; color: var(--slate); margin-bottom: 14px; padding: 12px 14px; background: var(--bg); border-radius: 4px; border: 1px solid var(--border); }
-    .alert-source { display: flex; align-items: center; gap: 12px; font-family: var(--mono); font-size: 11px; color: var(--muted); margin-bottom: 16px; flex-wrap: wrap; }
+    .alert-source { display: flex; align-items: center; gap: 12px; font-family:DM Sans,system-ui,sans-serif; font-size:13px; color: var(--muted); margin-bottom: 16px; flex-wrap: wrap; }
     .alert-source a { color: var(--teal); text-decoration: none; }
     .alert-source a:hover { text-decoration: underline; }
 
     .alert-actions { display: flex; gap: 10px; padding-top: 14px; border-top: 1px solid var(--border); }
-    .btn { font-family: var(--mono); font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; padding: 10px 18px; border: 1px solid transparent; border-radius: 4px; cursor: pointer; transition: all 0.15s; background: none; }
+    .btn { font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 700;   padding: 10px 18px; border: 1px solid transparent; border-radius: 4px; cursor: pointer; transition: all 0.15s; background: none; }
     .btn-approve { color: var(--teal); border-color: var(--teal-border); background: var(--teal-dim); }
     .btn-approve:hover { background: var(--teal); color: var(--bg); }
     .btn-research { color: var(--violet); border-color: var(--violet-border); background: var(--violet-dim); }
@@ -154,10 +154,10 @@
     .btn-dismiss:hover { color: var(--ice); border-color: var(--red-border); background: var(--red-dim); }
     .btn:disabled { opacity: 0.4; cursor: not-allowed; }
 
-    .empty { text-align: center; padding: 80px 32px; color: var(--muted); font-family: var(--mono); font-size: 13px; letter-spacing: 0.05em; }
-    .loading { text-align: center; padding: 80px 32px; color: var(--slate); font-family: var(--mono); font-size: 12px; letter-spacing: 0.05em; }
+    .empty { text-align: center; padding: 80px 32px; color: var(--muted); font-family:DM Sans,system-ui,sans-serif; font-size: 13px; letter-spacing: 0.05em; }
+    .loading { text-align: center; padding: 80px 32px; color: var(--slate); font-family:DM Sans,system-ui,sans-serif; font-size:13px; letter-spacing: 0.05em; }
 
-    .toast { position: fixed; bottom: 28px; right: 28px; background: var(--surface-2); border: 1px solid var(--teal-border); border-radius: 4px; padding: 14px 20px; font-family: var(--mono); font-size: 12px; color: var(--ice); box-shadow: 0 8px 24px rgba(0,0,0,0.4); max-width: 360px; z-index: 200; }
+    .toast { position: fixed; bottom: 28px; right: 28px; background: var(--surface-2); border: 1px solid var(--teal-border); border-radius: 4px; padding: 14px 20px; font-family:DM Sans,system-ui,sans-serif; font-size:13px; color: var(--ice); box-shadow: 0 8px 24px rgba(0,0,0,0.4); max-width: 360px; z-index: 200; }
     .toast.error { border-color: var(--red-border); color: var(--red); }
 
     .hidden { display: none !important; }

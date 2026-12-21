@@ -81,8 +81,8 @@ header.top {
 .wordmark .name .b { font-size:15px; font-weight:800; color: var(--ice); letter-spacing:-0.4px; margin-left:4px; }
 
 .top-meta {
-  font-family: var(--mono); font-size: 10px; font-weight:600; letter-spacing: 0.22em;
-  text-transform: uppercase; color: var(--muted);
+  font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight:600; 
+   color: var(--muted);
   display:flex; align-items:center; gap: 18px;
 }
 .top-meta .live-dot {
@@ -100,7 +100,7 @@ main {
 }
 
 .hero-block { margin-bottom: 36px; }
-.eyebrow { font-family: var(--mono); font-size: 11px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--teal); margin-bottom: 14px; }
+.eyebrow { font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 700;   color: var(--teal); margin-bottom: 14px; }
 .h1 { font-family: var(--serif); font-size: clamp(32px, 4.4vw, 48px); font-weight: 700; line-height: 1.1; letter-spacing: -0.5px; margin: 0 0 16px; color: var(--ice); }
 .h1 .em { color: var(--teal); font-style: italic; font-weight: 500; }
 .sub { font-family: var(--sans); font-size: 17px; line-height: 1.6; color: var(--slate); max-width: 760px; margin: 0; }
@@ -140,7 +140,7 @@ main {
 .btn-go:disabled { opacity: 0.4; cursor: not-allowed; box-shadow:none; }
 
 .quick-pick { margin-top: 14px; display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
-.quick-pick .label { font-family: var(--mono); font-size: 10px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); margin-right: 4px; }
+.quick-pick .label { font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 600;   color: var(--muted); margin-right: 4px; }
 .quick-pick button {
   font-family: var(--sans); font-size: 13px; font-weight: 500;
   background: transparent; color: var(--slate);
@@ -164,7 +164,7 @@ main {
 }
 .suggestions .opt:last-child { border-bottom: 0; }
 .suggestions .opt:hover, .suggestions .opt.focused { background: rgba(60,184,176,0.08); }
-.suggestions .opt .meta { font-family: var(--mono); font-size: 10px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--muted); }
+.suggestions .opt .meta { font-family:DM Sans,system-ui,sans-serif; font-size:13px;   color: var(--muted); }
 
 /* Results section */
 .results { margin-top: 56px; display: none; }
@@ -177,8 +177,8 @@ main {
 }
 .vendor-name { font-family: var(--serif); font-size: 36px; font-weight: 700; color: var(--ice); margin: 0; letter-spacing: -0.4px; }
 .vendor-risk {
-  font-family: var(--mono); font-size: 11px; font-weight: 700;
-  letter-spacing: 0.22em; text-transform: uppercase;
+  font-family:DM Sans,system-ui,sans-serif; font-size: 11px; font-weight: 700;
+  letter-spacing:.04em; text-transform: uppercase;
   padding: 5px 12px; border-radius: 100px;
   border: 1px solid currentColor;
 }
@@ -196,14 +196,14 @@ main {
   background: rgba(255,255,255,0.015);
   position: relative; overflow:hidden;
 }
-.layer-tag { font-family: var(--mono); font-size: 10px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--teal); margin-bottom: 14px; }
-.layer-title { font-family: var(--sans); font-size: 13px; font-weight: 500; color: var(--muted); margin: 0 0 6px; letter-spacing: 0.02em; text-transform: uppercase; }
+.layer-tag { font-family:DM Sans,system-ui,sans-serif; font-size: 10px; font-weight: 700; letter-spacing:.04em; text-transform: uppercase; color: var(--teal); margin-bottom: 14px; }
+.layer-title { font-family: var(--sans); font-size: 13px; font-weight: 500; color: var(--muted); margin: 0 0 6px; }
 .layer-value { font-family: var(--serif); font-size: 22px; font-weight: 600; color: var(--ice); margin: 0; letter-spacing: -0.2px; line-height: 1.25; }
 .layer-extra { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--border); font-size: 13px; color: var(--slate); line-height: 1.5; }
 .layer-extra .flag {
   display:inline-flex; align-items:center; gap:6px;
-  font-family: var(--mono); font-size: 10px; font-weight: 600; letter-spacing: 0.18em;
-  text-transform: uppercase; color: var(--red);
+  font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 600; 
+   color: var(--red);
   margin-right: 8px;
 }
 .layer-extra .flag .dot { width:6px; height:6px; border-radius: 2px; background: var(--red); }
@@ -235,10 +235,10 @@ main {
 .doc.show { display: block; animation: fadein .4s ease-out; }
 .doc-stamp {
   position: absolute; top: 22px; right: 28px;
-  font-family: var(--mono); font-size: 10px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase;
+  font-family:DM Sans,system-ui,sans-serif; font-size: 10px; font-weight: 700; letter-spacing:.04em; text-transform: uppercase;
   color: var(--teal); border: 1px solid var(--border-teal); padding: 4px 10px; border-radius: 4px;
 }
-.doc-meta { font-family: var(--mono); font-size: 11px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); margin-bottom: 10px; }
+.doc-meta { font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 600;   color: var(--muted); margin-bottom: 10px; }
 .doc-title { font-family: var(--serif); font-size: 26px; font-weight: 700; color: var(--ice); margin: 0 0 24px; letter-spacing: -0.3px; }
 .doc-body { font-family: var(--serif); font-size: 17px; line-height: 1.65; color: var(--ice); }
 .doc-body p { margin: 0 0 16px; }
@@ -280,7 +280,7 @@ main {
   align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap;
 }
 .full-pia-cta.show { display: flex; animation: fadein .4s ease-out; }
-.full-pia-cta .label { font-family: var(--mono); font-size: 10px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--teal); margin-bottom: 6px; }
+.full-pia-cta .label { font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 700;   color: var(--teal); margin-bottom: 6px; }
 .full-pia-cta h3 { font-family: var(--serif); font-size: 18px; font-weight: 600; color: var(--ice); margin: 0 0 4px; letter-spacing: -0.2px; }
 .full-pia-cta p { font-family: var(--sans); font-size: 13px; line-height: 1.5; color: var(--slate); margin: 0; }
 .full-pia-cta a {
@@ -293,7 +293,7 @@ main {
 .full-pia-cta a:hover { background: rgba(60,184,176,0.08); }
 .monitor .pulse { flex-shrink: 0; width: 12px; height: 12px; border-radius: 50%; background: var(--teal); box-shadow: 0 0 16px var(--teal); margin-top: 4px; animation: pulse 2.2s ease-in-out infinite; }
 .monitor .copy { flex: 1; }
-.monitor .copy .label { font-family: var(--mono); font-size: 10px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--teal); margin-bottom: 8px; }
+.monitor .copy .label { font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 700;   color: var(--teal); margin-bottom: 8px; }
 .monitor .copy h3 { font-family: var(--serif); font-size: 20px; font-weight: 600; color: var(--ice); margin: 0 0 8px; letter-spacing: -0.2px; }
 .monitor .copy p { font-family: var(--sans); font-size: 14px; line-height: 1.6; color: var(--slate); margin: 0; }
 
@@ -305,7 +305,7 @@ main {
   padding-top: 32px;
 }
 .capture.show { display: block; animation: fadein .4s ease-out; }
-.capture .label { font-family: var(--mono); font-size: 10px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--teal); margin-bottom: 12px; }
+.capture .label { font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 700;   color: var(--teal); margin-bottom: 12px; }
 .capture h3 { font-family: var(--serif); font-size: 24px; font-weight: 700; color: var(--ice); margin: 0 0 8px; letter-spacing: -0.3px; }
 .capture h3 .em { color: var(--teal); font-style: italic; font-weight: 500; }
 .capture p { font-family: var(--sans); font-size: 15px; line-height: 1.55; color: var(--slate); margin: 0 0 20px; max-width: 580px; }
@@ -339,13 +339,13 @@ footer.bottom {
   border-top: 1px solid var(--border);
   padding: 20px 36px;
   display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: center;
-  font-family: var(--mono); font-size: 10px; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase;
+  font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 600;  
   color: var(--muted);
 }
 footer.bottom .reset {
   background: transparent; border: 1px solid var(--border); color: var(--slate);
   padding: 8px 14px; border-radius: 4px; cursor: pointer;
-  font-family: var(--mono); font-size: 10px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase;
+  font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 600;  
   transition: all .15s;
 }
 footer.bottom .reset:hover { border-color: var(--teal); color: var(--ice); }

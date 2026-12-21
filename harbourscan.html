@@ -51,7 +51,7 @@
 
     /* ── Landing: Hero ──────────────────────────────────────────────── */
     .landing-hero { padding: 160px 52px 80px; max-width: 860px; margin: 0 auto; }
-    .landing-eyebrow { font-family: var(--mono); font-size: 11px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: var(--teal); margin-bottom: 28px; display: inline-flex; align-items: center; gap: 10px; }
+    .landing-eyebrow { font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 600;   color: var(--teal); margin-bottom: 28px; display: inline-flex; align-items: center; gap: 10px; }
     .landing-eyebrow::before { content: ''; width: 32px; height: 1px; background: var(--teal); opacity: 0.5; }
     .landing-hero h1 { font-family: var(--display); font-size: clamp(36px, 5vw, 52px); font-weight: 700; color: var(--ice); line-height: 1.08; letter-spacing: -1px; margin-bottom: 24px; }
     .landing-hero h1 em { font-style: italic; color: var(--gold); }
@@ -64,12 +64,12 @@
     /* ── Landing: Output Cards ──────────────────────────────────────── */
     .landing-outputs { max-width: 960px; margin: 0 auto; padding: 64px 52px 80px; }
     .landing-outputs-intro { max-width: 700px; margin: 0 auto 48px; text-align: center; }
-    .landing-outputs-intro .label { font-family: var(--mono); font-size: 10px; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: var(--teal); margin-bottom: 12px; }
+    .landing-outputs-intro .label { font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 600;   color: var(--teal); margin-bottom: 12px; }
     .landing-outputs-intro p { font-size: 15px; color: var(--muted); line-height: 1.7; }
     .output-card { background: var(--surface); border: 1px solid var(--border-md); border-radius: 12px; overflow: hidden; margin-bottom: 32px; transition: border-color 0.3s; }
     .output-card:hover { border-color: rgba(60,184,176,0.2); }
     .output-header { padding: 36px 40px 0; }
-    .output-label { font-family: var(--mono); font-size: 10px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; margin-bottom: 12px; }
+    .output-label { font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 600;   margin-bottom: 12px; }
     .output-label-teal { color: var(--teal); }
     .output-label-gold { color: var(--gold); }
     .output-label-ice { color: var(--ice); }
@@ -77,7 +77,7 @@
     .output-summary { font-size: 15px; color: var(--slate); line-height: 1.75; max-width: 600px; }
     .output-body { padding: 28px 40px 36px; }
     .output-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
-    .output-col-title { font-family: var(--mono); font-size: 10px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); margin-bottom: 14px; }
+    .output-col-title { font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 600;   color: var(--muted); margin-bottom: 14px; }
     .output-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
     .output-list li { font-size: 14px; color: var(--slate); line-height: 1.6; padding-left: 18px; position: relative; }
     .output-list li::before { content: '→'; position: absolute; left: 0; color: var(--teal); font-size: 12px; }
@@ -114,7 +114,7 @@
     .footer-inner { max-width: 1120px; margin: 0 auto; padding: 0 48px; display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 48px; }
     .footer-logo { display: flex; align-items: center; gap: 9px; margin-bottom: 10px; }
     .footer-desc { font-size: 13px; color: var(--muted); line-height: 1.7; max-width: 250px; }
-    .footer-col-title { font-family: var(--mono); font-size: 10px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted); margin-bottom: 16px; }
+    .footer-col-title { font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 600;   color: var(--muted); margin-bottom: 16px; }
     .footer-links { list-style: none; display: flex; flex-direction: column; gap: 10px; }
     .footer-links a { font-size: 13px; color: var(--slate); text-decoration: none; }
     .footer-bottom { max-width: 1120px; margin: 32px auto 0; padding: 20px 48px 0; border-top: 1px solid var(--border); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
@@ -182,8 +182,8 @@
 
     /* ── Nav ──────────────────────────────────────────────────────── */
     #wizardSection .nav-divider { width: 1px; height: 18px; background: var(--border-md); margin: 0 14px; }
-    .nav-sub { font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
-    .nav-badge { font-size: 10px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--teal); background: var(--teal-dim); border: 1px solid var(--teal-border); padding: 4px 10px; border-radius: 3px; }
+    .nav-sub { font-size:13px; font-weight: 600; color: var(--muted); }
+    .nav-badge { font-size: 10px; font-weight: 700; letter-spacing:.04em; text-transform: uppercase; color: var(--teal); background: var(--teal-dim); border: 1px solid var(--teal-border); padding: 4px 10px; border-radius: 3px; }
 
     /* ── App Shell ────────────────────────────────────────────────── */
     .app { max-width: 880px; margin: 0 auto; padding: 100px 32px 80px; min-height: 100vh; }
@@ -192,7 +192,7 @@
     .progress { display: flex; align-items: center; margin-bottom: 48px; }
     .progress-step { display: flex; align-items: center; gap: 8px; cursor: default; }
     .progress-num { width: 30px; height: 30px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; border: 2px solid var(--border-md); color: var(--muted); background: transparent; transition: all 0.35s; flex-shrink: 0; }
-    .progress-label { font-size: 11px; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); transition: color 0.35s; white-space: nowrap; }
+    .progress-label { font-size:13px; font-weight: 600; color: var(--muted); transition: color 0.35s; white-space: nowrap; }
     .progress-line { flex: 1; height: 1px; background: var(--border-md); margin: 0 10px; min-width: 12px; transition: background 0.35s; }
     .progress-step.active .progress-num { border-color: var(--teal); color: var(--midnight); background: var(--teal); }
     .progress-step.active .progress-label { color: var(--teal); }
@@ -206,7 +206,7 @@
     .step.visible { display: block; }
     @keyframes stepIn { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
 
-    .step-eyebrow { font-size: 10px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--teal); margin-bottom: 12px; }
+    .step-eyebrow { font-size:13px; font-weight: 700; color: var(--teal); margin-bottom: 12px; }
     .step-title { font-size: clamp(26px, 3.5vw, 36px); font-weight: 800; color: var(--ice); line-height: 1.15; letter-spacing: -0.8px; margin-bottom: 10px; }
     .step-title em { font-style: italic; font-weight: 400; font-family: Georgia, serif; color: var(--teal); }
     .step-sub { font-size: 14px; color: var(--muted); line-height: 1.65; margin-bottom: 36px; max-width: 600px; }
@@ -214,7 +214,7 @@
     /* ── Form Fields ──────────────────────────────────────────────── */
     .field { margin-bottom: 22px; }
     .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-    .field-label { display: block; font-size: 11px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--slate); margin-bottom: 7px; }
+    .field-label { display: block; font-size:13px; font-weight: 700; color: var(--slate); margin-bottom: 7px; }
     .field-input, .field-select {
       width: 100%; font-family: var(--font); font-size: 14px; color: var(--ice);
       background: var(--navy); border: 1px solid var(--border-md); border-radius: 5px;
@@ -258,7 +258,7 @@
     .tally-num.t-review { color: var(--gold); }
     .tally-num.t-non_exposed { color: #5B9BD5; }
     .tally-num.t-canadian { color: var(--teal); }
-    .tally-label { font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-top: 4px; }
+    .tally-label { font-size:13px; font-weight: 600; color: var(--muted); margin-top: 4px; }
 
     .selected-tools { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; min-height: 40px; }
     .tool-chip { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; padding: 6px 12px; border-radius: 4px; cursor: default; }
@@ -277,7 +277,7 @@
     .q-tool-name { font-size: 20px; font-weight: 800; color: var(--ice); }
     .q-tool-jurisdiction { font-size: 12px; color: var(--muted); margin-top: 2px; }
     .q-section { margin-bottom: 24px; }
-    .q-section-label { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--teal); margin-bottom: 12px; }
+    .q-section-label { font-size:13px; font-weight: 700; color: var(--teal); margin-bottom: 12px; }
     .q-section-help { font-size: 12px; color: var(--muted); margin-bottom: 12px; line-height: 1.5; }
     .q-checks { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
     .q-check { display: flex; align-items: flex-start; gap: 10px; padding: 10px 14px; border-radius: 5px; cursor: pointer; border: 1px solid transparent; transition: all 0.2s; }
@@ -299,7 +299,7 @@
     .dash-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 32px; }
     .dash-stat { background: var(--navy); border: 1px solid var(--border-md); border-radius: 6px; padding: 20px; text-align: center; }
     .dash-stat-num { font-size: 36px; font-weight: 800; line-height: 1; }
-    .dash-stat-label { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin-top: 6px; }
+    .dash-stat-label { font-size:13px; font-weight: 600; color: var(--muted); margin-top: 6px; }
 
     .gap-list { margin-bottom: 32px; }
     .gap-item { display: flex; align-items: flex-start; gap: 14px; padding: 16px 20px; background: var(--navy); border: 1px solid var(--border-md); border-radius: 6px; margin-bottom: 8px; }
@@ -312,11 +312,11 @@
     .gap-tool { font-size: 11px; color: var(--slate); font-weight: 600; margin-top: 4px; }
 
     .tool-register { width: 100%; border-collapse: collapse; margin-bottom: 32px; }
-    .tool-register th { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border-md); }
+    .tool-register th { font-size:13px; font-weight: 700; color: var(--muted); text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border-md); }
     .tool-register td { font-size: 12px; color: var(--ice); padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
     .tool-register tr:hover td { background: rgba(60,184,176,0.03); }
 
-    .badge { display: inline-block; font-size: 9px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; padding: 3px 8px; border-radius: 3px; white-space: nowrap; }
+    .badge { display: inline-block; font-size: 9px; font-weight: 700; letter-spacing:.04em; text-transform: uppercase; padding: 3px 8px; border-radius: 3px; white-space: nowrap; }
     .badge-exposed { background: var(--red-dim); color: var(--red); border: 1px solid var(--red-border); }
     .badge-review { background: var(--gold-dim); color: var(--gold); border: 1px solid var(--gold-border); }
     .badge-non_exposed { background: rgba(91,155,213,0.1); color: #5B9BD5; border: 1px solid rgba(91,155,213,0.2); }
@@ -338,7 +338,7 @@
     .r-section-title { font-size: 14px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: #3CB8B0; margin-bottom: 12px; padding-bottom: 6px; border-bottom: 1px solid #e0e0e0; }
     .r-text { font-size: 13px; color: #333; line-height: 1.7; margin-bottom: 8px; }
     .r-table { width: 100%; border-collapse: collapse; font-size: 11px; margin-bottom: 16px; }
-    .r-table th { background: #f5f5f5; color: #333; font-weight: 700; text-align: left; padding: 8px 10px; border: 1px solid #ddd; text-transform: uppercase; letter-spacing: 0.04em; font-size: 10px; }
+    .r-table th { background: #f5f5f5; color: #333; font-weight: 700; text-align: left; padding: 8px 10px; border: 1px solid #ddd; text-transform: uppercase; letter-spacing:.04em; font-size: 10px; }
     .r-table td { padding: 8px 10px; border: 1px solid #ddd; color: #333; vertical-align: top; }
     .r-table tr:nth-child(even) td { background: #fafafa; }
     .r-badge { display: inline-block; font-size: 9px; font-weight: 700; padding: 2px 6px; border-radius: 2px; text-transform: uppercase; }
@@ -436,14 +436,14 @@
           <a href="#" class="landing-hero-cta" onclick="startAssessment(); return false;" style="margin-top:0;">Check Your Stack &rarr;</a>
           <p style="font-size:11px;color:var(--muted);margin-top:12px;">Free &middot; No signup required to see your results</p>
           <div style="display:flex;gap:24px;margin-top:20px;flex-wrap:wrap;">
-            <div style="text-align:center;"><div style="font-size:18px;font-weight:800;color:var(--ice);line-height:1.2;">789</div><div style="font-size:9px;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);">Tools mapped</div></div>
-            <div style="text-align:center;"><div style="font-size:18px;font-weight:800;color:var(--ice);line-height:1.2;">CA</div><div style="font-size:9px;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);">Built for Canada</div></div>
-            <div style="text-align:center;"><div style="font-size:18px;font-weight:800;color:var(--ice);line-height:1.2;">100%</div><div style="font-size:9px;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);">Independent</div></div>
+            <div style="text-align:center;"><div style="font-size:18px;font-weight:800;color:var(--ice);line-height:1.2;">789</div><div style="font-size:13px;color:var(--muted);">Tools mapped</div></div>
+            <div style="text-align:center;"><div style="font-size:18px;font-weight:800;color:var(--ice);line-height:1.2;">CA</div><div style="font-size:13px;color:var(--muted);">Built for Canada</div></div>
+            <div style="text-align:center;"><div style="font-size:18px;font-weight:800;color:var(--ice);line-height:1.2;">100%</div><div style="font-size:13px;color:var(--muted);">Independent</div></div>
           </div>
         </div>
         <!-- Right: mini scan preview -->
         <div>
-          <div style="font-family:var(--mono);font-size:9px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:var(--muted);margin-bottom:12px;">Example scan output</div>
+          <div style="font-family:DM Sans,system-ui,sans-serif;font-size:13px;font-weight:600;color:var(--muted);margin-bottom:12px;">Example scan output</div>
           <div style="background:var(--surface);border:1px solid var(--border-md);border-radius:8px;overflow:hidden;">
             <!-- Mini stat bar -->
             <div style="display:grid;grid-template-columns:1fr 1fr 1fr;border-bottom:1px solid var(--border);">
@@ -454,28 +454,28 @@
             <!-- Tool rows -->
             <div style="padding:10px 14px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--border);">
               <div style="display:flex;align-items:center;gap:8px;"><div style="width:6px;height:6px;border-radius:50%;background:var(--red);flex-shrink:0;"></div><span style="font-size:11px;font-weight:600;color:var(--ice);">Zoom</span></div>
-              <span style="font-family:var(--mono);font-size:9px;padding:2px 6px;background:var(--red-dim);color:var(--red);border-radius:3px;">US · CLOUD Act</span>
+              <span style="font-family:DM Sans,system-ui,sans-serif;font-size:13px;padding:2px 6px;background:var(--red-dim);color:var(--red);border-radius:3px;">US · CLOUD Act</span>
             </div>
             <div style="padding:10px 14px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--border);">
               <div style="display:flex;align-items:center;gap:8px;"><div style="width:6px;height:6px;border-radius:50%;background:var(--red);flex-shrink:0;"></div><span style="font-size:11px;font-weight:600;color:var(--ice);">Dropbox</span></div>
-              <span style="font-family:var(--mono);font-size:9px;padding:2px 6px;background:var(--red-dim);color:var(--red);border-radius:3px;">US · CLOUD Act</span>
+              <span style="font-family:DM Sans,system-ui,sans-serif;font-size:13px;padding:2px 6px;background:var(--red-dim);color:var(--red);border-radius:3px;">US · CLOUD Act</span>
             </div>
             <div style="padding:10px 14px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--border);">
               <div style="display:flex;align-items:center;gap:8px;"><div style="width:6px;height:6px;border-radius:50%;background:var(--gold);flex-shrink:0;"></div><span style="font-size:11px;font-weight:600;color:var(--ice);">Microsoft 365</span></div>
-              <span style="font-family:var(--mono);font-size:9px;padding:2px 6px;background:var(--gold-dim);color:var(--gold);border-radius:3px;">US · CA res. available</span>
+              <span style="font-family:DM Sans,system-ui,sans-serif;font-size:13px;padding:2px 6px;background:var(--gold-dim);color:var(--gold);border-radius:3px;">US · CA res. available</span>
             </div>
             <div style="padding:10px 14px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--border);">
               <div style="display:flex;align-items:center;gap:8px;"><div style="width:6px;height:6px;border-radius:50%;background:var(--red);flex-shrink:0;"></div><span style="font-size:11px;font-weight:600;color:var(--ice);">Notion</span></div>
-              <span style="font-family:var(--mono);font-size:9px;padding:2px 6px;background:var(--red-dim);color:var(--red);border-radius:3px;">US · CLOUD Act</span>
+              <span style="font-family:DM Sans,system-ui,sans-serif;font-size:13px;padding:2px 6px;background:var(--red-dim);color:var(--red);border-radius:3px;">US · CLOUD Act</span>
             </div>
             <div style="padding:10px 14px;display:flex;align-items:center;justify-content:space-between;">
               <div style="display:flex;align-items:center;gap:8px;"><div style="width:6px;height:6px;border-radius:50%;background:var(--teal);flex-shrink:0;"></div><span style="font-size:11px;font-weight:600;color:var(--ice);">Clio</span></div>
-              <span style="font-family:var(--mono);font-size:9px;padding:2px 6px;background:var(--teal-dim);color:var(--teal);border-radius:3px;">Canadian</span>
+              <span style="font-family:DM Sans,system-ui,sans-serif;font-size:13px;padding:2px 6px;background:var(--teal-dim);color:var(--teal);border-radius:3px;">Canadian</span>
             </div>
             <!-- Compliance gap warning -->
             <div style="padding:10px 14px;background:rgba(224,96,80,0.06);border-top:1px solid rgba(224,96,80,0.15);display:flex;align-items:center;gap:8px;">
               <span style="font-size:11px;">&#x26A0;</span>
-              <span style="font-family:var(--mono);font-size:9px;font-weight:600;color:var(--red);letter-spacing:0.02em;">3 tools require TIAs &middot; 0 documented</span>
+              <span style="font-family:DM Sans,system-ui,sans-serif;font-size:13px;font-weight:600;color:var(--red);letter-spacing:0.02em;">3 tools require TIAs &middot; 0 documented</span>
             </div>
           </div>
           <p style="font-size:10px;color:var(--muted);margin-top:10px;">Built on the <span class="uh-stat" data-stat="totalTools">789</span>-tool <a href="/research/canadian-technology-sovereignty-index" style="color:var(--slate);text-decoration:none;border-bottom:1px solid var(--border-md);">Canadian Technology Sovereignty Index</a></p>
@@ -889,7 +889,7 @@
       <!-- ═══════════════════════════════════════════════════════ -->
       <!-- ── UPSELL CARD ── -->
       <div style="background:var(--surface); border:2px solid rgba(60,184,176,0.3); border-radius:12px; padding:48px 40px; text-align:center; margin-bottom:40px;" id="paywallCard">
-        <div style="display:inline-block; font-size:9px; font-weight:700; text-transform:uppercase; letter-spacing:0.12em; padding:4px 12px; background:rgba(60,184,176,0.1); color:var(--teal); border-radius:3px; border:1px solid rgba(60,184,176,0.2); margin-bottom:20px;">Next steps</div>
+        <div style="display:inline-block; font-size:13px; font-weight:700; padding:4px 12px; background:rgba(60,184,176,0.1); color:var(--teal); border-radius:3px; border:1px solid rgba(60,184,176,0.2); margin-bottom:20px;">Next steps</div>
         <div style="font-size:22px; font-weight:800; color:var(--ice); margin-bottom:12px; letter-spacing:-0.3px;">Document your exposure</div>
         <p style="font-size:15px; color:var(--ice); line-height:1.7; max-width:560px; margin:0 auto 20px;" id="paywallDynamic">Your scan results are ready to be documented.</p>
         <p style="font-size:14px; color:var(--slate); line-height:1.7; max-width:560px; margin:0 auto 28px;">Canadian organizations are required under Quebec&rsquo;s Law 25 to complete Transfer Impact Assessments for any personal data processed by foreign-jurisdiction vendors. Penalties reach $25 million or 4% of worldwide turnover.</p>
@@ -897,7 +897,7 @@
         <!-- Two options side by side -->
         <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px; max-width:560px; margin:0 auto 28px; text-align:left;">
           <div style="background:rgba(60,184,176,0.04); border:1px solid rgba(60,184,176,0.15); border-radius:8px; padding:20px 24px;">
-            <div style="font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; color:var(--teal); margin-bottom:8px;">Compliance Reports</div>
+            <div style="font-size:13px; font-weight:700; color:var(--teal); margin-bottom:8px;">Compliance Reports</div>
             <div style="font-size:28px; font-weight:800; color:var(--ice); margin-bottom:4px;">From $99</div>
             <div style="font-size:13px; color:var(--slate); line-height:1.6; margin-bottom:16px;">
               &rarr; Transfer Impact Assessment (Law 25)<br/>
@@ -908,7 +908,7 @@
             <a href="/comply" style="display:block; text-align:center; font-size:13px; font-weight:800; color:var(--bg); background:var(--teal); padding:14px 24px; border-radius:4px; text-decoration:none; transition:background 0.2s, transform 0.15s;" onmouseover="this.style.background='#47cec5';this.style.transform='translateY(-1px)'" onmouseout="this.style.background='#3CB8B0';this.style.transform='translateY(0)'">Browse Reports &rarr;</a>
           </div>
           <div style="background:rgba(201,168,76,0.04); border:1px solid rgba(201,168,76,0.15); border-radius:8px; padding:20px 24px;">
-            <div style="font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; color:var(--gold); margin-bottom:8px;">Consulting</div>
+            <div style="font-size:13px; font-weight:700; color:var(--gold); margin-bottom:8px;">Consulting</div>
             <div style="font-size:28px; font-weight:800; color:var(--ice); margin-bottom:4px;">Custom</div>
             <div style="font-size:13px; color:var(--slate); line-height:1.6; margin-bottom:16px;">
               &rarr; Full sovereignty assessment<br/>
@@ -935,7 +935,7 @@
 
         <!-- Section-by-section breakdown -->
         <div style="margin-bottom:40px;">
-          <div style="font-family:var(--mono); font-size:10px; font-weight:600; letter-spacing:0.18em; text-transform:uppercase; color:var(--teal); margin-bottom:24px;">What's in your HarbourScan Report</div>
+          <div style="font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight:600;   color:var(--teal); margin-bottom:24px;">What's in your HarbourScan Report</div>
 
           <!-- Section 1 -->
           <div style="background:var(--surface); border:1px solid var(--border-md); border-radius:8px; padding:24px; margin-bottom:12px;">
@@ -944,7 +944,7 @@
                 <div style="font-size:15px; font-weight:700; color:var(--ice); margin-bottom:6px;">1. Compliance Gap Analysis</div>
                 <p style="font-size:13px; color:var(--slate); line-height:1.7; margin:0;">Every compliance gap in your stack — what’s missing, how serious it is, and which regulation it violates. The list your privacy officer or legal team needs to start fixing things. Your report found <strong style="color:var(--red);" id="previewGapCount">0</strong> gaps.</p>
               </div>
-              <span style="font-size:9px; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; padding:4px 10px; border-radius:3px; color:var(--red); background:rgba(224,96,80,0.1); border:1px solid rgba(224,96,80,0.2); white-space:nowrap; margin-left:16px;">Critical</span>
+              <span style="font-size:13px; font-weight:700; padding:4px 10px; border-radius:3px; color:var(--red); background:rgba(224,96,80,0.1); border:1px solid rgba(224,96,80,0.2); white-space:nowrap; margin-left:16px;">Critical</span>
             </div>
           </div>
 
@@ -965,7 +965,7 @@
                 <div style="font-size:15px; font-weight:700; color:var(--ice); margin-bottom:6px;">3. Transfer Impact Assessment (TIA / PIA) Guidance</div>
                 <p style="font-size:13px; color:var(--slate); line-height:1.7; margin:0;">For any foreign-controlled SaaS in your stack, HarbourScan identifies where a TIA or PIA is likely required based on your province's regulatory framework, and what factors regulators expect you to document. Includes jurisdictional exposure, vendor control analysis, and safeguard considerations. <strong style="color:var(--gold);" id="previewTIACount">0</strong> tools in your stack require assessment.</p>
               </div>
-              <span style="font-size:9px; font-weight:700; text-transform:uppercase; letter-spacing:0.05em; padding:4px 10px; border-radius:3px; color:var(--gold); background:rgba(201,168,76,0.1); border:1px solid rgba(201,168,76,0.2); white-space:nowrap; margin-left:16px;">Law 25</span>
+              <span style="font-size:13px; font-weight:700; padding:4px 10px; border-radius:3px; color:var(--gold); background:rgba(201,168,76,0.1); border:1px solid rgba(201,168,76,0.2); white-space:nowrap; margin-left:16px;">Law 25</span>
             </div>
           </div>
 
@@ -1003,7 +1003,7 @@
         <!-- ═══════════════════════════════════════════════════════ -->
         <div style="background:var(--surface); border:1px solid rgba(60,184,176,0.2); border-radius:12px; padding:40px; margin-bottom:32px;">
           <div style="text-align:center; margin-bottom:32px;">
-            <div style="font-family:var(--mono); font-size:10px; font-weight:600; letter-spacing:0.18em; text-transform:uppercase; color:var(--teal); margin-bottom:12px;">What comes next</div>
+            <div style="font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight:600;   color:var(--teal); margin-bottom:12px;">What comes next</div>
             <div style="font-size:18px; font-weight:700; color:var(--ice); margin-bottom:8px;">Document your compliance</div>
             <div id="pricingScanSummary" style="font-size:13px; color:var(--slate); max-width:520px; margin:0 auto 12px; line-height:1.6;"></div>
             <div style="font-size:13px; color:var(--muted); max-width:520px; margin:0 auto;">Canadian organizations are required under Law 25 to complete Transfer Impact Assessments for foreign-jurisdiction vendors.</div>
@@ -1013,8 +1013,8 @@
           <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-bottom:32px;">
             <!-- Compliance Reports -->
             <div style="background:var(--bg); border:2px solid var(--teal); border-radius:8px; padding:24px; position:relative;">
-              <div style="position:absolute; top:-10px; right:16px; font-size:9px; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; padding:3px 10px; background:var(--teal); color:var(--bg); border-radius:3px;">Self-serve</div>
-              <div style="font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:0.12em; color:var(--teal); margin-bottom:8px;">Compliance Reports</div>
+              <div style="position:absolute; top:-10px; right:16px; font-size:13px; font-weight:700; padding:3px 10px; background:var(--teal); color:var(--bg); border-radius:3px;">Self-serve</div>
+              <div style="font-size:13px; font-weight:700; color:var(--teal); margin-bottom:8px;">Compliance Reports</div>
               <div style="font-size:28px; font-weight:800; color:var(--ice); margin-bottom:4px;">From $99</div>
               <div style="font-size:11px; color:var(--muted); margin-bottom:16px;">Immediate PDF delivery</div>
               <div style="font-size:13px; color:var(--slate); line-height:1.7; margin-bottom:20px;">TIA and PIA reports pre-built with jurisdictional data from our 789-tool database. Required under Law 25. Penalties reach $25M or 4% of worldwide turnover.</div>
@@ -1022,8 +1022,8 @@
             </div>
             <!-- Consulting -->
             <div style="background:var(--bg); border:2px solid var(--gold); border-radius:8px; padding:24px; position:relative;">
-              <div style="position:absolute; top:-10px; right:16px; font-size:9px; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; padding:3px 10px; background:var(--gold); color:var(--bg); border-radius:3px;">Full service</div>
-              <div style="font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:0.12em; color:var(--gold); margin-bottom:8px;">Consulting &amp; Advisory</div>
+              <div style="position:absolute; top:-10px; right:16px; font-size:13px; font-weight:700; padding:3px 10px; background:var(--gold); color:var(--bg); border-radius:3px;">Full service</div>
+              <div style="font-size:13px; font-weight:700; color:var(--gold); margin-bottom:8px;">Consulting &amp; Advisory</div>
               <div style="font-size:28px; font-weight:800; color:var(--ice); margin-bottom:4px;">Custom</div>
               <div style="font-size:11px; color:var(--muted); margin-bottom:16px;">Scoped to your environment</div>
               <div style="font-size:13px; color:var(--slate); line-height:1.7; margin-bottom:20px;">Full sovereignty assessment, remediation roadmap, board-ready documentation, and ongoing monitoring. For complex environments handling sensitive data.</div>
@@ -1038,19 +1038,19 @@
               <div style="font-size:13px; color:var(--muted);">Tell us about your environment and we&rsquo;ll scope the right engagement.</div>
             </div>
             <div style="margin-bottom:16px;">
-              <label style="display:block; font-size:11px; font-weight:600; text-transform:uppercase; letter-spacing:0.08em; color:var(--muted); margin-bottom:6px;">Name</label>
+              <label style="display:block; font-size:13px; font-weight:600; color:var(--muted); margin-bottom:6px;">Name</label>
               <input type="text" id="intakeName" style="width:100%; padding:12px 14px; background:var(--bg); border:1px solid var(--border-md); border-radius:6px; color:var(--ice); font-size:14px; font-family:var(--body); outline:none;" placeholder="Your full name" />
             </div>
             <div style="margin-bottom:16px;">
-              <label style="display:block; font-size:11px; font-weight:600; text-transform:uppercase; letter-spacing:0.08em; color:var(--muted); margin-bottom:6px;">Organization</label>
+              <label style="display:block; font-size:13px; font-weight:600; color:var(--muted); margin-bottom:6px;">Organization</label>
               <input type="text" id="intakeOrg" style="width:100%; padding:12px 14px; background:var(--bg); border:1px solid var(--border-md); border-radius:6px; color:var(--ice); font-size:14px; font-family:var(--body); outline:none;" placeholder="Organization name" />
             </div>
             <div style="margin-bottom:16px;">
-              <label style="display:block; font-size:11px; font-weight:600; text-transform:uppercase; letter-spacing:0.08em; color:var(--muted); margin-bottom:6px;">Email</label>
+              <label style="display:block; font-size:13px; font-weight:600; color:var(--muted); margin-bottom:6px;">Email</label>
               <input type="email" id="intakeEmail" style="width:100%; padding:12px 14px; background:var(--bg); border:1px solid var(--border-md); border-radius:6px; color:var(--ice); font-size:14px; font-family:var(--body); outline:none;" placeholder="you@organization.ca" />
             </div>
             <div style="margin-bottom:16px;">
-              <label style="display:block; font-size:11px; font-weight:600; text-transform:uppercase; letter-spacing:0.08em; color:var(--muted); margin-bottom:6px;">Province / Jurisdiction</label>
+              <label style="display:block; font-size:13px; font-weight:600; color:var(--muted); margin-bottom:6px;">Province / Jurisdiction</label>
               <select id="intakeProvince" style="width:100%; padding:12px 14px; background:var(--bg); border:1px solid var(--border-md); border-radius:6px; color:var(--ice); font-size:14px; font-family:var(--body); outline:none; appearance:none; -webkit-appearance:none;">
                 <option value="">Select province</option>
                 <option value="AB">Alberta</option>
@@ -1070,7 +1070,7 @@
               </select>
             </div>
             <div style="margin-bottom:24px;">
-              <label style="display:block; font-size:11px; font-weight:600; text-transform:uppercase; letter-spacing:0.08em; color:var(--muted); margin-bottom:6px;">Anything we should know about your environment? <span style="font-weight:400; text-transform:none; letter-spacing:0;">(optional)</span></label>
+              <label style="display:block; font-size:13px; font-weight:600; color:var(--muted); margin-bottom:6px;">Anything we should know about your environment? <span style="font-weight:400; text-transform:none; letter-spacing:0;">(optional)</span></label>
               <textarea id="intakeNotes" rows="3" style="width:100%; padding:12px 14px; background:var(--bg); border:1px solid var(--border-md); border-radius:6px; color:var(--ice); font-size:14px; font-family:var(--body); outline:none; resize:vertical;" placeholder="e.g., number of tools, regulatory context, timeline"></textarea>
             </div>
             <button onclick="submitReportRequest()" class="btn btn-primary" style="width:100%; font-size:14px; padding:16px 32px; text-decoration:none; cursor:pointer; border:none;">Request Scoping Call →</button>
@@ -1472,7 +1472,7 @@
     let regHTML = '';
     if (reg.province) {
       regHTML = `<div style="background:var(--surface); border:1px solid var(--border-md); border-radius:8px; padding:24px; margin-bottom:8px;">
-        <div style="font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; color:var(--teal); margin-bottom:12px;">Applicable Regulatory Framework</div>
+        <div style="font-size:13px; font-weight:700; color:var(--teal); margin-bottom:12px;">Applicable Regulatory Framework</div>
         ${reg.laws ? reg.laws.map(l => `<p style="font-size:13px; color:var(--slate); line-height:1.7; margin-bottom:6px;"><strong style="color:var(--ice);">${l.name}</strong> — ${l.notes}</p>`).join('') : ''}
         ${reg.authority ? `<p style="font-size:13px; color:var(--slate); margin-bottom:6px;"><strong style="color:var(--ice);">Regulator:</strong> ${reg.authority.name}</p>` : ''}
         ${reg.maxPenalty ? `<p style="font-size:13px; color:var(--slate);"><strong style="color:var(--ice);">Max penalty:</strong> ${reg.maxPenalty}</p>` : ''}
@@ -1489,7 +1489,7 @@
           <span style="font-size:14px; font-weight:600; color:var(--ice);">${t.name}</span>
           <span style="font-size:12px; color:var(--muted); margin-left:8px;">${t.parent}</span>
         </div>
-        <span style="font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:0.06em; padding:4px 10px; border-radius:3px; color:${riskColor}; background:${riskColor}15; border:1px solid ${riskColor}33;">${riskLabel}</span>
+        <span style="font-size:13px; font-weight:700; padding:4px 10px; border-radius:3px; color:${riskColor}; background:${riskColor}15; border:1px solid ${riskColor}33;">${riskLabel}</span>
       </div>`;
     }).join('');
     document.getElementById('freeToolList').innerHTML = `<div style="border:1px solid var(--border-md); border-radius:8px; overflow:hidden;">${toolListHTML}</div>`;
@@ -1498,19 +1498,19 @@
     let summaryHTML = `<div style="display:grid; grid-template-columns:1fr 1fr; gap:16px;">`;
     summaryHTML += `<div style="background:var(--surface); border:1px solid var(--border-md); border-radius:8px; padding:24px; text-align:center;">
       <div style="font-family:var(--mono); font-size:36px; font-weight:800; color:var(--red);">${critical}</div>
-      <div style="font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:0.08em; margin-top:4px;">Critical Compliance Gaps</div>
+      <div style="font-size:13px; color:var(--muted); margin-top:4px;">Critical Compliance Gaps</div>
       <div style="font-size:12px; color:var(--slate); margin-top:8px;">${gaps.length} total findings identified</div>
     </div>`;
     if (isQuebec) {
       summaryHTML += `<div style="background:var(--surface); border:1px solid var(--border-md); border-radius:8px; padding:24px; text-align:center;">
         <div style="font-family:var(--mono); font-size:36px; font-weight:800; color:var(--gold);">${tiaRequired}</div>
-        <div style="font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:0.08em; margin-top:4px;">TIAs Required</div>
+        <div style="font-size:13px; color:var(--muted); margin-top:4px;">TIAs Required</div>
         <div style="font-size:12px; color:var(--slate); margin-top:8px;">Law 25 mandates TIAs for cross-border transfers</div>
       </div>`;
     } else {
       summaryHTML += `<div style="background:var(--surface); border:1px solid var(--border-md); border-radius:8px; padding:24px; text-align:center;">
         <div style="font-family:var(--mono); font-size:36px; font-weight:800; color:var(--gold);">${gaps.length - critical}</div>
-        <div style="font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:0.08em; margin-top:4px;">Additional Findings</div>
+        <div style="font-size:13px; color:var(--muted); margin-top:4px;">Additional Findings</div>
         <div style="font-size:12px; color:var(--slate); margin-top:8px;">Requiring review and remediation</div>
       </div>`;
     }
@@ -1554,7 +1554,7 @@
     const remActions = generateRemediation();
     const remPreview = remActions.slice(0, 4).map((r, i) => `
       <div style="display:flex; gap:12px; align-items:flex-start; padding:10px 0; border-bottom:1px solid var(--border);">
-        <span style="font-family:var(--mono); font-size:13px; font-weight:700; color:var(--teal);">${i + 1}</span>
+        <span style="font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight:700; color:var(--teal);">${i + 1}</span>
         <div>
           <div style="font-size:13px; color:var(--ice);">${r.action}</div>
           <div style="font-size:11px; color:${r.priority === 'Critical' ? 'var(--red)' : 'var(--gold)'}; margin-top:2px;">${r.priority}</div>
@@ -2127,7 +2127,7 @@
       .r-section{margin-bottom:28px;} .r-section-title{font-size:14px;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;color:#3CB8B0;margin-bottom:12px;padding-bottom:6px;border-bottom:1px solid #e0e0e0;}
       .r-text{font-size:13px;color:#333;line-height:1.7;margin-bottom:8px;}
       .r-table{width:100%;border-collapse:collapse;font-size:11px;margin-bottom:16px;}
-      .r-table th{background:#f5f5f5;color:#333;font-weight:700;text-align:left;padding:8px 10px;border:1px solid #ddd;text-transform:uppercase;letter-spacing:0.04em;font-size:10px;}
+      .r-table th{background:#f5f5f5;color:#333;font-weight:700;text-align:left;padding:8px 10px;border:1px solid #ddd;text-transform:uppercase;letter-spacing:.04em;font-size:10px;}
       .r-table td{padding:8px 10px;border:1px solid #ddd;color:#333;vertical-align:top;}
       .r-table tr:nth-child(even) td{background:#fafafa;}
       .r-badge{display:inline-block;font-size:9px;font-weight:700;padding:2px 6px;border-radius:2px;text-transform:uppercase;}

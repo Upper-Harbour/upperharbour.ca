@@ -92,7 +92,7 @@
     .v-hero-bg { position:absolute; inset:0; background:radial-gradient(ellipse 60% 55% at 50% 30%, rgba(60,184,176,0.06) 0%, transparent 65%), radial-gradient(ellipse 45% 65% at 85% 70%, rgba(201,168,76,0.04) 0%, transparent 55%), var(--bg); z-index:0 }
     .v-hero-bg::after { content:''; position:absolute; inset:0; background-image:linear-gradient(rgba(234,240,244,0.015) 1px, transparent 1px), linear-gradient(90deg, rgba(234,240,244,0.015) 1px, transparent 1px); background-size:72px 72px }
     .v-inner { position:relative; z-index:1; max-width:1120px; margin:0 auto }
-    .v-eyebrow { font-family:var(--mono); font-size:11px; font-weight:600; letter-spacing:0.15em; text-transform:uppercase; color:var(--teal-deep); margin-bottom:24px; opacity:0; animation:fadeUp 0.7s ease forwards 0.15s }
+    .v-eyebrow { font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight:600;   color:var(--teal-deep); margin-bottom:24px; opacity:0; animation:fadeUp 0.7s ease forwards 0.15s }
     .v-h1 { font-family:var(--display); font-size:clamp(38px,5.5vw,64px); font-weight:900; color:var(--ice); line-height:1.08; letter-spacing:-0.8px; margin-bottom:28px; max-width:820px; opacity:0; animation:fadeUp 0.7s ease forwards 0.3s }
     .v-h1 em { font-style:italic; font-weight:700; color:var(--gold) }
     .v-sub { font-size:17px; color:var(--slate); line-height:1.72; max-width:680px; margin-bottom:40px; opacity:0; animation:fadeUp 0.7s ease forwards 0.44s }
@@ -106,7 +106,7 @@
     /* ── Shared shells ──────────────────────────────────────── */
     .container { max-width:1120px; margin:0 auto; padding:0 52px }
     .section { padding:80px 0; border-top:1px solid var(--border) }
-    .section-label { font-family:var(--mono); font-size:10px; font-weight:600; letter-spacing:0.2em; text-transform:uppercase; color:var(--teal-deep); margin-bottom:16px }
+    .section-label { font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight:600;   color:var(--teal-deep); margin-bottom:16px }
     .section-title { font-family:var(--display); font-size:clamp(26px,3vw,40px); font-weight:700; color:var(--ice); line-height:1.12; letter-spacing:-0.3px; margin-bottom:16px }
     .section-title em { font-style:italic; color:var(--gold) }
     .section-body { font-size:15px; color:var(--slate); line-height:1.75; max-width:620px }
@@ -120,7 +120,7 @@
     .svc-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:2px; background:var(--border-md); border-radius:10px; overflow:hidden; margin-top:48px }
     .svc { background:var(--surface); padding:40px 32px; position:relative; transition:background 0.25s; display:flex; flex-direction:column }
     .svc:hover { background:var(--surface-2) }
-    .svc.popular::before { content:'RECOMMENDED'; position:absolute; top:0; left:50%; transform:translateX(-50%); background:var(--gold); color:var(--bg); font-family:var(--mono); font-size:9px; font-weight:700; letter-spacing:0.12em; padding:5px 14px; border-radius:0 0 4px 4px }
+    .svc.popular::before { content:'RECOMMENDED'; position:absolute; top:0; left:50%; transform:translateX(-50%); background:var(--gold); color:var(--bg); font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight:700; letter-spacing:0.12em; padding:5px 14px; border-radius:0 0 4px 4px }
     .svc-name { font-family:var(--display); font-size:20px; font-weight:700; color:var(--ice); line-height:1.2; margin-bottom:4px }
     .svc-price { font-family:var(--display); font-size:40px; font-weight:700; margin-bottom:8px; line-height:1 }
     .svc-price .period { font-family:var(--body); font-size:15px; font-weight:500; color:var(--slate); margin-left:4px }
@@ -204,7 +204,7 @@
     .form-check { display:flex; align-items:flex-start; gap:10px; margin:20px 0 4px; font-size:13px; color:var(--slate); line-height:1.5; cursor:pointer }
     .form-check input { margin-top:3px; accent-color:var(--teal); flex-shrink:0 }
     .form-next { margin-top:20px; padding-top:18px; border-top:1px solid rgba(16,185,129,0.2) }
-    .form-next-label { font-size:11px; letter-spacing:0.08em; text-transform:uppercase; color:var(--muted); margin-bottom:6px }
+    .form-next-label { font-size:13px; color:var(--muted); margin-bottom:6px }
     .form-next h4 { font-family:var(--display); font-size:17px; font-weight:700; color:var(--ice); margin-bottom:6px }
     .form-next-fine { font-size:12px !important; color:var(--muted) !important; margin-top:8px }
     .form-next-link { display:inline-block; margin:12px 18px 0 0; font-size:14px; font-weight:600; color:var(--teal); text-decoration:none }

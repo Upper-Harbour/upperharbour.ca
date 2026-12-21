@@ -27,7 +27,7 @@
     .bento-cell{background:rgba(20,30,42,0.95);border:1px solid rgba(255,255,255,0.06);border-radius:8px;padding:20px;border-left:4px solid #6B7280;transition:transform 0.18s ease,box-shadow 0.18s ease;position:relative;overflow:hidden}
     .bento-cell:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(0,0,0,0.25)}
     .bento-cell.b-green{border-left-color:#10B981}
-    .bento-label{font-size:10px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+    .bento-label{font-size:13px;font-weight:700;color:var(--muted);margin-bottom:6px}
     .bento-value{font-size:15px;font-weight:600;color:var(--ice);opacity:0;transform:translateY(4px)}
     .bento-cell.scanned .bento-value{animation:revealValue 0.35s ease 0.25s forwards}
     @keyframes revealValue{to{opacity:1;transform:translateY(0)}}
@@ -41,12 +41,12 @@
     .risk-gauge-meta{display:flex;flex-direction:column}
     .risk-gauge-score{font-size:13px;color:var(--muted);letter-spacing:0.04em}
     .risk-gauge-score strong{display:block;font-family:var(--display);font-size:36px;color:var(--ice);letter-spacing:-1px;margin-top:2px}
-    .risk-gauge-label{display:inline-block;font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;padding:4px 10px;border-radius:3px;margin-top:6px;background:rgba(16,185,129,0.12);color:#10B981}
+    .risk-gauge-label{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:4px 10px;border-radius:3px;margin-top:6px;background:rgba(16,185,129,0.12);color:#10B981}
     @keyframes needleSweep{0%{transform:rotate(-90deg)}100%{transform:rotate(-72deg)}}
     .gauge-needle{transform-origin:100px 110px;animation:needleSweep 4.5s cubic-bezier(0.22,1,0.36,1) 0.6s forwards;transform:rotate(-90deg)}
     @keyframes gaugeGlow{0%,100%{filter:drop-shadow(0 0 6px rgba(16,185,129,0.25))}50%{filter:drop-shadow(0 0 14px rgba(16,185,129,0.5))}}
     .gauge-glow{animation:gaugeGlow 3s ease-in-out infinite 5s}
-    .scan-console{font-family:var(--mono);font-size:11px;color:var(--muted);opacity:0;animation:fadeIn 0.4s ease 0.3s forwards}
+    .scan-console{font-family:DM Sans,system-ui,sans-serif;font-size:13px;color:var(--muted);opacity:0;animation:fadeIn 0.4s ease 0.3s forwards}
     @keyframes fadeIn{to{opacity:1}}
     .scan-status{display:flex;align-items:center;gap:6px;margin-bottom:6px}
     .scan-dot{width:6px;height:6px;border-radius:50%;background:#F59E0B;animation:pulse 1s infinite}
@@ -75,7 +75,7 @@
     .jf-arrow-line{animation:arrowPulse 2s ease-in-out infinite}
     .compare-wrap{overflow-x:auto;margin:20px 0}
     .compare-table{width:100%;border-collapse:collapse;font-size:13px}
-    .compare-table th{text-align:left;padding:10px 12px;font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted);border-bottom:2px solid var(--border-md)}
+    .compare-table th{text-align:left;padding:10px 12px;font-size:13px;font-weight:700;color:var(--muted);border-bottom:2px solid var(--border-md)}
     .compare-table td{padding:10px 12px;border-bottom:1px solid var(--border-md);color:var(--slate)}
     .compare-table tr.current{background:rgba(16,185,129,0.06)}
     .compare-table .ct-yes{color:#10B981;font-weight:600}
