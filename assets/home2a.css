@@ -90,3 +90,7 @@
 .ua .req .q{grid-template-columns:1fr}
 }
 @media (max-width:980px){.ua .o.nc{grid-template-columns:64px 1fr}}
+.ua .offers.alt{background:var(--u-bg)}
+.ua .offers{padding-top:clamp(56px,6.6vw,96px);padding-bottom:clamp(56px,6.6vw,96px)}
+.ua .offers h2{margin-bottom:clamp(28px,3.4vw,48px)}
+.ua .o .c.fee{border-color:transparent;padding-left:0;padding-right:0}

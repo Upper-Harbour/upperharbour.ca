@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=JetBrains+Mono:wght@400;600;700&display=swap');
 /* ═══════════════════════════════════════════════════════════════════
    Upper Harbour · Shared Design System
    Include on every page: <link rel="stylesheet" href="/assets/site.css">
@@ -9,18 +10,18 @@
 /* ── Tokens ─────────────────────────────────────────────────────── */
 :root {
   /* Backgrounds */
-  --bg: #06090E;
-  --surface: #0C1219;
-  --surface-2: #111A24;
+  --bg: #0A0E11;
+  --surface: #0F1519;
+  --surface-2: #141C21;
 
   /* Accents */
-  --teal: #3CB8B0;
+  --teal: #3DB5A3;
   --teal-deep: #2A8A84;
   --teal-dim: rgba(60,184,176,0.08);
   --teal-deep-dim: rgba(42,138,132,0.08);
-  --gold: #C9A84C;
+  --gold: #C8A24B;
   --gold-dim: rgba(201,168,76,0.08);
-  --red: #E06050;
+  --red: #E4685A;
   --red-dim: rgba(224,96,80,0.08);
 
   /* Text */
@@ -33,7 +34,7 @@
   --border-md: rgba(234,240,244,0.1);
 
   /* Typography */
-  --display: 'Newsreader', Georgia, serif;
+  --display: 'Playfair Display', Georgia, serif;
   --body: 'DM Sans', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
   --mono: 'JetBrains Mono', monospace;
 
