@@ -93,9 +93,11 @@
     .share-link{font-family:var(--body);font-size:13px;color:var(--muted)}
     .no-results{text-align:center;padding:60px 20px;color:var(--muted);font-size:14px}
     .cta-strip{max-width:1120px;margin:0 auto;padding:0 52px 80px}
-    .cta-inner{background:transparent;border-top:1px solid var(--border-md);border-bottom:1px solid var(--border-md);border-left:3px solid var(--teal);border-right:none;border-radius:0;padding:40px 40px 40px 36px;display:flex;align-items:center;justify-content:space-between;gap:32px}
-    .cta-text h3{font-family:var(--serif);font-size:22px;font-weight:700;color:var(--ice);margin-bottom:6px}
-    .cta-text p{font-size:14px;color:var(--muted)}
+    .cta-inner{background:var(--teal);border:none;border-radius:4px;padding:56px 60px;display:flex;align-items:flex-end;justify-content:space-between;gap:40px}
+    .cta-text h3{font-family:var(--display);font-size:clamp(30px,3.4vw,44px);font-weight:800;line-height:1.05;letter-spacing:-.02em;color:#071012;margin-bottom:14px}
+    .cta-text p{font-size:17px;line-height:1.5;font-weight:500;color:#071012;max-width:560px}
+    .cta-inner .btn-teal{background:#071012;color:#E9EDF0;white-space:nowrap;box-shadow:none}
+    .cta-inner .btn-teal:hover{background:#0F1519;color:#fff}
     .btn-teal{font-family:var(--font);font-size:13px;font-weight:700;color:var(--midnight);background:var(--teal);padding:12px 24px;border-radius:4px;text-decoration:none;transition:background 0.2s;white-space:nowrap}.btn-teal:hover{background:#47cec5}
     footer{padding:64px 0 32px;border-top:1px solid var(--border);background:var(--midnight)}
     .footer-inner{max-width:1120px;margin:0 auto;padding:0 48px;display:grid;grid-template-columns:2fr 1fr 1fr;gap:48px}
@@ -126,7 +128,7 @@
        free for unbounded scraping; an account lifts the wall. */
     .lookup-gate{display:none;position:fixed;inset:0;background:rgba(10,16,24,0.78);z-index:1000;align-items:center;justify-content:center;padding:24px;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
     .lookup-gate.visible{display:flex}
-    .lookup-gate-inner{position:relative;background:var(--surface);border:1px solid var(--border-md);border-left:3px solid var(--teal);border-radius:8px;max-width:520px;width:100%;padding:36px 36px 32px}
+    .lookup-gate-inner{position:relative;background:var(--surface);border:1px solid var(--border-md);border-radius:8px;max-width:520px;width:100%;padding:36px 36px 32px}
     .lookup-gate-eyebrow{font-family:var(--body);font-size:13px;font-weight:600;color:var(--teal);margin-bottom:14px;display:inline-flex;align-items:center;gap:10px}
     .lookup-gate-eyebrow::before{content:'';width:24px;height:1px;background:var(--teal);opacity:0.5}
     .lookup-gate-title{font-family:var(--serif);font-size:24px;font-weight:700;color:var(--ice);line-height:1.2;letter-spacing:-0.3px;margin-bottom:12px}
@@ -150,7 +152,7 @@
     /* Toast that flashes briefly when the URL ?unlock=<token> param
        successfully verifies — confirms to the visitor the magic link
        worked. Auto-dismisses after ~3s. */
-    .lookup-toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(40px);background:var(--surface);border:1px solid var(--border-md);border-left:3px solid var(--teal);border-radius:6px;padding:14px 22px;font-size:13px;color:var(--ice);z-index:1100;opacity:0;transition:opacity 0.25s,transform 0.25s;pointer-events:none;box-shadow:0 8px 24px rgba(0,0,0,0.4)}
+    .lookup-toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(40px);background:var(--surface);border:1px solid var(--border-md);border-radius:6px;padding:14px 22px;font-size:13px;color:var(--ice);z-index:1100;opacity:0;transition:opacity 0.25s,transform 0.25s;pointer-events:none;box-shadow:0 8px 24px rgba(0,0,0,0.4)}
     .lookup-toast.visible{opacity:1;transform:translateX(-50%) translateY(0)}
     .lookup-toast strong{color:var(--teal);font-weight:600}
     @media(max-width:960px){
@@ -158,7 +160,7 @@
       .tool-grid{padding:0 28px 60px}
       .tool-card-pills{gap:4px}
       .tool-detail-grid{grid-template-columns:1fr}
-      .cta-strip{padding:0 28px 60px}.cta-inner{flex-direction:column;text-align:center;padding:32px 24px}
+      .cta-strip{padding:0 28px 60px}.cta-inner{flex-direction:column;align-items:flex-start;padding:40px 32px}
       .footer-inner{padding:0 28px}.footer-bottom{padding:20px 28px 0}
     }
     @media(max-width:768px){
@@ -168,7 +170,7 @@
       .tool-card-pills{justify-content:flex-start}
       .feat-grid{grid-template-columns:1fr 1fr}
       .tool-row .tool-jurisdiction,.tool-row .tool-cloudact,.tool-row .tool-residency{display:none}
-      .cta-strip{padding:0 20px 48px}.cta-inner{padding:28px 20px}
+      .cta-strip{padding:0 20px 48px}.cta-inner{padding:32px 24px}
       .footer-inner{grid-template-columns:1fr;padding:0 20px}.footer-bottom{padding:20px 20px 0;flex-direction:column}
       .featured{padding:0 20px 32px}.feat-grid{grid-template-columns:1fr 1fr}.browse-all{padding:0 20px 24px}
     }
