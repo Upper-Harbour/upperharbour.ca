@@ -1536,7 +1536,7 @@
     // Gap list (blurred)
     const gapPreview = gaps.slice(0, 5).map(g => `
       <div style="padding:12px 16px; border:1px solid ${g.severity === 'critical' ? 'var(--red)' : 'var(--gold)'}; background:var(--surface); margin-bottom:8px; border-radius:4px;">
-        <div style="font-size:13px; font-weight:700; color:var(--ice);">${g.severity === 'critical' ? '🔴' : '🟡'} ${g.title}</div>
+        <div style="font-size:13px; font-weight:700; color:var(--ice);">${g.title}</div>
         <div style="font-size:12px; color:var(--slate); margin-top:4px;">${g.desc}</div>
       </div>
     `).join('');
@@ -1980,7 +1980,7 @@
           <div class="r-section-title">Compliance Gaps & Findings</div>
           ${gaps.length === 0 ? '<p class="r-text">No compliance gaps identified.</p>' : gaps.map(g => `
             <div class="r-gap ${g.severity}">
-              <div class="r-gap-title">${g.severity === 'critical' ? '🔴' : '🟡'} ${g.title}</div>
+              <div class="r-gap-title">${g.title}</div>
               <div class="r-gap-desc">${g.desc}</div>
             </div>
           `).join('')}
