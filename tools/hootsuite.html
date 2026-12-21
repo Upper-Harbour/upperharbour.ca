@@ -26,17 +26,17 @@
 
     /* ── Bento data cards ───────────────────────────── */
     .bento{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 40px;padding-top:8px}
-    .bento-cell{background:rgba(20,30,42,0.95);border:1px solid rgba(255,255,255,0.06);border-radius:8px;padding:20px;border-left:4px solid #6B7280}
-    .bento-cell.b-red{border-left-color:#EF4444}
-    .bento-cell.b-amber{border-left-color:#F59E0B}
-    .bento-cell.b-green{border-left-color:#10B981}
-    .bento-cell.b-grey{border-left-color:#6B7280}
+    .bento-cell{background:rgba(15,21,25,0.95);border:1px solid rgba(255,255,255,0.06);border-radius:8px;padding:20px;}
+    .bento-cell.b-red{border-color:#E4685A}
+    .bento-cell.b-amber{border-color:#C8A24B}
+    .bento-cell.b-green{border-color:#3DB5A3}
+    
     .bento-label{font-size:13px;font-weight:700;color:var(--muted);margin-bottom:6px}
     .bento-value{font-size:15px;font-weight:600;color:var(--ice)}
     .badge{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:700;padding:3px 9px;border-radius:3px}
-    .badge.red{background:rgba(239,68,68,0.12);color:#EF4444}
-    .badge.amber{background:rgba(245,158,11,0.12);color:#F59E0B}
-    .badge.green{background:rgba(16,185,129,0.12);color:#10B981}
+    .badge.red{background:rgba(228,104,90,0.12);color:#E4685A}
+    .badge.amber{background:rgba(200,162,75,0.12);color:#C8A24B}
+    .badge.green{background:rgba(61,181,163,0.12);color:#3DB5A3}
     .badge-sm{font-size:11px;padding:2px 7px}
 
     /* ── Expandable sections ─────────────────────────── */
@@ -52,7 +52,7 @@
     .expand-content p:last-child{margin-bottom:0}
     .expand-content h3{font-size:16px;font-weight:700;color:var(--ice);margin:16px 0 8px}
     .expand-content h3:first-child{margin-top:0}
-    .expand-content a{color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3)}
+    .expand-content a{color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3)}
     .expand-content ul{padding-left:20px;margin-bottom:16px}
     .expand-content li{font-size:14px;color:var(--slate);line-height:1.7;margin-bottom:6px}
     .expand-content li:last-child{margin-bottom:0}
@@ -62,33 +62,33 @@
     .compare-table{width:100%;min-width:480px;border-collapse:collapse;font-size:13px}
     .compare-table th{font-size:13px;font-weight:700;color:var(--muted);text-align:left;padding:10px 12px;border-bottom:2px solid var(--border-md)}
     .compare-table td{padding:10px 12px;border-bottom:1px solid var(--border);color:var(--slate)}
-    .compare-table tr:hover td{background:rgba(60,184,176,0.03)}
-    .compare-table .current{background:rgba(239,68,68,0.04)}
-    .compare-table .recommended td{background:rgba(16,185,129,0.06);border-bottom-color:rgba(16,185,129,0.2)}
-    .compare-table .recommended td:first-child{box-shadow:inset 3px 0 0 #10B981}
-    .ct-yes{color:#10B981;font-weight:600}
-    .ct-no{color:#EF4444;font-weight:600}
-    .ct-partial{color:#F59E0B;font-weight:600}
+    .compare-table tr:hover td{background:rgba(61,181,163,0.03)}
+    .compare-table .current{background:rgba(228,104,90,0.04)}
+    .compare-table .recommended td{background:rgba(61,181,163,0.06);border-bottom-color:rgba(61,181,163,0.2)}
+    .compare-table .recommended td:first-child{box-shadow:inset 3px 0 0 #3DB5A3}
+    .ct-yes{color:#3DB5A3;font-weight:600}
+    .ct-no{color:#E4685A;font-weight:600}
+    .ct-partial{color:#C8A24B;font-weight:600}
 
     /* ── Comparison mini-cards ────────────────────────── */
     .compare-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0}
-    .compare-card{display:block;background:rgba(20,30,42,0.95);border:1px solid rgba(255,255,255,0.08);border-radius:8px;padding:18px 20px;text-decoration:none;transition:border-color 0.2s,background 0.2s}
-    .compare-card:hover{border-color:rgba(60,184,176,0.35);background:rgba(20,30,42,1)}
+    .compare-card{display:block;background:rgba(15,21,25,0.95);border:1px solid rgba(255,255,255,0.08);border-radius:8px;padding:18px 20px;text-decoration:none;transition:border-color 0.2s,background 0.2s}
+    .compare-card:hover{border-color:rgba(61,181,163,0.35);background:rgba(15,21,25,1)}
     .compare-card-name{font-size:14px;font-weight:700;color:var(--ice);margin-bottom:8px}
     .compare-card-badges{font-size:12px;color:var(--slate);line-height:1.6;margin-bottom:10px}
     .compare-card-link{font-size:12px;font-weight:600;color:var(--teal)}
-    .compare-card.highlight{border-color:rgba(16,185,129,0.3)}
-    .compare-card.highlight .compare-card-name{color:#10B981}
+    .compare-card.highlight{border-color:rgba(61,181,163,0.3)}
+    .compare-card.highlight .compare-card-name{color:#3DB5A3}
 
     /* ── Mid-page CTA ────────────────────────────────── */
-    .mid-cta{background:rgba(20,30,42,0.95);border:1px solid rgba(60,184,176,0.15);border-radius:8px;padding:32px 28px;margin:28px 0;text-align:center}
+    .mid-cta{background:rgba(15,21,25,0.95);border:1px solid rgba(61,181,163,0.15);border-radius:8px;padding:32px 28px;margin:28px 0;text-align:center}
     .mid-cta-text{font-size:14px;color:var(--ice);line-height:1.6;margin-bottom:20px;max-width:560px;margin-left:auto;margin-right:auto}
     .mid-cta-text strong{color:var(--ice)}
     .mid-cta-btn{display:inline-block;font-size:13px;font-weight:800;color:#fff !important;background:var(--teal);padding:14px 32px;border-radius:4px;text-decoration:none;transition:background 0.2s,transform 0.15s}
-    .mid-cta-btn:hover{background:#47cec5;transform:translateY(-1px)}
+    .mid-cta-btn:hover{background:#4CC4B2;transform:translateY(-1px)}
 
     /* ── Email notify ─────────────────────────────────── */
-    .notify-box{background:rgba(20,30,42,0.95);border:1px solid rgba(245,158,11,0.15);border-radius:8px;padding:28px;margin:24px 0 32px}
+    .notify-box{background:rgba(15,21,25,0.95);border:1px solid rgba(200,162,75,0.15);border-radius:8px;padding:28px;margin:24px 0 32px}
     .notify-header{display:flex;align-items:center;gap:8px;margin-bottom:8px}
     .notify-icon{font-size:16px}
     .notify-title{font-size:14px;font-weight:700;color:var(--ice)}
@@ -102,7 +102,7 @@
 
     /* ── Verified ──────────────────────────────────────── */
     .verified{font-size:11px;color:var(--muted);margin-top:40px;padding-top:20px;border-top:1px solid var(--border-md);line-height:1.7}
-    .verified a{font-size:11px;color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3)}
+    .verified a{font-size:11px;color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3)}
 
     /* ── FAQ items ─────────────────────────────────────── */
     .faq-item-inline{border-bottom:1px solid var(--border);padding:14px 0}
@@ -151,24 +151,24 @@
 
     /* ── Background Depth ────────────────────────────── */
     .article-hero{position:relative;overflow:visible}
-    .article-hero::before{content:'';position:absolute;top:-60px;right:-120px;width:420px;height:420px;background:radial-gradient(circle,rgba(239,68,68,0.06) 0%,transparent 70%);pointer-events:none;z-index:0}
+    .article-hero::before{content:none}
     .article-hero>*{position:relative;z-index:1}
 
     /* ── Card Hover Effects ──────────────────────────── */
     .bento-cell{transition:transform 0.25s ease-out,box-shadow 0.25s ease-out,border-color 0.25s ease-out}
     .bento-cell:hover{transform:translateY(-3px);box-shadow:0 8px 24px rgba(0,0,0,0.25)}
-    .bento-cell.b-red:hover{border-left-color:#F87171;box-shadow:0 8px 24px rgba(239,68,68,0.12)}
-    .bento-cell.b-amber:hover{border-left-color:#FBBF24;box-shadow:0 8px 24px rgba(245,158,11,0.12)}
-    .bento-cell.b-green:hover{border-left-color:#34D399;box-shadow:0 8px 24px rgba(16,185,129,0.12)}
+    .bento-cell.b-red:hover{border-left-color:#F87171;box-shadow:0 8px 24px rgba(228,104,90,0.12)}
+    .bento-cell.b-amber:hover{border-left-color:#FBBF24;box-shadow:0 8px 24px rgba(200,162,75,0.12)}
+    .bento-cell.b-green:hover{border-left-color:#34D399;box-shadow:0 8px 24px rgba(61,181,163,0.12)}
 
     /* ── CTA Glow ────────────────────────────────────── */
-    .mid-cta-btn{box-shadow:0 0 20px rgba(60,184,176,0.25),0 0 40px rgba(60,184,176,0.1)}
-    .mid-cta-btn:hover{box-shadow:0 0 28px rgba(60,184,176,0.4),0 0 56px rgba(60,184,176,0.15);background:#47cec5;transform:translateY(-2px)}
+    .mid-cta-btn{box-shadow:0 0 20px rgba(61,181,163,0.25),0 0 40px rgba(61,181,163,0.1)}
+    .mid-cta-btn:hover{box-shadow:0 0 28px rgba(61,181,163,0.4),0 0 56px rgba(61,181,163,0.15);background:#4CC4B2;transform:translateY(-2px)}
 
     /* ── Comparison Table Polish ──────────────────────── */
     .compare-table tbody tr{transition:background 0.2s ease-out}
-    .compare-table tbody tr:hover td{background:rgba(60,184,176,0.06)}
-    .compare-table .current td{background:rgba(239,68,68,0.06);font-weight:500}
+    .compare-table tbody tr:hover td{background:rgba(61,181,163,0.06)}
+    .compare-table .current td{background:rgba(228,104,90,0.06);font-weight:500}
 
     /* ── Compare Card Lift ───────────────────────────── */
     .compare-card{transition:transform 0.25s ease-out,border-color 0.25s ease-out,box-shadow 0.25s ease-out}
@@ -176,11 +176,11 @@
 
     /* ── Notify Box Accent ───────────────────────────── */
     .notify-box{transition:border-color 0.3s ease-out}
-    .notify-box:hover{border-color:rgba(245,158,11,0.35)}
+    .notify-box:hover{border-color:rgba(200,162,75,0.35)}
 
     /* ── Bottom CTA Glow ─────────────────────────────── */
     .cta-btn{transition:background 0.2s,transform 0.2s,box-shadow 0.2s;color:#fff !important}
-    .cta-btn:hover{box-shadow:0 0 24px rgba(60,184,176,0.35),0 0 48px rgba(60,184,176,0.12);transform:translateY(-2px)}
+    .cta-btn:hover{box-shadow:0 0 24px rgba(61,181,163,0.35),0 0 48px rgba(61,181,163,0.12);transform:translateY(-2px)}
 
     /* ── Risk Gauge ──────────────────────────────────── */
     .risk-gauge{display:flex;flex-direction:column;align-items:center;margin:28px 0 4px}
@@ -189,21 +189,21 @@
     @keyframes needleSwing{from{transform:rotate(-80deg)}to{transform:rotate(-27deg)}}
     .risk-gauge-meta{text-align:center;margin-top:-4px}
     .risk-gauge-score{font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
-    .risk-gauge-score strong{font-size:26px;color:#EF4444;letter-spacing:-0.02em;display:block;line-height:1.1;margin:2px 0}
-    .risk-gauge-label{font-size:11px;font-weight:700;color:#F59E0B;letter-spacing:.04em;text-transform:uppercase;background:rgba(245,158,11,0.1);padding:3px 10px;border-radius:3px;display:inline-block;margin-top:4px}
+    .risk-gauge-score strong{font-size:26px;color:#E4685A;letter-spacing:-0.02em;display:block;line-height:1.1;margin:2px 0}
+    .risk-gauge-label{font-size:11px;font-weight:700;color:#C8A24B;letter-spacing:.04em;text-transform:uppercase;background:rgba(200,162,75,0.1);padding:3px 10px;border-radius:3px;display:inline-block;margin-top:4px}
     .gauge-glow{animation:gaugeGlow 2s ease-in-out 5s both}
-    @keyframes gaugeGlow{0%{filter:drop-shadow(0 0 0 transparent)}100%{filter:drop-shadow(0 0 12px rgba(239,68,68,0.2))}}
+    @keyframes gaugeGlow{0%{filter:drop-shadow(0 0 0 transparent)}100%{filter:drop-shadow(0 0 12px rgba(228,104,90,0.2))}}
 
     /* ── Jurisdiction Flow ────────────────────────────── */
     .jurisdiction-flow{display:flex;align-items:stretch;justify-content:center;gap:0;margin:28px 0 8px;padding:20px 0}
-    .jf-node{display:flex;flex-direction:column;align-items:center;gap:4px;padding:16px 18px;border-radius:8px;background:rgba(20,30,42,0.95);border:1px solid rgba(255,255,255,0.06);flex:1;max-width:180px;text-align:center;transition:border-color 0.3s,box-shadow 0.3s}
+    .jf-node{display:flex;flex-direction:column;align-items:center;gap:4px;padding:16px 18px;border-radius:8px;background:rgba(15,21,25,0.95);border:1px solid rgba(255,255,255,0.06);flex:1;max-width:180px;text-align:center;transition:border-color 0.3s,box-shadow 0.3s}
     .jf-node:hover{box-shadow:0 4px 16px rgba(0,0,0,0.2)}
-    .jf-node.jf-safe{border-left:3px solid #10B981}
-    .jf-node.jf-safe:hover{border-color:rgba(16,185,129,0.4)}
-    .jf-node.jf-warn{border-left:3px solid #F59E0B}
-    .jf-node.jf-warn:hover{border-color:rgba(245,158,11,0.4)}
-    .jf-node.jf-danger{border-left:3px solid #EF4444}
-    .jf-node.jf-danger:hover{border-color:rgba(239,68,68,0.4)}
+    .jf-node.jf-safe{border:1px solid #3DB5A3}
+    .jf-node.jf-safe:hover{border-color:rgba(61,181,163,0.4)}
+    .jf-node.jf-warn{border:1px solid #C8A24B}
+    .jf-node.jf-warn:hover{border-color:rgba(200,162,75,0.4)}
+    .jf-node.jf-danger{border:1px solid #E4685A}
+    .jf-node.jf-danger:hover{border-color:rgba(228,104,90,0.4)}
     .jf-icon{font-size:22px}
     .jf-label{font-size:12px;font-weight:700;color:var(--ice);line-height:1.3}
     .jf-sub{font-size:10px;color:var(--muted);line-height:1.4}
@@ -220,13 +220,13 @@
     .scan-dot.done{animation:none;background:var(--teal);opacity:0.5}
     @keyframes dotPulse{0%,100%{opacity:1}50%{opacity:0.2}}
     .scan-progress{height:2px;background:rgba(255,255,255,0.04);border-radius:1px;margin-top:6px;overflow:hidden}
-    .scan-progress-fill{height:100%;width:0;background:linear-gradient(90deg,var(--teal),rgba(60,184,176,0.5));border-radius:1px;transition:width 0.3s ease-out}
+    .scan-progress-fill{height:100%;width:0;background:var(--teal);border-radius:1px;transition:width 0.3s ease-out}
     .bento-cell{position:relative;overflow:hidden}
-    .bento-cell::after{content:'';position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(60,184,176,0.05) 50%,transparent 70%);background-size:200% 100%;border-radius:7px;pointer-events:none;opacity:0}
+    .bento-cell::after{content:'';position:absolute;inset:0;background:none;background-size:200% 100%;border-radius:7px;pointer-events:none;opacity:0}
     @keyframes scanShimmer{0%{background-position:200% 0;opacity:1}80%{opacity:1}100%{background-position:-200% 0;opacity:0}}
     .bento-cell .bento-value{opacity:0}
     @keyframes dataReveal{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}
-    @keyframes cardFlash{0%{box-shadow:inset 0 0 0 1px rgba(60,184,176,0)}30%{box-shadow:inset 0 0 0 1px rgba(60,184,176,0.25)}100%{box-shadow:inset 0 0 0 1px rgba(60,184,176,0)}}
+    @keyframes cardFlash{0%{box-shadow:inset 0 0 0 1px rgba(61,181,163,0)}30%{box-shadow:inset 0 0 0 1px rgba(61,181,163,0.25)}100%{box-shadow:inset 0 0 0 1px rgba(61,181,163,0)}}
     .bento-cell.scanned .bento-value{animation:dataReveal 0.3s ease-out forwards}
     .bento-cell.scanned{animation:cardFlash 0.6s ease-out}
     .bento-cell.scanned::after{animation:scanShimmer 0.5s ease-in-out forwards}
@@ -287,19 +287,19 @@
         <!-- Arc track -->
         <path d="M 20 110 A 80 80 0 0 1 180 110" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="14" stroke-linecap="round"/>
         <!-- Green (low risk) -->
-        <path d="M 20 110 A 80 80 0 0 1 53 45" fill="none" stroke="#10B981" stroke-width="14" stroke-linecap="round" opacity="0.55"/>
+        <path d="M 20 110 A 80 80 0 0 1 53 45" fill="none" stroke="#3DB5A3" stroke-width="14" stroke-linecap="round" opacity="0.55"/>
         <!-- Amber (medium risk) -->
-        <path d="M 57 42 A 80 80 0 0 1 143 42" fill="none" stroke="#F59E0B" stroke-width="14" stroke-linecap="round" opacity="0.55"/>
+        <path d="M 57 42 A 80 80 0 0 1 143 42" fill="none" stroke="#C8A24B" stroke-width="14" stroke-linecap="round" opacity="0.55"/>
         <!-- Red (high risk) -->
-        <path d="M 147 45 A 80 80 0 0 1 180 110" fill="none" stroke="#EF4444" stroke-width="14" stroke-linecap="round" opacity="0.85"/>
+        <path d="M 147 45 A 80 80 0 0 1 180 110" fill="none" stroke="#E4685A" stroke-width="14" stroke-linecap="round" opacity="0.85"/>
         <!-- Needle — animated from green to red -->
         <g class="gauge-needle">
-          <line x1="100" y1="110" x2="60" y2="70" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round"/>
-          <circle cx="100" cy="110" r="5" fill="#F59E0B"/>
+          <line x1="100" y1="110" x2="60" y2="70" stroke="#C8A24B" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="100" cy="110" r="5" fill="#C8A24B"/>
         </g>
         <!-- LOW / HIGH labels -->
-        <text x="16" y="126" fill="var(--muted,#6B7B8D)" font-size="7.5" font-family="sans-serif" letter-spacing="0.08em">LOW</text>
-        <text x="166" y="126" fill="#EF4444" font-size="7.5" font-family="sans-serif" font-weight="700" letter-spacing="0.08em">HIGH</text>
+        <text x="16" y="126" fill="var(--muted,#6B7B8D)" font-size="7.5" font-family="DM Sans, sans-serif" letter-spacing="0.08em">LOW</text>
+        <text x="166" y="126" fill="#E4685A" font-size="7.5" font-family="DM Sans, sans-serif" font-weight="700" letter-spacing="0.08em">HIGH</text>
       </svg>
       <div class="risk-gauge-meta">
         <div class="risk-gauge-score">Risk Score<strong id="risk-score">0.0 / 10</strong></div>
@@ -310,7 +310,7 @@
     </div>
 
         <!-- Verdict text -->
-    <p class="verdict-reveal" style="font-size:17px;line-height:1.65;margin-top:20px;margin-bottom:0;color:var(--slate);opacity:0;transform:translateY(8px);transition:opacity 0.6s ease,transform 0.6s ease;"><span style="color:#F59E0B;font-weight:700;font-size:19px;">⚠ Low-Medium Risk</span> — Hootsuite is Canadian-incorporated (Vancouver) and <strong>not directly CLOUD Act exposed</strong>. However, all customer data is hosted on AWS in the United States — no Canadian data residency is available. This creates a sovereignty paradox: Canadian jurisdiction protects against direct CLOUD Act compulsion, but US hosting creates an indirect exposure pathway through the infrastructure provider.</p>
+    <p class="verdict-reveal" style="font-size:17px;line-height:1.65;margin-top:20px;margin-bottom:0;color:var(--slate);opacity:0;transform:translateY(8px);transition:opacity 0.6s ease,transform 0.6s ease;"><span style="color:#C8A24B;font-weight:700;font-size:19px;">⚠ Low-Medium Risk</span> — Hootsuite is Canadian-incorporated (Vancouver) and <strong>not directly CLOUD Act exposed</strong>. However, all customer data is hosted on AWS in the United States — no Canadian data residency is available. This creates a sovereignty paradox: Canadian jurisdiction protects against direct CLOUD Act compulsion, but US hosting creates an indirect exposure pathway through the infrastructure provider.</p>
   </header>
 
   <article class="article-body">
@@ -328,9 +328,9 @@
 
     <h2 class="reveal">Is Hootsuite CLOUD Act exposed for Canadian organizations?</h2>
     <p>Not directly — but the answer is more nuanced than it appears. Hootsuite Inc. is incorporated in Canada, headquartered in Vancouver, British Columbia, and is not a US company. The CLOUD Act applies to companies "subject to the jurisdiction of the United States," which primarily means US-incorporated companies. Hootsuite is Canadian-incorporated and is not directly subject to CLOUD Act compulsion.</p>
-    <p>However, <strong>all Hootsuite customer data is hosted on Amazon Web Services (AWS) in the United States.</strong> AWS is a US company and is subject to the CLOUD Act. This creates an indirect exposure pathway: while the US government cannot compel Hootsuite (a Canadian company) to produce data, it can potentially compel AWS (a US company) to produce data stored on its infrastructure. This is the "two pathways" problem we've documented for other tools like <a href="/tools/monday" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3);">Monday.com</a>.</p>
+    <p>However, <strong>all Hootsuite customer data is hosted on Amazon Web Services (AWS) in the United States.</strong> AWS is a US company and is subject to the CLOUD Act. This creates an indirect exposure pathway: while the US government cannot compel Hootsuite (a Canadian company) to produce data, it can potentially compel AWS (a US company) to produce data stored on its infrastructure. This is the "two pathways" problem we've documented for other tools like <a href="/tools/monday" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Monday.com</a>.</p>
     <p>The practical significance of this indirect pathway is debatable. AWS argues it cannot selectively access individual customer data within a multi-tenant encrypted environment. But the legal mechanism exists, and for compliance documentation purposes, the US hosting must be noted.</p>
-    <p>Contrast this with <a href="/tools/1password" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3);">1Password</a> — another Canadian company that uses zero-knowledge encryption, making the hosting location irrelevant because even the infrastructure provider cannot decrypt the data. Hootsuite does not use zero-knowledge encryption; Hootsuite manages the encryption keys.</p>
+    <p>Contrast this with <a href="/tools/1password" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">1Password</a> — another Canadian company that uses zero-knowledge encryption, making the hosting location irrelevant because even the infrastructure provider cannot decrypt the data. Hootsuite does not use zero-knowledge encryption; Hootsuite manages the encryption keys.</p>
 
 
     <!-- REGULATORY ANALYSIS -->
@@ -341,7 +341,7 @@
       </div>
       <div class="expand-content">
         <h3>CLOUD Act — indirect exposure only</h3>
-        <p>Hootsuite is Canadian-incorporated and not directly subject to the <a href="/resources/cloud-act-canadian-data" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3);">CLOUD Act</a>. US authorities cannot compel Hootsuite to produce data. However, they could potentially compel AWS (the US infrastructure provider) to provide access to data stored on its servers. This indirect pathway is a weaker exposure than direct CLOUD Act compulsion but should be documented in compliance assessments.</p>
+        <p>Hootsuite is Canadian-incorporated and not directly subject to the <a href="/resources/cloud-act-canadian-data" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">CLOUD Act</a>. US authorities cannot compel Hootsuite to produce data. However, they could potentially compel AWS (the US infrastructure provider) to provide access to data stored on its servers. This indirect pathway is a weaker exposure than direct CLOUD Act compulsion but should be documented in compliance assessments.</p>
 
         <!-- Jurisdiction flow -->
         <div class="jurisdiction-flow">
@@ -351,7 +351,7 @@
             <div class="jf-sub">Scheduled posts, analytics<br>Team accounts, content</div>
           </div>
           <div class="jf-arrow">
-            <svg viewBox="0 0 48 24"><line x1="0" y1="12" x2="38" y2="12" stroke="#10B981" stroke-width="2" class="jf-arrow-line"/><polygon points="38,6 48,12 38,18" fill="#10B981"/></svg>
+            <svg viewBox="0 0 48 24"><line x1="0" y1="12" x2="38" y2="12" stroke="#3DB5A3" stroke-width="2" class="jf-arrow-line"/><polygon points="38,6 48,12 38,18" fill="#3DB5A3"/></svg>
           </div>
           <div class="jf-node jf-safe">
             <div class="jf-icon">🏢</div>
@@ -359,20 +359,20 @@
             <div class="jf-sub">Vancouver, Canada<br>Not CLOUD Act exposed</div>
           </div>
           <div class="jf-arrow">
-            <svg viewBox="0 0 48 24"><line x1="0" y1="12" x2="38" y2="12" stroke="#F59E0B" stroke-width="2" class="jf-arrow-line"/><polygon points="38,6 48,12 38,18" fill="#F59E0B"/></svg>
+            <svg viewBox="0 0 48 24"><line x1="0" y1="12" x2="38" y2="12" stroke="#C8A24B" stroke-width="2" class="jf-arrow-line"/><polygon points="38,6 48,12 38,18" fill="#C8A24B"/></svg>
           </div>
           <div class="jf-node jf-warn">
             <div class="jf-icon">☁️</div>
             <div class="jf-label">AWS (Amazon)</div>
-            <div class="jf-sub">US infrastructure<br><strong style="color:#F59E0B;">Indirect CLOUD Act path</strong></div>
+            <div class="jf-sub">US infrastructure<br><strong style="color:#C8A24B;">Indirect CLOUD Act path</strong></div>
           </div>
         </div>
 
         <h3>Quebec Law 25</h3>
-        <p>Because Hootsuite hosts data in the United States (on AWS), Quebec organizations must complete a <a href="/resources/transfer-impact-assessments-law-25" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3);">Transfer Impact Assessment</a>. Even though Hootsuite is Canadian-incorporated, the data physically leaves Canada and is stored in US data centres. The TIA should document: Hootsuite's Canadian incorporation (positive), US hosting on AWS (risk factor), vendor-managed encryption (risk factor), and the indirect CLOUD Act pathway. Upper Harbour provides <a href="/comply" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3);">compliance-ready TIA documentation</a> starting at $99.</p>
+        <p>Because Hootsuite hosts data in the United States (on AWS), Quebec organizations must complete a <a href="/resources/transfer-impact-assessments-law-25" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Transfer Impact Assessment</a>. Even though Hootsuite is Canadian-incorporated, the data physically leaves Canada and is stored in US data centres. The TIA should document: Hootsuite's Canadian incorporation (positive), US hosting on AWS (risk factor), vendor-managed encryption (risk factor), and the indirect CLOUD Act pathway. Upper Harbour provides <a href="/comply" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">compliance-ready TIA documentation</a> starting at $99.</p>
 
         <h3>Alberta POPA</h3>
-        <p>Alberta public bodies using Hootsuite must complete a PIA. The Canadian incorporation is a meaningful mitigation, but the US hosting must be documented. The PIA should note that while Hootsuite cannot be directly compelled under the CLOUD Act, the data sits on US infrastructure. The <a href="/alberta-pia" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3);">PIA Research Tool</a> generates these answers automatically.</p>
+        <p>Alberta public bodies using Hootsuite must complete a PIA. The Canadian incorporation is a meaningful mitigation, but the US hosting must be documented. The PIA should note that while Hootsuite cannot be directly compelled under the CLOUD Act, the data sits on US infrastructure. The <a href="/alberta-pia" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">PIA Research Tool</a> generates these answers automatically.</p>
 
         <h3>Social media data sensitivity</h3>
         <p>Hootsuite stores: scheduled social media posts (which may contain unreleased product announcements, strategic messaging, or campaign materials), team member accounts and access credentials, social listening data (brand mentions, sentiment analysis), analytics and engagement data, and customer conversations through social customer service. For government and corporate users, pre-publication social content can be sensitive — it reveals communications strategy before public release.</p>
@@ -383,7 +383,7 @@
     </div>
 
     <!-- URGENCY BRIDGE -->
-    <p class="reveal" style="font-size:15px;color:var(--slate);line-height:1.8;margin-top:20px;">Hootsuite is one of <span id="counter-768">789</span> tools in the <a href="/tools" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3);">Upper Harbour Sovereignty Index</a>. If you use Hootsuite alongside US-parented tools like <a href="/tools/slack" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3);">Slack</a> or <a href="/tools/hubspot" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3);">HubSpot</a>, those tools are fully CLOUD Act exposed. <strong>Map your full stack to see the complete picture.</strong></p>
+    <p class="reveal" style="font-size:15px;color:var(--slate);line-height:1.8;margin-top:20px;">Hootsuite is one of <span id="counter-768">789</span> tools in the <a href="/tools" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Upper Harbour Sovereignty Index</a>. If you use Hootsuite alongside US-parented tools like <a href="/tools/slack" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Slack</a> or <a href="/tools/hubspot" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">HubSpot</a>, those tools are fully CLOUD Act exposed. <strong>Map your full stack to see the complete picture.</strong></p>
 
     <!-- MID-PAGE CTA -->
     <div class="mid-cta reveal">
@@ -409,7 +409,7 @@
             <tr><td>Agorapulse</td><td>France</td><td class="ct-partial">Indirect</td><td class="ct-no">No</td><td>EU</td></tr>
           </tbody>
         </table></div>
-        <p style="font-size:13px;color:var(--muted);">Based on <a href="/tools" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3);">Upper Harbour Sovereignty Index</a> data. March 2026.</p>
+        <p style="font-size:13px;color:var(--muted);">Based on <a href="/tools" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Upper Harbour Sovereignty Index</a> data. March 2026.</p>
         <p><strong>Key finding:</strong> Hootsuite has the best jurisdictional positioning of any major social media management platform — it's the only major player that's Canadian-incorporated. All US competitors (Buffer, Sprout Social, Later) are directly CLOUD Act exposed. Agorapulse (French) offers an EU alternative. However, Hootsuite's US hosting undermines some of this advantage.</p>
       </div>
     </div>
@@ -498,7 +498,7 @@
     <h2>What about the rest of your stack?</h2>
     <p>HarbourScan maps every tool your organization uses to its parent jurisdiction, CLOUD Act exposure, and Canadian data residency options. Takes 10 minutes.</p>
     <a href="/harbourscan" class="cta-btn">Check your software →</a>
-    <p style="font-size:13px;color:var(--muted);margin-top:16px;">Need compliance documentation? <a href="/comply" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3);">TIA and PIA reports from $99 →</a></p>
+    <p style="font-size:13px;color:var(--muted);margin-top:16px;">Need compliance documentation? <a href="/comply" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">TIA and PIA reports from $99 →</a></p>
   </section>
 
 

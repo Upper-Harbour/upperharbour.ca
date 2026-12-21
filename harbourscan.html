@@ -26,7 +26,7 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is my data stored when I run a scan?","acceptedAnswer":{"@type":"Answer","text":"Not while you are selecting products and viewing results: that happens in your browser and we receive nothing. If you request the emailed summary, we receive your list of products, your organization, province and sector, and the name and email you enter."}},{"@type":"Question","name":"How long does the scan take?","acceptedAnswer":{"@type":"Answer","text":"Most organizations complete the scan in under 10 minutes. You select your tools from a database of 789 mapped SaaS products."}},{"@type":"Question","name":"What do I need to run a scan?","acceptedAnswer":{"@type":"Answer","text":"Just a list of the SaaS tools your organization uses. No login, no account, no access to your systems."}},{"@type":"Question","name":"What are the compliance reports?","acceptedAnswer":{"@type":"Answer","text":"Transfer Impact Assessment and Privacy Impact Assessment reports pre-built with jurisdictional data from our 789-tool database. Available from $99 with immediate PDF delivery."}},{"@type":"Question","name":"When do I need consulting vs a report?","acceptedAnswer":{"@type":"Answer","text":"The $99 compliance reports cover standard TIA and PIA documentation. If you need a full sovereignty assessment, remediation roadmap, vendor migration strategy, or board-ready documentation, consulting gives you expert guidance scoped to your specific situation."}}]}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=DM+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=DM+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&family=DM+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
 
   <!-- ═══════════════════════════════════════════════════════════════
        LANDING PAGE STYLES (site design system)
@@ -34,10 +34,10 @@
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
-      --bg: #0A0E11; --surface: #0F1519; --surface-2: #111A24;
-      --teal: #3DB5A3; --teal-dim: rgba(60,184,176,0.08); --teal-border: rgba(60,184,176,0.22);
-      --gold: #C8A24B; --gold-dim: rgba(201,168,76,0.08);
-      --red: #E4685A; --red-dim: rgba(224,96,80,0.08);
+      --bg: #0A0E11; --surface: #0F1519; --surface-2: #141C21;
+      --teal: #3DB5A3; --teal-dim: rgba(61,181,163,0.08); --teal-border: rgba(61,181,163,0.22);
+      --gold: #C8A24B; --gold-dim: rgba(200,162,75,0.08);
+      --red: #E4685A; --red-dim: rgba(228,104,90,0.08);
       --ice: #EAF0F4; --slate: #B4C1CF; --muted: #97A6B7;
       --border: rgba(234,240,244,0.06); --border-md: rgba(234,240,244,0.1);
       --display: 'Playfair Display', Georgia, serif;
@@ -59,7 +59,7 @@
     .landing-hero-for { font-size: 13px; color: var(--muted); line-height: 1.6; margin-top: 20px; }
     .landing-hero-for strong { color: var(--slate); }
     .landing-hero-cta { display: inline-block; font-size: 14px; font-weight: 700; color: var(--bg); background: var(--teal); padding: 16px 36px; border-radius: 4px; text-decoration: none; margin-top: 32px; transition: background 0.2s; }
-    .landing-hero-cta:hover { background: #47cec5; }
+    .landing-hero-cta:hover { background: #4CC4B2; }
 
     /* ── Landing: Output Cards ──────────────────────────────────────── */
     .landing-outputs { max-width: 960px; margin: 0 auto; padding: 64px 52px 80px; }
@@ -67,7 +67,7 @@
     .landing-outputs-intro .label { font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 600;   color: var(--teal); margin-bottom: 12px; }
     .landing-outputs-intro p { font-size: 15px; color: var(--muted); line-height: 1.7; }
     .output-card { background: var(--surface); border: 1px solid var(--border-md); border-radius: 12px; overflow: hidden; margin-bottom: 32px; transition: border-color 0.3s; }
-    .output-card:hover { border-color: rgba(60,184,176,0.2); }
+    .output-card:hover { border-color: rgba(61,181,163,0.2); }
     .output-header { padding: 36px 40px 0; }
     .output-label { font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 600;   margin-bottom: 12px; }
     .output-label-teal { color: var(--teal); }
@@ -105,7 +105,7 @@
     .landing-cta h2 { font-family: var(--display); font-size: 36px; font-weight: 700; color: var(--ice); margin-bottom: 16px; }
     .landing-cta p { font-size: 15px; color: var(--muted); margin-bottom: 32px; max-width: 480px; margin-left: auto; margin-right: auto; }
     .landing-cta-btn { display: inline-block; font-size: 14px; font-weight: 700; color: var(--bg); background: var(--teal); padding: 16px 36px; border-radius: 4px; text-decoration: none; cursor: pointer; border: none; transition: background 0.2s; }
-    .landing-cta-btn:hover { background: #47cec5; }
+    .landing-cta-btn:hover { background: #4CC4B2; }
     .landing-cta-or { font-size: 13px; color: var(--muted); margin-top: 16px; }
     .landing-cta-or a { color: var(--teal); text-decoration: none; }
 
@@ -169,13 +169,13 @@
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
-      --midnight: #0A1018; --navy: #0F1C2E; --teal: #3DB5A3;
+      --midnight: #0A0E11; --navy: #0F1519; --teal: #3DB5A3;
       --ice: #EAF0F4; --slate: #B4C1CF; --gold: #C8A24B; --muted: #97A6B7;
       --border: rgba(234,240,244,0.07); --border-md: rgba(234,240,244,0.13);
-      --teal-dim: rgba(60,184,176,0.08); --teal-border: rgba(60,184,176,0.22);
-      --red: #E4685A; --red-dim: rgba(224,96,80,0.12); --red-border: rgba(224,96,80,0.3);
-      --gold-dim: rgba(201,168,76,0.12); --gold-border: rgba(201,168,76,0.3);
-      --font: 'Inter', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+      --teal-dim: rgba(61,181,163,0.08); --teal-border: rgba(61,181,163,0.22);
+      --red: #E4685A; --red-dim: rgba(228,104,90,0.12); --red-border: rgba(228,104,90,0.3);
+      --gold-dim: rgba(200,162,75,0.12); --gold-border: rgba(200,162,75,0.3);
+      --font: 'DM Sans', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
     }
     html { scroll-behavior: smooth; }
     body { font-family: var(--font); background: var(--midnight); color: var(--ice); line-height: 1.6; overflow-x: hidden; }
@@ -208,7 +208,7 @@
 
     .step-eyebrow { font-size:13px; font-weight: 700; color: var(--teal); margin-bottom: 12px; }
     .step-title { font-size: clamp(26px, 3.5vw, 36px); font-weight: 800; color: var(--ice); line-height: 1.15; letter-spacing: -0.8px; margin-bottom: 10px; }
-    .step-title em { font-style: italic; font-weight: 400; font-family: Georgia, serif; color: var(--teal); }
+    .step-title em { font-style: italic; font-weight: 400; font-family: var(--serif); color: var(--teal); }
     .step-sub { font-size: 14px; color: var(--muted); line-height: 1.65; margin-bottom: 36px; max-width: 600px; }
 
     /* ── Form Fields ──────────────────────────────────────────────── */
@@ -220,7 +220,7 @@
       background: var(--navy); border: 1px solid var(--border-md); border-radius: 5px;
       padding: 13px 16px; outline: none; transition: border-color 0.25s, box-shadow 0.25s;
     }
-    .field-input:focus, .field-select:focus { border-color: var(--teal); box-shadow: 0 0 0 3px rgba(60,184,176,0.1); }
+    .field-input:focus, .field-select:focus { border-color: var(--teal); box-shadow: 0 0 0 3px rgba(61,181,163,0.1); }
     .field-input::placeholder { color: var(--muted); }
     .field-select { appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%237A92A8' stroke-width='1.5' fill='none'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 14px center; padding-right: 36px; cursor: pointer; }
     .field-select option { background: var(--navy); color: var(--ice); }
@@ -228,7 +228,7 @@
     /* ── Buttons ──────────────────────────────────────────────────── */
     .btn { font-family: var(--font); font-size: 13px; font-weight: 700; border: none; border-radius: 5px; padding: 13px 28px; cursor: pointer; transition: all 0.2s; letter-spacing: 0.02em; }
     .btn-primary { background: var(--teal); color: var(--midnight); }
-    .btn-primary:hover { background: #47cec5; transform: translateY(-1px); }
+    .btn-primary:hover { background: #4CC4B2; transform: translateY(-1px); }
     .btn-secondary { background: transparent; color: var(--slate); border: 1px solid var(--border-md); }
     .btn-secondary:hover { border-color: var(--slate); color: var(--ice); }
     .btn-danger { background: var(--red-dim); color: var(--red); border: 1px solid var(--red-border); }
@@ -238,14 +238,14 @@
     /* ── Stack Selector (Step 2) ──────────────────────────────────── */
     .stack-search { position: relative; margin-bottom: 24px; }
     .stack-search input { width: 100%; font-family: var(--font); font-size: 15px; color: var(--ice); background: var(--navy); border: 1px solid var(--border-md); border-radius: 6px; padding: 16px 20px 16px 44px; outline: none; transition: border-color 0.25s, box-shadow 0.25s; }
-    .stack-search input:focus { border-color: var(--teal); box-shadow: 0 0 0 3px rgba(60,184,176,0.1); }
-    #reportIntakeForm input:focus, #reportIntakeForm select:focus, #reportIntakeForm textarea:focus { border-color: var(--teal); box-shadow: 0 0 0 3px rgba(60,184,176,0.1); }
+    .stack-search input:focus { border-color: var(--teal); box-shadow: 0 0 0 3px rgba(61,181,163,0.1); }
+    #reportIntakeForm input:focus, #reportIntakeForm select:focus, #reportIntakeForm textarea:focus { border-color: var(--teal); box-shadow: 0 0 0 3px rgba(61,181,163,0.1); }
     .stack-search input::placeholder { color: var(--muted); }
     .stack-search svg { position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: var(--muted); }
     .stack-dropdown { position: absolute; top: 100%; left: 0; right: 0; background: var(--navy); border: 1px solid var(--border-md); border-top: none; border-radius: 0 0 6px 6px; max-height: 280px; overflow-y: auto; z-index: 10; display: none; }
     .stack-dropdown.open { display: block; }
     .stack-option { padding: 12px 20px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--border); transition: background 0.15s; }
-    .stack-option:hover { background: rgba(60,184,176,0.06); }
+    .stack-option:hover { background: rgba(61,181,163,0.06); }
     .stack-option-name { font-size: 14px; font-weight: 600; color: var(--ice); }
     .stack-option-meta { font-size: 11px; color: var(--muted); }
     .stack-option .badge { font-size: 9px; }
@@ -314,7 +314,7 @@
     .tool-register { width: 100%; border-collapse: collapse; margin-bottom: 32px; }
     .tool-register th { font-size:13px; font-weight: 700; color: var(--muted); text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border-md); }
     .tool-register td { font-size: 12px; color: var(--ice); padding: 10px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
-    .tool-register tr:hover td { background: rgba(60,184,176,0.03); }
+    .tool-register tr:hover td { background: rgba(61,181,163,0.03); }
 
     .badge { display: inline-block; font-size: 9px; font-weight: 700; letter-spacing:.04em; text-transform: uppercase; padding: 3px 8px; border-radius: 3px; white-space: nowrap; }
     .badge-exposed { background: var(--red-dim); color: var(--red); border: 1px solid var(--red-border); }
@@ -329,13 +329,13 @@
     .report-actions { display: flex; gap: 12px; margin-bottom: 32px; }
     .report-frame { background: #fff; color: #1a1a2e; border-radius: 8px; overflow: hidden; }
     .report-inner { padding: 48px; }
-    .r-header { border-bottom: 2px solid #0A1018; padding-bottom: 24px; margin-bottom: 32px; }
-    .r-logo { font-size: 18px; font-weight: 800; color: #0A1018; margin-bottom: 4px; }
+    .r-header { border-bottom: 2px solid #0A0E11; padding-bottom: 24px; margin-bottom: 32px; }
+    .r-logo { font-size: 18px; font-weight: 800; color: #0A0E11; margin-bottom: 4px; }
     .r-logo span { font-weight: 400; color: #7A92A8; }
-    .r-title { font-size: 24px; font-weight: 800; color: #0A1018; margin-top: 16px; }
+    .r-title { font-size: 24px; font-weight: 800; color: #0A0E11; margin-top: 16px; }
     .r-meta { font-size: 12px; color: #6B7B8D; margin-top: 6px; }
     .r-section { margin-bottom: 28px; }
-    .r-section-title { font-size: 14px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: #3CB8B0; margin-bottom: 12px; padding-bottom: 6px; border-bottom: 1px solid #e0e0e0; }
+    .r-section-title { font-size: 14px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: #3DB5A3; margin-bottom: 12px; padding-bottom: 6px; border-bottom: 1px solid #e0e0e0; }
     .r-text { font-size: 13px; color: #333; line-height: 1.7; margin-bottom: 8px; }
     .r-table { width: 100%; border-collapse: collapse; font-size: 11px; margin-bottom: 16px; }
     .r-table th { background: #f5f5f5; color: #333; font-weight: 700; text-align: left; padding: 8px 10px; border: 1px solid #ddd; text-transform: uppercase; letter-spacing:.04em; font-size: 10px; }
@@ -346,10 +346,10 @@
     .r-badge.review { background: #fef9e7; color: #b7950b; }
     .r-badge.non_exposed { background: #e5f0fa; color: #2b6cb0; }
     .r-badge.canadian { background: #e8f8f5; color: #1abc9c; }
-    .r-gap { padding: 10px 14px; border-left: 3px solid; margin-bottom: 8px; font-size: 12px; }
+    .r-gap { padding: 10px 14px; border:1px solid; margin-bottom: 8px; font-size: 12px; }
     .r-gap.critical { border-color: #e74c3c; background: #fdf2f2; }
     .r-gap.warning { border-color: #f39c12; background: #fef9e7; }
-    .r-gap.info { border-color: #3CB8B0; background: #e8f8f5; }
+    .r-gap.info { border-color: #3DB5A3; background: #e8f8f5; }
     .r-gap-title { font-weight: 700; color: #1a1a2e; }
     .r-gap-desc { color: #555; margin-top: 3px; line-height: 1.5; }
     .r-footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid #ddd; font-size: 11px; color: #999; text-align: center; }
@@ -432,7 +432,7 @@
         <div>
           <div class="landing-eyebrow"><span style="display:inline-block;width:6px;height:6px;background:var(--teal);border-radius:50%;margin-right:8px;animation:pulse 2s infinite;"></span>HarbourScan</div>
           <h1 style="font-family:var(--display);font-size:clamp(32px,4vw,44px);font-weight:700;color:var(--ice);line-height:1.08;letter-spacing:-1px;margin-bottom:20px;">Find out which of your software providers are subject to foreign jurisdiction.</h1>
-          <p style="font-size:15px;color:var(--slate);line-height:1.72;margin-bottom:24px;">Choose the software your organization uses. We&rsquo;ll show you who owns each product and what the supplier says about Canadian storage. We can&rsquo;t see your account settings or where your files are stored. <a href="/resources/cloud-act-canadian-data" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3);">What is the CLOUD Act? &rarr;</a></p>
+          <p style="font-size:15px;color:var(--slate);line-height:1.72;margin-bottom:24px;">Choose the software your organization uses. We&rsquo;ll show you who owns each product and what the supplier says about Canadian storage. We can&rsquo;t see your account settings or where your files are stored. <a href="/resources/cloud-act-canadian-data" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">What is the CLOUD Act? &rarr;</a></p>
           <a href="#" class="landing-hero-cta" onclick="startAssessment(); return false;" style="margin-top:0;">Check Your Stack &rarr;</a>
           <p style="font-size:11px;color:var(--muted);margin-top:12px;">Free &middot; No signup required to see your results</p>
           <div style="display:flex;gap:24px;margin-top:20px;flex-wrap:wrap;">
@@ -473,7 +473,7 @@
               <span style="font-family:DM Sans,system-ui,sans-serif;font-size:13px;padding:2px 6px;background:var(--teal-dim);color:var(--teal);border-radius:3px;">Canadian</span>
             </div>
             <!-- Compliance gap warning -->
-            <div style="padding:10px 14px;background:rgba(224,96,80,0.06);border-top:1px solid rgba(224,96,80,0.15);display:flex;align-items:center;gap:8px;">
+            <div style="padding:10px 14px;background:rgba(228,104,90,0.06);border-top:1px solid rgba(228,104,90,0.15);display:flex;align-items:center;gap:8px;">
               <span style="font-size:11px;">&#x26A0;</span>
               <span style="font-family:DM Sans,system-ui,sans-serif;font-size:13px;font-weight:600;color:var(--red);letter-spacing:0.02em;">3 tools require TIAs &middot; 0 documented</span>
             </div>
@@ -492,7 +492,7 @@
       </div>
 
       <!-- Free Scan -->
-      <div class="output-card" style="border-color:rgba(60,184,176,0.15);">
+      <div class="output-card" style="border-color:rgba(61,181,163,0.15);">
         <div class="output-header">
           <div class="output-label output-label-teal">Free</div>
           <div class="output-title">Exposure Scan</div>
@@ -528,7 +528,7 @@
       </div>
 
       <!-- Compliance Reports -->
-      <div class="output-card" style="border-color:rgba(60,184,176,0.25);">
+      <div class="output-card" style="border-color:rgba(61,181,163,0.25);">
         <div class="output-header">
           <div class="output-label output-label-teal">From $99</div>
           <div class="output-title">Compliance Reports</div>
@@ -563,7 +563,7 @@
       </div>
 
       <!-- Consulting -->
-      <div class="output-card" style="border-color:rgba(201,168,76,0.25);">
+      <div class="output-card" style="border-color:rgba(200,162,75,0.25);">
         <div class="output-header">
           <div class="output-label output-label-gold">Custom</div>
           <div class="output-title">Consulting &amp; Advisory</div>
@@ -855,7 +855,7 @@
       <!-- ═══════════════════════════════════════════════════════ -->
       <!-- URGENCY LINE                                            -->
       <!-- ═══════════════════════════════════════════════════════ -->
-      <div style="background:rgba(224,96,80,0.06); border:1px solid rgba(224,96,80,0.18); border-radius:8px; padding:20px 24px; margin-bottom:40px;">
+      <div style="background:rgba(228,104,90,0.06); border:1px solid rgba(228,104,90,0.18); border-radius:8px; padding:20px 24px; margin-bottom:40px;">
         <p style="font-size:14px; color:var(--ice); line-height:1.7; margin:0;" id="urgencyLine">Most organizations discover at least one foreign-controlled SaaS tool processing personal data without documented safeguards. If your organization were asked to produce a defensible processing inventory today — could you?</p>
       </div>
 
@@ -881,22 +881,22 @@
           </div>
         </div>
       </div>
-      <div id="emailCaptureConfirm" style="display:none;background:rgba(60,184,176,0.04);border:1px solid rgba(60,184,176,0.15);border-radius:10px;padding:24px 32px;margin-bottom:40px;text-align:center;">
+      <div id="emailCaptureConfirm" style="display:none;background:rgba(61,181,163,0.04);border:1px solid rgba(61,181,163,0.15);border-radius:10px;padding:24px 32px;margin-bottom:40px;text-align:center;">
         <div style="font-size:15px;font-weight:700;color:var(--ice);margin-bottom:6px;">Results on the way.</div>
         <p style="font-size:13px;color:var(--muted);margin:0;">You'll receive a summary of your scan within one business day.</p>
       </div>
 
       <!-- ═══════════════════════════════════════════════════════ -->
       <!-- ── UPSELL CARD ── -->
-      <div style="background:var(--surface); border:2px solid rgba(60,184,176,0.3); border-radius:12px; padding:48px 40px; text-align:center; margin-bottom:40px;" id="paywallCard">
-        <div style="display:inline-block; font-size:13px; font-weight:700; padding:4px 12px; background:rgba(60,184,176,0.1); color:var(--teal); border-radius:3px; border:1px solid rgba(60,184,176,0.2); margin-bottom:20px;">Next steps</div>
+      <div style="background:var(--surface); border:2px solid rgba(61,181,163,0.3); border-radius:12px; padding:48px 40px; text-align:center; margin-bottom:40px;" id="paywallCard">
+        <div style="display:inline-block; font-size:13px; font-weight:700; padding:4px 12px; background:rgba(61,181,163,0.1); color:var(--teal); border-radius:3px; border:1px solid rgba(61,181,163,0.2); margin-bottom:20px;">Next steps</div>
         <div style="font-size:22px; font-weight:800; color:var(--ice); margin-bottom:12px; letter-spacing:-0.3px;">Document your exposure</div>
         <p style="font-size:15px; color:var(--ice); line-height:1.7; max-width:560px; margin:0 auto 20px;" id="paywallDynamic">Your scan results are ready to be documented.</p>
         <p style="font-size:14px; color:var(--slate); line-height:1.7; max-width:560px; margin:0 auto 28px;">Canadian organizations are required under Quebec&rsquo;s Law 25 to complete Transfer Impact Assessments for any personal data processed by foreign-jurisdiction vendors. Penalties reach $25 million or 4% of worldwide turnover.</p>
 
         <!-- Two options side by side -->
         <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px; max-width:560px; margin:0 auto 28px; text-align:left;">
-          <div style="background:rgba(60,184,176,0.04); border:1px solid rgba(60,184,176,0.15); border-radius:8px; padding:20px 24px;">
+          <div style="background:rgba(61,181,163,0.04); border:1px solid rgba(61,181,163,0.15); border-radius:8px; padding:20px 24px;">
             <div style="font-size:13px; font-weight:700; color:var(--teal); margin-bottom:8px;">Compliance Reports</div>
             <div style="font-size:28px; font-weight:800; color:var(--ice); margin-bottom:4px;">From $99</div>
             <div style="font-size:13px; color:var(--slate); line-height:1.6; margin-bottom:16px;">
@@ -905,9 +905,9 @@
               &rarr; Pre-filled with jurisdictional data<br/>
               &rarr; Immediate PDF delivery
             </div>
-            <a href="/comply" style="display:block; text-align:center; font-size:13px; font-weight:800; color:var(--bg); background:var(--teal); padding:14px 24px; border-radius:4px; text-decoration:none; transition:background 0.2s, transform 0.15s;" onmouseover="this.style.background='#47cec5';this.style.transform='translateY(-1px)'" onmouseout="this.style.background='#3CB8B0';this.style.transform='translateY(0)'">Browse Reports &rarr;</a>
+            <a href="/comply" style="display:block; text-align:center; font-size:13px; font-weight:800; color:var(--bg); background:var(--teal); padding:14px 24px; border-radius:4px; text-decoration:none; transition:background 0.2s, transform 0.15s;" onmouseover="this.style.background='#4CC4B2';this.style.transform='translateY(-1px)'" onmouseout="this.style.background='#3DB5A3';this.style.transform='translateY(0)'">Browse Reports &rarr;</a>
           </div>
-          <div style="background:rgba(201,168,76,0.04); border:1px solid rgba(201,168,76,0.15); border-radius:8px; padding:20px 24px;">
+          <div style="background:rgba(200,162,75,0.04); border:1px solid rgba(200,162,75,0.15); border-radius:8px; padding:20px 24px;">
             <div style="font-size:13px; font-weight:700; color:var(--gold); margin-bottom:8px;">Consulting</div>
             <div style="font-size:28px; font-weight:800; color:var(--ice); margin-bottom:4px;">Custom</div>
             <div style="font-size:13px; color:var(--slate); line-height:1.6; margin-bottom:16px;">
@@ -944,7 +944,7 @@
                 <div style="font-size:15px; font-weight:700; color:var(--ice); margin-bottom:6px;">1. Compliance Gap Analysis</div>
                 <p style="font-size:13px; color:var(--slate); line-height:1.7; margin:0;">Every compliance gap in your stack — what’s missing, how serious it is, and which regulation it violates. The list your privacy officer or legal team needs to start fixing things. Your report found <strong style="color:var(--red);" id="previewGapCount">0</strong> gaps.</p>
               </div>
-              <span style="font-size:13px; font-weight:700; padding:4px 10px; border-radius:3px; color:var(--red); background:rgba(224,96,80,0.1); border:1px solid rgba(224,96,80,0.2); white-space:nowrap; margin-left:16px;">Critical</span>
+              <span style="font-size:13px; font-weight:700; padding:4px 10px; border-radius:3px; color:var(--red); background:rgba(228,104,90,0.1); border:1px solid rgba(228,104,90,0.2); white-space:nowrap; margin-left:16px;">Critical</span>
             </div>
           </div>
 
@@ -965,7 +965,7 @@
                 <div style="font-size:15px; font-weight:700; color:var(--ice); margin-bottom:6px;">3. Transfer Impact Assessment (TIA / PIA) Guidance</div>
                 <p style="font-size:13px; color:var(--slate); line-height:1.7; margin:0;">For any foreign-controlled SaaS in your stack, HarbourScan identifies where a TIA or PIA is likely required based on your province's regulatory framework, and what factors regulators expect you to document. Includes jurisdictional exposure, vendor control analysis, and safeguard considerations. <strong style="color:var(--gold);" id="previewTIACount">0</strong> tools in your stack require assessment.</p>
               </div>
-              <span style="font-size:13px; font-weight:700; padding:4px 10px; border-radius:3px; color:var(--gold); background:rgba(201,168,76,0.1); border:1px solid rgba(201,168,76,0.2); white-space:nowrap; margin-left:16px;">Law 25</span>
+              <span style="font-size:13px; font-weight:700; padding:4px 10px; border-radius:3px; color:var(--gold); background:rgba(200,162,75,0.1); border:1px solid rgba(200,162,75,0.2); white-space:nowrap; margin-left:16px;">Law 25</span>
             </div>
           </div>
 
@@ -1001,7 +1001,7 @@
         <!-- ═══════════════════════════════════════════════════════ -->
         <!-- PRICING + CTA (Step 3 of gate — the actual ask)        -->
         <!-- ═══════════════════════════════════════════════════════ -->
-        <div style="background:var(--surface); border:1px solid rgba(60,184,176,0.2); border-radius:12px; padding:40px; margin-bottom:32px;">
+        <div style="background:var(--surface); border:1px solid rgba(61,181,163,0.2); border-radius:12px; padding:40px; margin-bottom:32px;">
           <div style="text-align:center; margin-bottom:32px;">
             <div style="font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight:600;   color:var(--teal); margin-bottom:12px;">What comes next</div>
             <div style="font-size:18px; font-weight:700; color:var(--ice); margin-bottom:8px;">Document your compliance</div>
@@ -1018,7 +1018,7 @@
               <div style="font-size:28px; font-weight:800; color:var(--ice); margin-bottom:4px;">From $99</div>
               <div style="font-size:11px; color:var(--muted); margin-bottom:16px;">Immediate PDF delivery</div>
               <div style="font-size:13px; color:var(--slate); line-height:1.7; margin-bottom:20px;">TIA and PIA reports pre-built with jurisdictional data from our 789-tool database. Required under Law 25. Penalties reach $25M or 4% of worldwide turnover.</div>
-              <a href="/comply" style="display:block; text-align:center; font-size:13px; font-weight:800; color:var(--bg); background:var(--teal); padding:14px 24px; border-radius:4px; text-decoration:none; transition:background 0.2s, transform 0.15s;" onmouseover="this.style.background='#47cec5';this.style.transform='translateY(-1px)'" onmouseout="this.style.background='#3CB8B0';this.style.transform='translateY(0)'">Browse Reports &rarr;</a>
+              <a href="/comply" style="display:block; text-align:center; font-size:13px; font-weight:800; color:var(--bg); background:var(--teal); padding:14px 24px; border-radius:4px; text-decoration:none; transition:background 0.2s, transform 0.15s;" onmouseover="this.style.background='#4CC4B2';this.style.transform='translateY(-1px)'" onmouseout="this.style.background='#3DB5A3';this.style.transform='translateY(0)'">Browse Reports &rarr;</a>
             </div>
             <!-- Consulting -->
             <div style="background:var(--bg); border:2px solid var(--gold); border-radius:8px; padding:24px; position:relative;">
@@ -1082,8 +1082,8 @@
 
           <!-- Confirmation (hidden by default) -->
           <div id="reportIntakeConfirm" style="display:none; max-width:480px; margin:0 auto; text-align:center; padding:24px 0;">
-            <div style="width:48px; height:48px; border-radius:50%; background:rgba(60,184,176,0.12); border:2px solid var(--teal); display:flex; align-items:center; justify-content:center; margin:0 auto 20px;">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3CB8B0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            <div style="width:48px; height:48px; border-radius:50%; background:rgba(61,181,163,0.12); border:2px solid var(--teal); display:flex; align-items:center; justify-content:center; margin:0 auto 20px;">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#3DB5A3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
             </div>
             <div style="font-size:18px; font-weight:700; color:var(--ice); margin-bottom:10px;">Your request has been received.</div>
             <p style="font-size:14px; color:var(--slate); line-height:1.7;">We&rsquo;ll review your scan results and reach out within 24 hours with a recommendation on the right tier for your organization.</p>
@@ -1535,7 +1535,7 @@
     // ── Blurred preview content (gap details, register, remediation) ──
     // Gap list (blurred)
     const gapPreview = gaps.slice(0, 5).map(g => `
-      <div style="padding:12px 16px; border-left:3px solid ${g.severity === 'critical' ? 'var(--red)' : 'var(--gold)'}; background:var(--surface); margin-bottom:8px; border-radius:0 6px 6px 0;">
+      <div style="padding:12px 16px; border:1px solid ${g.severity === 'critical' ? 'var(--red)' : 'var(--gold)'}; background:var(--surface); margin-bottom:8px; border-radius:4px;">
         <div style="font-size:13px; font-weight:700; color:var(--ice);">${g.severity === 'critical' ? '🔴' : '🟡'} ${g.title}</div>
         <div style="font-size:12px; color:var(--slate); margin-top:4px;">${g.desc}</div>
       </div>
@@ -2118,13 +2118,13 @@
   function downloadHTML() {
     const content = document.getElementById('reportContent').outerHTML;
     const html = `<!DOCTYPE html><html><head><meta charset="UTF-8"><title>HarbourScan Report — ${state.org.name}</title><style>
-      body{font-family:'Inter',sans-serif;margin:0;padding:0;background:#fff;color:#1a1a2e;}
+      body{font-family:'DM Sans',sans-serif;margin:0;padding:0;background:#fff;color:#1a1a2e;}
       .report-inner{max-width:900px;margin:0 auto;padding:48px;}
-      .r-header{border-bottom:2px solid #0A1018;padding-bottom:24px;margin-bottom:32px;}
-      .r-logo{font-size:18px;font-weight:800;color:#0A1018;margin-bottom:4px;} .r-logo span{font-weight:400;color:#7A92A8;}
-      .r-title{font-size:24px;font-weight:800;color:#0A1018;margin-top:16px;}
+      .r-header{border-bottom:2px solid #0A0E11;padding-bottom:24px;margin-bottom:32px;}
+      .r-logo{font-size:18px;font-weight:800;color:#0A0E11;margin-bottom:4px;} .r-logo span{font-weight:400;color:#7A92A8;}
+      .r-title{font-size:24px;font-weight:800;color:#0A0E11;margin-top:16px;}
       .r-meta{font-size:12px;color:#6B7B8D;margin-top:6px;}
-      .r-section{margin-bottom:28px;} .r-section-title{font-size:14px;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;color:#3CB8B0;margin-bottom:12px;padding-bottom:6px;border-bottom:1px solid #e0e0e0;}
+      .r-section{margin-bottom:28px;} .r-section-title{font-size:14px;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;color:#3DB5A3;margin-bottom:12px;padding-bottom:6px;border-bottom:1px solid #e0e0e0;}
       .r-text{font-size:13px;color:#333;line-height:1.7;margin-bottom:8px;}
       .r-table{width:100%;border-collapse:collapse;font-size:11px;margin-bottom:16px;}
       .r-table th{background:#f5f5f5;color:#333;font-weight:700;text-align:left;padding:8px 10px;border:1px solid #ddd;text-transform:uppercase;letter-spacing:.04em;font-size:10px;}
@@ -2132,8 +2132,8 @@
       .r-table tr:nth-child(even) td{background:#fafafa;}
       .r-badge{display:inline-block;font-size:9px;font-weight:700;padding:2px 6px;border-radius:2px;text-transform:uppercase;}
       .r-badge.exposed{background:#fde8e5;color:#c0392b;} .r-badge.review{background:#fef9e7;color:#b7950b;} .r-badge.non_exposed{background:#e5f0fa;color:#2b6cb0;} .r-badge.canadian{background:#e8f8f5;color:#1abc9c;}
-      .r-gap{padding:10px 14px;border-left:3px solid;margin-bottom:8px;font-size:12px;}
-      .r-gap.critical{border-color:#e74c3c;background:#fdf2f2;} .r-gap.warning{border-color:#f39c12;background:#fef9e7;} .r-gap.info{border-color:#3CB8B0;background:#e8f8f5;}
+      .r-gap{padding:10px 14px;border:1px solid;margin-bottom:8px;font-size:12px;}
+      .r-gap.critical{border-color:#e74c3c;background:#fdf2f2;} .r-gap.warning{border-color:#f39c12;background:#fef9e7;} .r-gap.info{border-color:#3DB5A3;background:#e8f8f5;}
       .r-gap-title{font-weight:700;color:#1a1a2e;} .r-gap-desc{color:#555;margin-top:3px;line-height:1.5;}
       .r-footer{margin-top:32px;padding-top:16px;border-top:1px solid #ddd;font-size:11px;color:#999;text-align:center;}
   
@@ -2141,12 +2141,12 @@
     .nav-hamburger{display:none;background:none;border:none;cursor:pointer;padding:8px;margin-left:auto}
     .nav-hamburger svg{display:block}
     .nav-mobile-overlay{display:none;position:fixed;inset:0;z-index:99;background:rgba(6,9,14,0.6);backdrop-filter:blur(4px)}
-    .nav-mobile-menu{display:none;position:fixed;top:66px;right:0;bottom:0;width:280px;z-index:101;background:#0C1219;border-left:1px solid rgba(234,240,244,0.06);padding:32px 28px;flex-direction:column;gap:8px;overflow-y:auto}
+    .nav-mobile-menu{display:none;position:fixed;top:66px;right:0;bottom:0;width:280px;z-index:101;background:#0F1519;border-left:1px solid rgba(234,240,244,0.06);padding:32px 28px;flex-direction:column;gap:8px;overflow-y:auto}
     .nav-mobile-menu a{display:block;font-size:15px;font-weight:500;color:#8A9DB0;text-decoration:none;padding:14px 0;border-bottom:1px solid rgba(234,240,244,0.06);transition:color 0.2s}
     .nav-mobile-menu a:last-child{border-bottom:none}
     .nav-mobile-menu a:hover{color:#EAF0F4}
-    .nav-mobile-menu .mobile-cta{display:block;margin-top:16px;font-size:14px;font-weight:700;color:#06090E;background:#3CB8B0;padding:14px 24px;border-radius:4px;text-align:center;text-decoration:none;border-bottom:none}
-    .nav-mobile-menu .mobile-cta:hover{background:#47cec5;color:#06090E}
+    .nav-mobile-menu .mobile-cta{display:block;margin-top:16px;font-size:14px;font-weight:700;color:#0A0E11;background:#3DB5A3;padding:14px 24px;border-radius:4px;text-align:center;text-decoration:none;border-bottom:none}
+    .nav-mobile-menu .mobile-cta:hover{background:#4CC4B2;color:#0A0E11}
     .nav-mobile-open .nav-mobile-overlay{display:block}
     .nav-mobile-open .nav-mobile-menu{display:flex}
     

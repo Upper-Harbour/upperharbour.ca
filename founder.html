@@ -52,7 +52,7 @@
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
-      --midnight: #0A1018; --navy: #0F1C2E; --teal: #3DB5A3;
+      --midnight: #0A0E11; --navy: #0F1519; --teal: #3DB5A3;
       --ice: #EAF0F4; --slate: #B4C1CF; --gold: #C8A24B; --muted: #97A6B7;
       --border: rgba(234,240,244,0.07); --border-md: rgba(234,240,244,0.13);
       --serif: 'Playfair Display', Georgia, serif;
@@ -63,7 +63,7 @@
 
     /* HERO */
     .hero { position: relative; padding: 140px 52px 80px; overflow: hidden; }
-    .hero-bg { position: absolute; inset: 0; background: radial-gradient(ellipse 55% 55% at 70% 30%, rgba(60,184,176,0.06) 0%, transparent 65%), radial-gradient(ellipse 40% 60% at 15% 70%, rgba(201,168,76,0.03) 0%, transparent 55%), var(--midnight); z-index: 0; }
+    .hero-bg { position: absolute; inset: 0; background: none, none, var(--midnight); z-index: 0; }
     .hero-inner { position: relative; z-index: 1; max-width: 860px; margin: 0 auto; width: 100%; display: grid; grid-template-columns: 1fr auto; gap: 56px; align-items: center; }
     .hero-eyebrow { display: inline-flex; align-items: center; gap: 10px; font-size:13px; font-weight: 700; color:#2A8A84; margin-bottom: 28px; opacity: 0; animation: fadeUp 0.7s ease forwards 0.15s; }
     .hero-h1 { font-family: var(--serif); font-size: 52px; font-weight: 900; line-height: 1.12; letter-spacing: -1.2px; color: var(--ice); margin-bottom: 28px; opacity: 0; animation: fadeUp 0.7s ease forwards 0.25s; }
@@ -77,7 +77,7 @@
     .section-label { font-size:13px; font-weight: 700; color:#2A8A84; margin-bottom: 16px; }
     .section-title { font-family: var(--serif); font-size: 32px; font-weight: 900; line-height: 1.2; letter-spacing: -0.6px; color: var(--ice); margin-bottom: 20px; }
     .section-body { font-size: 15px; color: var(--slate); line-height: 1.8; margin-bottom: 16px; max-width: 640px; }
-    .section-body a { color: var(--teal); text-decoration: none; border-bottom: 1px solid rgba(60,184,176,0.3); transition: border-color 0.2s; }
+    .section-body a { color: var(--teal); text-decoration: none; border-bottom: 1px solid rgba(61,181,163,0.3); transition: border-color 0.2s; }
     .section-body a:hover { border-color: var(--teal); }
 
     /* BACKGROUND GRID */
@@ -99,9 +99,9 @@
     /* CONNECT */
     .connect-links { display: flex; gap: 16px; margin-top: 20px; flex-wrap: wrap; }
     .connect-link { font-size: 13px; font-weight: 700; color: var(--midnight); background: var(--teal); padding: 10px 22px; border-radius: 4px; text-decoration: none; transition: background 0.2s, transform 0.15s; display: inline-block; }
-    .connect-link:hover { background: #47cec5; transform: translateY(-1px); }
+    .connect-link:hover { background: #4CC4B2; transform: translateY(-1px); }
     .connect-link-secondary { font-size: 13px; font-weight: 600; color: var(--teal); border: 1px solid var(--teal); padding: 10px 22px; border-radius: 4px; text-decoration: none; transition: background 0.2s, color 0.2s; display: inline-block; }
-    .connect-link-secondary:hover { background: rgba(60,184,176,0.08); }
+    .connect-link-secondary:hover { background: rgba(61,181,163,0.08); }
 
     /* ANIMATIONS */
     @keyframes fadeUp { from{opacity:0;transform:translateY(20px)} to{opacity:1;transform:translateY(0)} }
@@ -184,7 +184,7 @@
         <div class="bg-card">
           <div class="bg-label">Healthcare</div>
           <div class="bg-title">Cordova Bay Medical Clinic</div>
-          <div class="bg-detail">Co-founded a <a href="https://cordovabaymedicalclinic.ca/" target="_blank" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3)">primary-care clinic</a> in Victoria, BC.</div>
+          <div class="bg-detail">Co-founded a <a href="https://cordovabaymedicalclinic.ca/" target="_blank" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3)">primary-care clinic</a> in Victoria, BC.</div>
         </div>
       </div>
     </div>

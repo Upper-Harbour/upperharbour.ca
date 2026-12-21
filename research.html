@@ -55,10 +55,10 @@
 <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
-      --bg: #0A0E11; --surface: #0F1519; --surface-2: #111A24;
-      --teal: #3DB5A3; --teal-dim: rgba(60,184,176,0.08);
-      --gold: #C8A24B; --gold-dim: rgba(201,168,76,0.08);
-      --red: #E4685A; --red-dim: rgba(224,96,80,0.08);
+      --bg: #0A0E11; --surface: #0F1519; --surface-2: #141C21;
+      --teal: #3DB5A3; --teal-dim: rgba(61,181,163,0.08);
+      --gold: #C8A24B; --gold-dim: rgba(200,162,75,0.08);
+      --red: #E4685A; --red-dim: rgba(228,104,90,0.08);
       --ice: #EAF0F4; --slate: #B4C1CF; --muted: #97A6B7;
       --border: rgba(234,240,244,0.06); --border-md: rgba(234,240,244,0.1);
       --display: 'Playfair Display', Georgia, serif;
@@ -74,13 +74,11 @@
     .nav-harbour { font-size: 17px; font-weight: 800; color: var(--ice); letter-spacing: -0.8px; margin-left: 4px; font-family: var(--body); }
     /* HERO */
     .hero { position: relative; padding: 180px 52px 100px; overflow: hidden; }
-    .hero-grid { position: absolute; inset: 0; opacity: 0.025; background-image:
-      linear-gradient(var(--teal) 1px, transparent 1px),
-      linear-gradient(90deg, var(--teal) 1px, transparent 1px);
+    .hero-grid { position: absolute; inset: 0; opacity: 0.025; background-image:none;
       background-size: 60px 60px;
     }
-    .hero-gradient { position: absolute; top: -200px; right: -200px; width: 800px; height: 800px; background: radial-gradient(circle, rgba(60,184,176,0.06) 0%, transparent 70%); pointer-events: none; }
-    .hero-gradient-2 { position: absolute; bottom: -300px; left: -200px; width: 600px; height: 600px; background: radial-gradient(circle, rgba(201,168,76,0.04) 0%, transparent 70%); pointer-events: none; }
+    .hero-gradient { position: absolute; top: -200px; right: -200px; width: 800px; height: 800px; background: none; pointer-events: none; }
+    .hero-gradient-2 { position: absolute; bottom: -300px; left: -200px; width: 600px; height: 600px; background: none; pointer-events: none; }
     .hero-inner { position: relative; max-width: 1120px; margin: 0 auto; }
     .hero-eyebrow { display: inline-flex; align-items: center; gap: 10px; font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 600;   color:#2A8A84; margin-bottom: 28px; opacity: 0; animation: fadeIn 0.6s ease forwards 0.2s; }
     .hero-eyebrow::before { content: ''; width: 32px; height: 1px; background: var(--teal); opacity: 0.5; }
@@ -116,7 +114,7 @@
     /* INDUSTRY LANDSCAPE — HERO SECTION */
     .ix-hero{position:relative;padding:100px 0 80px;overflow:hidden;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
     .ix-hero-bg{position:absolute;inset:0;background:linear-gradient(180deg,var(--surface) 0%,var(--bg) 40%,var(--bg) 60%,var(--surface) 100%);opacity:0.7}
-    .ix-hero-bg::before{content:'';position:absolute;top:-100px;left:50%;transform:translateX(-50%);width:1000px;height:500px;background:radial-gradient(ellipse,rgba(224,96,80,0.04) 0%,transparent 70%);pointer-events:none}
+    .ix-hero-bg::before{content:'';position:absolute;top:-100px;left:50%;transform:translateX(-50%);width:1000px;height:500px;background:none;pointer-events:none}
     .ix-hero-inner{position:relative;max-width:1120px;margin:0 auto;padding:0 52px}
     .ix-hero-header{margin-bottom:48px}
     .ix-eyebrow{font-family:DM Sans,system-ui,sans-serif;font-size:13px;font-weight:600;color:var(--red);margin-bottom:24px;display:inline-flex;align-items:center;gap:10px}
@@ -139,8 +137,8 @@
     .ix-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:16px;margin-bottom:40px}
     .ix-card{background:var(--bg);border:1px solid var(--border-md);border-radius:8px;padding:24px 24px 20px;cursor:pointer;transition:all 0.25s;position:relative}
     .ix-card:hover{border-color:rgba(234,240,244,0.2);transform:translateY(-2px);box-shadow:0 12px 32px rgba(0,0,0,0.4)}
-    .ix-card.no-cdn{border-left:3px solid var(--red)}
-    .ix-card.has-cdn{border-left:3px solid var(--teal)}
+    .ix-card.no-cdn{border:1px solid var(--red)}
+    .ix-card.has-cdn{border:1px solid var(--teal)}
     .ix-card-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}
     .ix-card-title{font-family:var(--body);font-size:15px;font-weight:700;color:var(--ice)}
     .ix-card-count{font-family:DM Sans,system-ui,sans-serif;font-size:13px;color:var(--muted)}
@@ -160,11 +158,11 @@
     .ix-browse-cta{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;background:var(--surface);border:1px solid var(--border-md);border-radius:6px;flex-wrap:wrap}
     .ix-browse-cta span{font-size:14px;color:var(--slate)}
     .ix-browse-btn{font-family:var(--body);font-size:13px;font-weight:700;color:var(--bg);background:var(--teal);padding:10px 20px;border-radius:4px;text-decoration:none;transition:background 0.2s;white-space:nowrap}
-    .ix-browse-btn:hover{background:#47cec5}
+    .ix-browse-btn:hover{background:#4CC4B2}
 
     /* WRITTEN RESEARCH SECTION */
     .paper-hero{padding:80px 0;background:var(--surface);border-top:1px solid var(--border);border-bottom:1px solid var(--border);position:relative;overflow:hidden}
-    .paper-hero::before{content:'';position:absolute;top:-100px;right:-100px;width:600px;height:600px;background:radial-gradient(circle,rgba(201,168,76,0.04) 0%,transparent 70%);pointer-events:none}
+    .paper-hero::before{content:'';position:absolute;top:-100px;right:-100px;width:600px;height:600px;background:none;pointer-events:none}
     .paper-hero-inner{max-width:1120px;margin:0 auto;padding:0 52px;position:relative}
     .paper-layout{display:grid;grid-template-columns:1fr 380px;gap:48px;align-items:center}
     .paper-badge{font-family:DM Sans,system-ui,sans-serif;font-size:10px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--gold);margin-bottom:20px;display:inline-flex;align-items:center;gap:8px}
@@ -205,33 +203,33 @@
     .ix-tool-row .tname{font-weight:700;color:var(--ice)}
     .ix-tool-row .tparent{color:var(--slate)}
     .ix-tool-row .trisk span{font-family:DM Sans,system-ui,sans-serif;font-size:10px;font-weight:700;padding:2px 7px;border-radius:3px;text-transform:uppercase}
-    .risk-exposed{color:var(--red);background:var(--red-dim);border:1px solid rgba(224,96,80,0.2)}
-    .risk-review{color:var(--gold);background:var(--gold-dim);border:1px solid rgba(201,168,76,0.2)}
+    .risk-exposed{color:var(--red);background:var(--red-dim);border:1px solid rgba(228,104,90,0.2)}
+    .risk-review{color:var(--gold);background:var(--gold-dim);border:1px solid rgba(200,162,75,0.2)}
     .risk-non_exposed{color:#5B9BD5;background:rgba(91,155,213,0.1);border:1px solid rgba(91,155,213,0.2)}
-    .risk-canadian{color:var(--teal);background:var(--teal-dim);border:1px solid rgba(60,184,176,0.2)}
+    .risk-canadian{color:var(--teal);background:var(--teal-dim);border:1px solid rgba(61,181,163,0.2)}
     .ix-gap-box{background:var(--surface);border:1px solid var(--border-md);border-radius:6px;padding:24px}
     .ix-gap-text{font-size:14px;color:var(--ice);line-height:1.6;margin-bottom:12px}
     .ix-gap-text strong{color:var(--red)}
     .ix-gap-opp{font-size:13px;color:var(--teal);line-height:1.6}
     .ix-gap-opp strong{font-weight:700}
-    .ix-cta-box{background:var(--teal-dim);border:1px solid rgba(60,184,176,0.2);border-radius:6px;padding:20px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:28px}
+    .ix-cta-box{background:var(--teal-dim);border:1px solid rgba(61,181,163,0.2);border-radius:6px;padding:20px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:28px}
     .ix-cta-text{font-size:13px;color:var(--slate);line-height:1.5;flex:1}
     .ix-cta-text strong{color:var(--ice)}
     .ix-cta-btn{display:inline-block;font-family:var(--body);font-size:13px;font-weight:700;color:var(--bg);background:var(--teal);padding:12px 24px;border-radius:4px;text-decoration:none;transition:background 0.2s;white-space:nowrap}
-    .ix-cta-btn:hover{background:#47cec5}
+    .ix-cta-btn:hover{background:#4CC4B2}
 
     /* RESEARCH GRID */
     .research-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
     .research-card { background: var(--surface); border: 1px solid var(--border-md); border-radius: 10px; padding: 40px; text-decoration: none; color: inherit; transition: border-color 0.3s, transform 0.2s; display: flex; flex-direction: column; }
-    .research-card:hover { border-color: rgba(60,184,176,0.25); transform: translateY(-2px); }
+    .research-card:hover { border-color: rgba(61,181,163,0.25); transform: translateY(-2px); }
     .rc-top { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 20px; }
     .rc-icon { width: 44px; height: 44px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 20px; }
-    .rc-icon.teal-bg { background: var(--teal-dim); border: 1px solid rgba(60,184,176,0.15); }
-    .rc-icon.gold-bg { background: var(--gold-dim); border: 1px solid rgba(201,168,76,0.15); }
-    .rc-icon.red-bg { background: var(--red-dim); border: 1px solid rgba(224,96,80,0.15); }
+    .rc-icon.teal-bg { background: var(--teal-dim); border: 1px solid rgba(61,181,163,0.15); }
+    .rc-icon.gold-bg { background: var(--gold-dim); border: 1px solid rgba(200,162,75,0.15); }
+    .rc-icon.red-bg { background: var(--red-dim); border: 1px solid rgba(228,104,90,0.15); }
     .rc-status { font-family:DM Sans,system-ui,sans-serif; font-size: 9px; font-weight: 600; letter-spacing:.04em; text-transform: uppercase; padding: 4px 8px; border-radius: 3px; }
-    .status-live { color: var(--teal); background: var(--teal-dim); border: 1px solid rgba(60,184,176,0.2); }
-    .status-new { color: var(--gold); background: var(--gold-dim); border: 1px solid rgba(201,168,76,0.2); }
+    .status-live { color: var(--teal); background: var(--teal-dim); border: 1px solid rgba(61,181,163,0.2); }
+    .status-new { color: var(--gold); background: var(--gold-dim); border: 1px solid rgba(200,162,75,0.2); }
     .rc-title { font-family: var(--display); font-size: 22px; font-weight: 700; color: var(--ice); line-height: 1.2; letter-spacing: -0.3px; margin-bottom: 10px; }
     .rc-desc { font-size: 14px; color: var(--slate); line-height: 1.7; margin-bottom: 24px; flex: 1; }
     .rc-meta { display: flex; gap: 16px; padding-top: 16px; border-top: 1px solid var(--border); }
@@ -241,8 +239,8 @@
 
     /* METHODOLOGY STRIP */
     .infra-banner{background:var(--surface);border:1px solid var(--border-md);border-radius:10px;padding:32px 36px;transition:border-color 0.3s,transform 0.2s;position:relative;overflow:hidden}
-    .infra-banner::before{content:'';position:absolute;top:-60px;right:-60px;width:300px;height:300px;background:radial-gradient(circle,rgba(60,184,176,0.05) 0%,transparent 70%);pointer-events:none}
-    .infra-banner:hover{border-color:rgba(60,184,176,0.3);transform:translateY(-2px)}
+    .infra-banner::before{content:'';position:absolute;top:-60px;right:-60px;width:300px;height:300px;background:none;pointer-events:none}
+    .infra-banner:hover{border-color:rgba(61,181,163,0.3);transform:translateY(-2px)}
     .infra-banner-label{font-family:DM Sans,system-ui,sans-serif;font-size:13px;font-weight:700;color:var(--teal);margin-bottom:16px}
     .infra-banner-content{display:flex;align-items:center;gap:36px}
     .infra-banner-text{flex:1}
@@ -265,13 +263,13 @@
 
     /* CTA */
     .cta-section { padding: 100px 52px; text-align: center; position: relative; overflow: hidden; }
-    .cta-section::before { content: ''; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 600px; height: 600px; background: radial-gradient(circle, rgba(60,184,176,0.04) 0%, transparent 70%); pointer-events: none; }
+    .cta-section::before { content: ''; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 600px; height: 600px; background: none; pointer-events: none; }
     .cta-inner { position: relative; }
     .cta-title { font-family: var(--display); font-size: clamp(28px, 4vw, 42px); font-weight: 300; color: var(--ice); margin-bottom: 14px; letter-spacing: -0.5px; }
     .cta-title strong { font-weight: 700; }
     .cta-desc { font-size: 15px; color: var(--muted); margin-bottom: 32px; max-width: 480px; margin-left: auto; margin-right: auto; }
     .cta-btn { display: inline-block; font-family: var(--body); font-size: 14px; font-weight: 700; color: var(--bg); background: var(--teal); padding: 16px 36px; border-radius: 4px; text-decoration: none; transition: background 0.2s, transform 0.15s; }
-    .cta-btn:hover { background: #47cec5; transform: translateY(-1px); }
+    .cta-btn:hover { background: #4CC4B2; transform: translateY(-1px); }
 
     /* FOOTER */
     footer { padding: 48px 0 32px; border-top: 1px solid var(--border); }
@@ -399,22 +397,22 @@
 
       <div class="research-grid policy-grid" style="margin-top: 36px;">
 
-        <div class="research-card reveal" style="border-left: 3px solid var(--red);">
+        <div class="research-card reveal" style="border-top:1px solid var(--red);padding-top:18px;">
           <div class="rc-title" style="margin-top:0; font-size: 16px;">The Microsoft admission</div>
           <div class="rc-desc">In June 2025, Microsoft France's director of public and legal affairs testified before the French Senate that if a legally valid US order is issued under the CLOUD Act, Microsoft must comply — regardless of where data is stored. Microsoft subsequently pledged $7.5B to build Canadian AI infrastructure with promises to "defend digital sovereignty." But contractual promises cannot override statutory obligations. Our research quantifies the gap between vendor sovereignty claims and jurisdictional reality: <strong><span id="policyCloudAct">most</span> of the SaaS and cloud infrastructure tools Canadian organizations rely on are operated by companies that cannot guarantee sovereignty under oath.</strong></div>
         </div>
 
-        <div class="research-card reveal" style="border-left: 3px solid var(--gold);">
+        <div class="research-card reveal" style="border-top:1px solid var(--gold);padding-top:18px;">
           <div class="rc-title" style="margin-top:0; font-size: 16px;">The sovereign cloud question</div>
           <div class="rc-desc">Prime Minister Carney announced plans to build a "Canadian sovereign cloud" through the Major Projects Office. Minister Solomon has called digital sovereignty "the most pressing policy and democratic issue of our time." But the policy conversation focuses on infrastructure — servers and data centres. Our research shows the problem sits one layer up: <strong>in the SaaS applications running on that infrastructure.</strong> A sovereign cloud running US-parented SaaS is not sovereign. The <span id="policySovCloud">tools</span> in our index represent the application layer that cloud strategy alone doesn't address.</div>
         </div>
 
-        <div class="research-card reveal" style="border-left: 3px solid var(--teal);">
+        <div class="research-card reveal" style="border-top:1px solid var(--teal);padding-top:18px;">
           <div class="rc-title" style="margin-top:0; font-size: 16px;">The compliance gap</div>
           <div class="rc-desc">Quebec's Law 25 has required Transfer Impact Assessments for cross-border data transfers since September 2023. In 2023–2024, the CAI received 277 privacy complaints and 444 confidentiality incident notifications. Yet our analysis suggests the typical Quebec organization using 15–20 SaaS tools needs 10–16 TIAs — and most haven't completed a single one. The proposed federal CPPA would extend similar requirements nationally. <strong>The compliance infrastructure doesn't exist yet.</strong> That's what we're building.</div>
         </div>
 
-        <div class="research-card reveal" style="border-left: 3px solid var(--ice);">
+        <div class="research-card reveal" style="border-top:1px solid var(--ice);padding-top:18px;">
           <div class="rc-title" style="margin-top:0; font-size: 16px;">The ownership question</div>
           <div class="rc-desc">The Council of Canadian Innovators has called for "buy Canadian" rules in government tech procurement. SHIELD has proposed a Sovereignty Score measuring Canadian ownership and control. Our Sovereignty Acquisition Tracker documents how Canadian SaaS companies are quietly acquired by US-incorporated parents — shifting jurisdictional exposure for every Canadian client. <strong>Only <span id="policyCanadian">a small fraction</span> of the tools in our index are Canadian-headquartered.</strong> Without tracking corporate ownership changes, sovereignty assessments go stale the moment an acquisition closes.</div>
         </div>
@@ -577,7 +575,7 @@
     <div class="methodology-inner">
       <div>
         <div class="section-label" style="margin-bottom:16px">About the Researcher</div>
-        <p style="font-size:15px;color:var(--slate);line-height:1.8;margin-bottom:12px;">Upper Harbour's research is conducted by <a href="/founder" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3);">Joshua van Es</a>, who has a background in corporate law and policy research. His work on data sovereignty and Canadian AI infrastructure has been published in <strong style="color:var(--ice)">The Globe and Mail</strong>, <strong style="color:var(--ice)">Maclean's</strong>, <strong style="color:var(--ice)">OpenCanada</strong>, <strong style="color:var(--ice)">The Logic</strong>, and <strong style="color:var(--ice)">BetaKit</strong>.</p>
+        <p style="font-size:15px;color:var(--slate);line-height:1.8;margin-bottom:12px;">Upper Harbour's research is conducted by <a href="/founder" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Joshua van Es</a>, who has a background in corporate law and policy research. His work on data sovereignty and Canadian AI infrastructure has been published in <strong style="color:var(--ice)">The Globe and Mail</strong>, <strong style="color:var(--ice)">Maclean's</strong>, <strong style="color:var(--ice)">OpenCanada</strong>, <strong style="color:var(--ice)">The Logic</strong>, and <strong style="color:var(--ice)">BetaKit</strong>.</p>
         <p style="font-size:15px;color:var(--slate);line-height:1.8;">He previously contributed to <em>Landscapes of Injustice</em>, a SSHRC-funded research collaboration across Canadian universities, and authored a chapter published by McGill-Queen's University Press.</p>
       </div>
       <div>
@@ -597,7 +595,7 @@
           <div class="meth-title">Quarterly updates</div>
           <div class="meth-desc">Corporate structures change. Acquisitions happen. Vendors launch new regions. Our database is updated quarterly to reflect jurisdictional reality as it stands — not as it stood last year.</div>
         </div>
-        <p style="margin-top:8px;"><a href="/methodology" style="font-size:13px;color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3);">Full scoring methodology and rubric →</a></p>
+        <p style="margin-top:8px;"><a href="/methodology" style="font-size:13px;color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Full scoring methodology and rubric →</a></p>
       </div>
     </div>
   </section>
@@ -930,7 +928,7 @@
       h += '</div>';
 
       if (dominantParent && dominantParent[1] > 1) {
-        h += '<div class="ix-gap-box" style="margin-bottom:28px;border-left:3px solid var(--gold)">';
+        h += '<div class="ix-gap-box" style="margin-bottom:28px;border-top:1px solid var(--gold);padding-top:18px">';
         h += '<div style="font-family:DM Sans,system-ui,sans-serif;font-size:13px;font-weight:700;color:var(--gold);margin-bottom:8px">Concentration risk</div>';
         h += '<div class="ix-gap-text" style="color:var(--ice)">' + dominantParent[0] + ' controls <strong>' + dominantParent[1] + ' of ' + tools.length + ' tools</strong> in this category.';
         if (topParents.length > 1) h += ' Top parents: ' + topParents.map(function(p){return p[0]+' ('+p[1]+')'}).join(', ') + '.';
@@ -938,7 +936,7 @@
       }
 
       if (cdn.length === 0) {
-        h += '<div class="ix-gap-box" style="margin-bottom:28px;border-left:3px solid var(--red)">';
+        h += '<div class="ix-gap-box" style="margin-bottom:28px;border-top:1px solid var(--red);padding-top:18px">';
         h += '<div style="font-family:DM Sans,system-ui,sans-serif;font-size:13px;font-weight:700;color:var(--red);margin-bottom:8px">Sovereignty gap \u2014 founder opportunity</div>';
         h += '<div class="ix-gap-text"><strong>No Canadian-headquartered alternative exists</strong> in this category. All ' + tools.length + ' tools are under foreign jurisdiction.</div>';
         h += '<div class="ix-gap-opp" style="margin-top:8px"><strong>Market opportunity:</strong> A Canadian-incorporated ' + label.toLowerCase() + ' product would be the only sovereign option in a category of ' + tools.length + ' tools.</div>';

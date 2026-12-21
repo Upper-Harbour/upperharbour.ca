@@ -25,18 +25,18 @@
 
 <style>
 :root {
-  --bg: #06090E;
-  --surface: #0C1219;
-  --surface-2: #111A24;
-  --teal: #3CB8B0;
+  --bg: #0A0E11;
+  --surface: #0F1519;
+  --surface-2: #141C21;
+  --teal: #3DB5A3;
   --teal-deep: #2A8A84;
-  --teal-bright: #47cec5;
-  --gold: #C9A84C;
+  --teal-bright: #4CC4B2;
+  --gold: #C8A24B;
   --ice: #EAF0F4;
   --slate: #B4C1CF;
   --muted: #97A6B7;
   --border: rgba(234,240,244,0.10);
-  --border-teal-low: rgba(60,184,176,0.20);
+  --border-teal-low: rgba(61,181,163,0.20);
   --serif: "Playfair Display", Georgia, serif;
   --sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
   --mono: "JetBrains Mono", ui-monospace, monospace;
@@ -95,7 +95,7 @@ header.top {
   margin-top: 18px; padding: 14px 18px;
   border: 1px solid var(--border-teal-low);
   border-radius: 6px;
-  background: rgba(60,184,176,0.04);
+  background: rgba(61,181,163,0.04);
   display:flex; flex-wrap: wrap; gap: 18px;
   font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 600;
     color: var(--muted);
@@ -107,7 +107,7 @@ header.top {
   max-width: 1120px; margin: 24px auto 0; padding: 0 36px;
 }
 .doc {
-  background: #0a121b;
+  background: #0A0E11;
   border: 1px solid var(--border);
   border-radius: 8px;
   padding: 56px 64px;
@@ -149,8 +149,8 @@ header.top {
 #md-output hr { border: 0; border-top: 1px solid var(--border); margin: 32px 0; }
 #md-output blockquote {
   margin: 0 0 16px; padding: 14px 20px;
-  border-left: 3px solid var(--teal);
-  background: rgba(60,184,176,0.05);
+  border:1px solid rgba(255,255,255,.09);
+  background: rgba(61,181,163,0.05);
   font-style: italic; color: var(--slate);
 }
 #md-output code {
@@ -174,7 +174,7 @@ header.top {
   vertical-align: top;
 }
 #md-output th {
-  background: rgba(60,184,176,0.06);
+  background: rgba(61,181,163,0.06);
   font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 700;
     color: var(--teal);
 }
@@ -188,7 +188,7 @@ header.top {
   border: 1px solid var(--border-teal-low);
   border-radius: 8px;
   padding: 28px 32px;
-  background: rgba(60,184,176,0.04);
+  background: rgba(61,181,163,0.04);
   display:flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between;
 }
 .cta-foot h3 {
@@ -212,7 +212,7 @@ header.top {
 .cta-foot .btn-secondary {
   border: 1px solid var(--teal); color: var(--teal);
 }
-.cta-foot .btn-secondary:hover { background: rgba(60,184,176,0.08); }
+.cta-foot .btn-secondary:hover { background: rgba(61,181,163,0.08); }
 
 /* Loading */
 .loading {
@@ -299,7 +299,7 @@ header.top {
     const res = await fetch('/demo/sample-pia.md', { cache: 'force-cache' });
     if (!res.ok) {
       document.getElementById('md-output').innerHTML =
-        '<p style="color:#E06050">Failed to load document.</p>';
+        '<p style="color:#E4685A">Failed to load document.</p>';
       return;
     }
     const md = await res.text();
@@ -312,7 +312,7 @@ header.top {
   } catch (err) {
     console.error(err);
     document.getElementById('md-output').innerHTML =
-      '<p style="color:#E06050">Error rendering document.</p>';
+      '<p style="color:#E4685A">Error rendering document.</p>';
   }
 })();
 </script>

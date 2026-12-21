@@ -58,7 +58,7 @@
 
 <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    :root { --bg: #0A0E11; --surface: #0F1519; --surface-2: #111A24; --teal: #3DB5A3; --teal-dim: rgba(60,184,176,0.08); --gold: #C8A24B; --gold-dim: rgba(201,168,76,0.08); --red: #E4685A; --red-dim: rgba(224,96,80,0.08); --ice: #EAF0F4; --slate: #B4C1CF; --muted: #97A6B7; --border: rgba(234,240,244,0.06); --border-md: rgba(234,240,244,0.1); --display: 'Playfair Display', Georgia, serif; --body: 'DM Sans', sans-serif; --mono: 'JetBrains Mono', monospace; }
+    :root { --bg: #0A0E11; --surface: #0F1519; --surface-2: #141C21; --teal: #3DB5A3; --teal-dim: rgba(61,181,163,0.08); --gold: #C8A24B; --gold-dim: rgba(200,162,75,0.08); --red: #E4685A; --red-dim: rgba(228,104,90,0.08); --ice: #EAF0F4; --slate: #B4C1CF; --muted: #97A6B7; --border: rgba(234,240,244,0.06); --border-md: rgba(234,240,244,0.1); --display: 'Playfair Display', Georgia, serif; --body: 'DM Sans', sans-serif; --mono: 'JetBrains Mono', monospace; }
     html { scroll-behavior: smooth; }
     body { font-family: var(--body); background: var(--bg); color: var(--ice); line-height: 1.6; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
     .nav-logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
@@ -69,8 +69,8 @@
     .breadcrumb a { color: var(--teal); text-decoration: none; }
     .meta { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; flex-wrap: wrap; }
     .tag { font-family:DM Sans,system-ui,sans-serif; font-size: 9px; font-weight: 600; letter-spacing:.04em; text-transform: uppercase; color:#2A8A84; background: var(--teal-dim); border:1px solid rgba(42,138,132,0.2); padding: 4px 10px; border-radius: 3px; }
-    .tag-red { color: var(--red); background: var(--red-dim); border-color: rgba(224,96,80,0.2); }
-    .tag-gold { color: var(--gold); background: var(--gold-dim); border-color: rgba(201,168,76,0.2); }
+    .tag-red { color: var(--red); background: var(--red-dim); border-color: rgba(228,104,90,0.2); }
+    .tag-gold { color: var(--gold); background: var(--gold-dim); border-color: rgba(200,162,75,0.2); }
     .date { font-size: 12px; color: var(--muted); }
     .h1 { font-family: var(--display); font-size: clamp(32px, 5vw, 48px); font-weight: 700; color: var(--ice); line-height: 1.1; letter-spacing: -0.5px; margin-bottom: 20px; }
     .h1 em { font-style: italic; color: var(--teal); }
@@ -82,8 +82,8 @@
     .body h3 { font-size: 17px; font-weight: 700; color: var(--ice); margin: 32px 0 12px; }
     .body p { font-size: 15px; color: var(--slate); line-height: 1.8; margin-bottom: 20px; }
     .body strong { color: var(--ice); font-weight: 600; }
-    .body a { color: var(--teal); text-decoration: none; border-bottom: 1px solid rgba(60,184,176,0.3); }
-    .callout { background: var(--surface); border: 1px solid var(--border-md); border-left:3px solid #2A8A84; border-radius: 0 6px 6px 0; padding: 24px 28px; margin: 32px 0; }
+    .body a { color: var(--teal); text-decoration: none; border-bottom: 1px solid rgba(61,181,163,0.3); }
+    .callout { background: var(--surface); border: 1px solid var(--border-md); border-radius:4px; padding: 24px 28px; margin: 32px 0; }
     .callout-label { font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 600;   color:#2A8A84; margin-bottom: 8px; }
     .callout p { font-size: 14px; color: var(--slate); line-height: 1.7; margin-bottom: 0; }
     .callout-gold { border-left-color: var(--gold); }
@@ -103,7 +103,7 @@
     .data-table th { font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 600;   color: var(--muted); text-align: left; padding: 10px 12px; border-bottom: 2px solid var(--border-md); }
     .data-table td { padding: 10px 12px; border-bottom: 1px solid var(--border); color: var(--slate); }
     .data-table td:first-child { font-weight: 600; color: var(--ice); }
-    .data-table tr:hover td { background: rgba(60,184,176,0.02); }
+    .data-table tr:hover td { background: rgba(61,181,163,0.02); }
     .exposure-high { color: var(--red); font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 600; }
     .exposure-med { color: var(--gold); font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 600; }
     .exposure-low { color:#2A8A84; font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 600; }
@@ -132,7 +132,7 @@
     .cta-section { background: var(--surface); border-top: 1px solid var(--border-md); padding: 64px 52px; text-align: center; }
     .cta-section h2 { font-family: var(--display); font-size: 32px; font-weight: 700; color: var(--ice); margin-bottom: 12px; }
     .cta-section p { font-size: 15px; color: var(--muted); margin-bottom: 28px; max-width: 520px; margin-left: auto; margin-right: auto; }
-    .cta-btn { display: inline-block; font-family: var(--body); font-size: 14px; font-weight: 700; color: #06090E; background: var(--teal); border: none; padding: 14px 36px; border-radius: 6px; cursor: pointer; text-decoration: none; transition: background 0.3s; }
+    .cta-btn { display: inline-block; font-family: var(--body); font-size: 14px; font-weight: 700; color: #0A0E11; background: var(--teal); border: none; padding: 14px 36px; border-radius: 6px; cursor: pointer; text-decoration: none; transition: background 0.3s; }
 
     @media(max-width:700px){
       .article-hero, .body, .faq-section { padding-left: 20px; padding-right: 20px; }
@@ -358,7 +358,7 @@
     <h2>Assess your full-stack exposure</h2>
     <p>HarbourScan maps your SaaS and infrastructure tools to parent jurisdictions — including the cloud layer underneath your applications.</p>
     <a href="/harbourscan" class="cta-btn">Check your software →</a>
-    <p style="font-size:13px;color:var(--muted);margin-top:20px;">Look up any provider: <a href="/tools" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3);">Search the Sovereignty Index →</a></p>
+    <p style="font-size:13px;color:var(--muted);margin-top:20px;">Look up any provider: <a href="/tools" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Search the Sovereignty Index →</a></p>
   </section>
 
   <footer>

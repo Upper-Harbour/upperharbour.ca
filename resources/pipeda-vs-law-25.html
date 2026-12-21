@@ -56,6 +56,10 @@
     .article-body h3 { font-size: 18px; font-weight: 700; color: var(--ice); margin: 32px 0 12px; }
     .article-body a:hover { border-color: var(--teal); }
     .article-breadcrumb a:hover { text-decoration: underline; }
+    .compare-table{width:100%;border-collapse:collapse;font-size:14px;margin:24px 0}
+    .compare-table th,.compare-table td{padding:11px 14px;border-bottom:1px solid var(--border-md);text-align:left;vertical-align:top;line-height:1.5}
+    .compare-table th{color:var(--ice);font-weight:700}
+    @media(max-width:760px){.compare-table th,.compare-table td{min-width:150px}}
   </style>
 <body>
     <nav>
@@ -131,7 +135,7 @@
     <p>In the SaaS context, this means your privacy policies, cookie banners, and data collection flows need to meet Law 25's higher consent bar if you serve Quebec residents — even if your PIPEDA-compliant processes have been working fine elsewhere in Canada.</p>
 
     <h3>Cross-border data transfers</h3>
-    <p>This is the area where the gap between the two laws is most significant for SaaS compliance. PIPEDA requires organizations to ensure "comparable protection" when data is transferred to a third-party processor, but it doesn't mandate a formal assessment process. The OPC has issued guidance suggesting organizations consider the legal framework of the receiving jurisdiction, but this is guidance, not statute. That jurisdictional assessment — examining <em>who can legally compel access</em> rather than where data physically sits — is what separates <a href="/resources/data-residency-vs-data-sovereignty-canada" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3);">data sovereignty from data residency</a>.</p>
+    <p>This is the area where the gap between the two laws is most significant for SaaS compliance. PIPEDA requires organizations to ensure "comparable protection" when data is transferred to a third-party processor, but it doesn't mandate a formal assessment process. The OPC has issued guidance suggesting organizations consider the legal framework of the receiving jurisdiction, but this is guidance, not statute. That jurisdictional assessment — examining <em>who can legally compel access</em> rather than where data physically sits — is what separates <a href="/resources/data-residency-vs-data-sovereignty-canada" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">data sovereignty from data residency</a>.</p>
     <p>Law 25 makes the assessment mandatory. Before communicating personal information outside Quebec, you must conduct a <a href="/resources/transfer-impact-assessments-law-25">Privacy Impact Assessment</a> that evaluates the receiving jurisdiction's legal framework. The transfer can only proceed if the assessment demonstrates adequate protection. This is a documented, reviewable obligation — the CAI can request your assessments at any time.</p>
     <p>For organizations with substantial SaaS stacks, this is where the compliance burden concentrates. Every US-based SaaS tool that processes personal information triggers this requirement.</p>
 
@@ -204,44 +208,12 @@
     <h2>See which law applies to your SaaS stack</h2>
     <p>HarbourScan maps every tool in your stack to its parent jurisdiction and flags which Law 25 and PIPEDA obligations apply. Free, browser-based, 10 minutes.</p>
     <a href="/harbourscan" class="cta-btn">Run a Free Scan →</a>
-    <p style="font-size:13px;color:var(--muted);margin-top:16px;">Need TIA documentation? <a href="/comply" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3);">Compliance reports from $99 →</a></p>
+    <p style="font-size:13px;color:var(--muted);margin-top:16px;">Need TIA documentation? <a href="/comply" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Compliance reports from $99 →</a></p>
   </section>
 
-    <footer>
-    <div class="footer-inner">
-      <div>
-        <div class="footer-logo">
-          <svg width="22" height="22" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="hg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1C4F5E"/><stop offset="100%" stop-color="#32A8A4"/></linearGradient></defs>
-            <path d="M 0,0 L 80,0 L 80,54 Q 80,80 54,80 L 26,80 Q 0,80 0,54 Z M 20,0 L 60,0 L 60,48 Q 60,64 40,64 Q 20,64 20,48 Z" fill="#EAF0F4" fill-rule="evenodd"/>
-            <path d="M 20,17 L 33,28 L 60,10 L 60,48 Q 60,64 40,64 Q 20,64 20,48 Z" fill="url(#hg)"/>
-          </svg>
-          <span style="display:inline-flex;align-items:baseline;gap:0"><span style="font-size:14px;font-weight:400;color:var(--slate);font-family:var(--body)">Upper</span><span style="font-size:14px;font-weight:800;color:var(--ice);letter-spacing:-0.5px;margin-left:4px;font-family:var(--body)">Harbour</span></span>
-        </div>
-        <p class="footer-desc">Jurisdictional compliance intelligence for Canadian organizations.</p>
-      </div>
-      <div>
-        <div class="footer-col-title">Resources</div>
-        <ul class="footer-links">
-          <li><a href="/harbourscan">HarbourScan</a></li>
-          <li><a href="/tools">Sovereignty Index</a></li>
-          <li><a href="/signals">Signals</a></li>
-          <li><a href="/research">Research</a></li>
-          <li><a href="/resources">Guides</a></li>
-        </ul>
-      </div>
-      <div>
-        <div class="footer-col-title">Contact</div>
-        <ul class="footer-links">
-          <li><a href="mailto:josh@upperharbour.ca">Contact us</a></li>
-          <li><a href="https://www.upperharbour.ca">upperharbour.ca</a></li>
-          <li><a href="https://www.linkedin.com/in/joshuavanes" target="_blank">LinkedIn</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span class="footer-copy">&copy; 2026 Upper Harbour. All rights reserved. &middot; <a href="/privacy" style="color:var(--muted);text-decoration:none;border-bottom:1px solid rgba(107,123,141,0.3);">Privacy</a> &middot; <a href="/terms" style="color:var(--muted);text-decoration:none;border-bottom:1px solid rgba(107,123,141,0.3);">Terms</a></span>
-    </div>
-  </footer>
+    <footer><div class="footer-inner"><div><div class="footer-logo"><svg width="22" height="22" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="hg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1C4F5E"/><stop offset="100%" stop-color="#32A8A4"/></linearGradient></defs><path d="M 0,0 L 80,0 L 80,54 Q 80,80 54,80 L 26,80 Q 0,80 0,54 Z M 20,0 L 60,0 L 60,48 Q 60,64 40,64 Q 20,64 20,48 Z" fill="#EAF0F4" fill-rule="evenodd"/><path d="M 20,17 L 33,28 L 60,10 L 60,48 Q 60,64 40,64 Q 20,64 20,48 Z" fill="url(#hg2)"/></svg><span style="display:inline-flex;align-items:baseline;gap:0"><span style="font-size:14px;font-weight:400;color:var(--slate);font-family:var(--body)">Upper</span><span style="font-size:14px;font-weight:800;color:var(--ice);letter-spacing:-0.5px;margin-left:4px;font-family:var(--body)">Harbour</span></span></div><p class="footer-desc">Technology risk and data sovereignty intelligence. Upper Harbour researches who owns the software Canadian organizations use, where their customers&rsquo; information is stored and which countries&rsquo; laws may apply.</p></div><div><div class="footer-col-title">Platform</div><ul class="footer-links"><li><a href="/harbourscan">HarbourScan</a></li><li><a href="/tools">Sovereignty Index</a></li><li><a href="/signals">Signals</a></li><li><a href="/research">Research</a></li><li><a href="/methodology">Methodology</a></li><li><a href="/resources">Compliance Guides</a></li>
+          <li><a href="/consulting">Consulting</a></li>
+          <li><a href="/vendors">Vendors</a></li><li><a href="/comply">Compliance Reports</a></li></ul></div><div><div class="footer-col-title">About</div><ul class="footer-links"><li><a href="/founder">Founder</a></li><li><a href="https://joshuavanes.ca" target="_blank">joshuavanes.ca</a></li><li><a href="mailto:josh@upperharbour.ca">Contact us</a></li><li><a href="https://www.linkedin.com/company/upper-harbour/" target="_blank">LinkedIn</a></li></ul></div></div><div class="footer-bottom"><span class="footer-copy">© 2026 Upper Harbour. All rights reserved. · <a href="/privacy" style="color:var(--muted);text-decoration:none;border-bottom:1px solid rgba(107,123,141,0.3);">Privacy</a> · <a href="/terms" style="color:var(--muted);text-decoration:none;border-bottom:1px solid rgba(107,123,141,0.3);">Terms</a></span><span class="footer-copy">Canadian-owned and operated. Data stays in Canada.</span></div></footer>
   <script>
     document.querySelectorAll('.reveal').forEach(el => {
       new IntersectionObserver(entries => {

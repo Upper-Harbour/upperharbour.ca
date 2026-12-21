@@ -32,20 +32,20 @@
 
 <style>
 :root {
-  --bg: #06090E;
-  --surface: #0C1219;
-  --surface-2: #111A24;
-  --teal: #3CB8B0;
+  --bg: #0A0E11;
+  --surface: #0F1519;
+  --surface-2: #141C21;
+  --teal: #3DB5A3;
   --teal-deep: #2A8A84;
-  --teal-bright: #47cec5;
-  --gold: #C9A84C;
-  --red: #E06050;
+  --teal-bright: #4CC4B2;
+  --gold: #C8A24B;
+  --red: #E4685A;
   --ice: #EAF0F4;
   --slate: #B4C1CF;
   --muted: #97A6B7;
   --border: rgba(234,240,244,0.10);
-  --border-teal-low: rgba(60,184,176,0.20);
-  --border-teal: rgba(60,184,176,0.45);
+  --border-teal-low: rgba(61,181,163,0.20);
+  --border-teal: rgba(61,181,163,0.45);
   --serif: "Playfair Display", Georgia, serif;
   --sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
   --mono: "JetBrains Mono", ui-monospace, monospace;
@@ -62,11 +62,9 @@ body::before {
   inset: 0;
   pointer-events: none;
   z-index: 0;
-  background-image:
-    linear-gradient(rgba(234,240,244,0.018) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(234,240,244,0.018) 1px, transparent 1px);
+  background-image:none;
   background-size: 72px 72px;
-  mask-image: radial-gradient(ellipse at center top, black 0%, transparent 70%);
+  mask-image: none;
 }
 body::after {
   content: "";
@@ -75,8 +73,8 @@ body::after {
   pointer-events: none;
   z-index: 0;
   background:
-    radial-gradient(ellipse 60% 50% at 30% 20%, rgba(60,184,176,0.06) 0%, transparent 60%),
-    radial-gradient(ellipse 50% 60% at 90% 85%, rgba(201,168,76,0.025) 0%, transparent 55%);
+    none,
+    none;
 }
 header, main, footer, section { position: relative; z-index: 1; }
 
@@ -111,7 +109,7 @@ header.top {
   color: var(--bg);
   font-weight: 700;
   letter-spacing: 0.01em;
-  box-shadow: 0 0 14px rgba(60,184,176,0.22);
+  box-shadow: 0 0 14px rgba(61,181,163,0.22);
 }
 .nav-actions a.cta:hover { background: var(--teal-bright); color: var(--bg); }
 @media (max-width: 640px) {
@@ -187,7 +185,7 @@ section.hero { padding-top: 96px; padding-bottom: 56px; }
 .btn-primary {
   background: var(--teal);
   color: var(--bg);
-  box-shadow: 0 0 16px rgba(60,184,176,0.25);
+  box-shadow: 0 0 16px rgba(61,181,163,0.25);
 }
 .btn-primary:hover { background: var(--teal-bright); }
 .btn-secondary {
@@ -195,7 +193,7 @@ section.hero { padding-top: 96px; padding-bottom: 56px; }
   color: var(--teal);
   background: transparent;
 }
-.btn-secondary:hover { background: rgba(60,184,176,0.08); }
+.btn-secondary:hover { background: rgba(61,181,163,0.08); }
 .hero-meta {
   font-family:DM Sans,system-ui,sans-serif;
   font-size:13px;
@@ -310,7 +308,7 @@ section.hero { padding-top: 96px; padding-bottom: 56px; }
   background: rgba(255,255,255,0.015);
   transition: border-color .15s, background .15s;
 }
-.card:hover { border-color: var(--border-teal-low); background: rgba(60,184,176,0.025); }
+.card:hover { border-color: var(--border-teal-low); background: rgba(61,181,163,0.025); }
 .card .stamp {
   font-family:DM Sans,system-ui,sans-serif;
   font-size: 10px;
@@ -325,7 +323,7 @@ section.hero { padding-top: 96px; padding-bottom: 56px; }
 
 /* Featured card variant */
 .card.featured {
-  background: rgba(60,184,176,0.04);
+  background: rgba(61,181,163,0.04);
   border-color: var(--border-teal-low);
 }
 
@@ -406,11 +404,11 @@ section.hero { padding-top: 96px; padding-bottom: 56px; }
   
   
   color: var(--teal);
-  background: rgba(60,184,176,0.04);
+  background: rgba(61,181,163,0.04);
 }
 .comparison .row.head .cell.us {
   color: var(--teal-bright);
-  background: rgba(60,184,176,0.1);
+  background: rgba(61,181,163,0.1);
 }
 .comparison .cell.row-label {
   font-family:DM Sans,system-ui,sans-serif;
@@ -422,7 +420,7 @@ section.hero { padding-top: 96px; padding-bottom: 56px; }
   background: rgba(255,255,255,0.012);
 }
 .comparison .cell.us-col {
-  background: rgba(60,184,176,0.04);
+  background: rgba(61,181,163,0.04);
   color: var(--ice);
   font-weight: 500;
 }
@@ -443,7 +441,7 @@ section.hero { padding-top: 96px; padding-bottom: 56px; }
 @media (max-width: 880px) { .roadmap-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 480px) { .roadmap-grid { grid-template-columns: 1fr; } }
 .roadmap-card {
-  border-left: 2px solid var(--teal);
+  border-top:1px solid var(--teal);padding-top:18px;
   padding: 8px 18px 18px;
 }
 .roadmap-card .when {
@@ -473,7 +471,7 @@ section.hero { padding-top: 96px; padding-bottom: 56px; }
   border: 1px solid var(--border-teal-low);
   border-radius: 6px;
   overflow: hidden;
-  background: linear-gradient(135deg, rgba(60,184,176,0.08), rgba(28,79,94,0.2));
+  background: rgba(61,181,163,0.08);
 }
 .founder-photo img {
   width: 100%;

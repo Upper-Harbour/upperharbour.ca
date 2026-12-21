@@ -12,18 +12,18 @@
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
-      --bg: #06090E;
-      --surface: #0C1219;
-      --surface-2: #111A24;
-      --teal: #3CB8B0;
-      --teal-dim: rgba(60,184,176,0.08);
-      --teal-border: rgba(60,184,176,0.22);
-      --gold: #C9A84C;
-      --gold-dim: rgba(201,168,76,0.08);
-      --gold-border: rgba(201,168,76,0.3);
-      --red: #E06050;
-      --red-dim: rgba(224,96,80,0.08);
-      --red-border: rgba(224,96,80,0.3);
+      --bg: #0A0E11;
+      --surface: #0F1519;
+      --surface-2: #141C21;
+      --teal: #3DB5A3;
+      --teal-dim: rgba(61,181,163,0.08);
+      --teal-border: rgba(61,181,163,0.22);
+      --gold: #C8A24B;
+      --gold-dim: rgba(200,162,75,0.08);
+      --gold-border: rgba(200,162,75,0.3);
+      --red: #E4685A;
+      --red-dim: rgba(228,104,90,0.08);
+      --red-border: rgba(228,104,90,0.3);
       --violet: #9B6BFF;
       --violet-dim: rgba(155,107,255,0.10);
       --violet-border: rgba(155,107,255,0.32);
@@ -89,15 +89,15 @@
     /* Alert cards */
     .alerts { display: flex; flex-direction: column; gap: 14px; }
     .alert { background: var(--surface); border: 1px solid var(--border-md); border-radius: 6px; padding: 22px 24px; transition: border-color 0.15s; }
-    .alert.status-pending_review { border-left: 3px solid var(--gold); }
-    .alert.status-approved { border-left: 3px solid var(--teal); opacity: 0.6; }
-    .alert.status-dismissed { border-left: 3px solid var(--muted); opacity: 0.45; }
-    .alert.status-applied { border-left: 3px solid var(--teal); opacity: 0.45; }
-    .alert.status-failed { border-left: 3px solid var(--red); }
-    .alert.status-deferred { border-left: 3px solid var(--violet); opacity: 0.6; }
-    .alert.status-accepted_for_research { border-left: 3px solid var(--violet); }
-    .alert.status-researched_added { border-left: 3px solid var(--teal); opacity: 0.5; }
-    .alert.status-researched_rejected { border-left: 3px solid var(--muted); opacity: 0.4; }
+    .alert.status-pending_review { border:1px solid var(--gold); }
+    .alert.status-approved { border:1px solid var(--teal); opacity: 0.6; }
+    .alert.status-dismissed { border:1px solid var(--muted); opacity: 0.45; }
+    .alert.status-applied { border:1px solid var(--teal); opacity: 0.45; }
+    .alert.status-failed { border:1px solid var(--red); }
+    .alert.status-deferred { border:1px solid var(--violet); opacity: 0.6; }
+    .alert.status-accepted_for_research { border:1px solid var(--violet); }
+    .alert.status-researched_added { border:1px solid var(--teal); opacity: 0.5; }
+    .alert.status-researched_rejected { border:1px solid var(--muted); opacity: 0.4; }
 
     /* Suggestion cards (change="suggest_new_tool") get a distinct violet
        treatment overlaid on top of the status colour. The status border
@@ -118,7 +118,7 @@
     .suggestion-meta .label { font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 600;   color: var(--muted); align-self: start; padding-top: 2px; }
     .suggestion-meta .value { color: var(--ice); line-height: 1.5; }
     .suggestion-meta .value.empty { color: var(--muted); font-style: italic; }
-    .suggestion-rationale { font-size: 13px; color: var(--slate); margin-bottom: 14px; padding: 12px 14px; background: var(--bg); border-radius: 4px; border-left: 2px solid var(--violet); }
+    .suggestion-rationale { font-size: 13px; color: var(--slate); margin-bottom: 14px; padding: 12px 14px; background: var(--bg); border-radius: 4px; border:1px solid rgba(255,255,255,.09); }
     .suggestion-rationale .label { font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 700;   color: var(--violet); margin-bottom: 6px; display: block; }
 
     .alert-header { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 10px; flex-wrap: wrap; }
@@ -176,7 +176,7 @@
     <a href="/" class="nav-logo">
       <svg width="28" height="28" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
         <path d="M 0,0 L 80,0 L 80,54 Q 80,80 54,80 L 26,80 Q 0,80 0,54 Z M 20,0 L 60,0 L 60,48 Q 60,64 40,64 Q 20,64 20,48 Z" fill="#EAF0F4" fill-rule="evenodd"/>
-        <path d="M 20,17 L 33,28 L 60,10 L 60,48 Q 60,64 40,64 Q 20,64 20,48 Z" fill="#3CB8B0"/>
+        <path d="M 20,17 L 33,28 L 60,10 L 60,48 Q 60,64 40,64 Q 20,64 20,48 Z" fill="#3DB5A3"/>
       </svg>
       <span style="display:inline-flex;align-items:baseline;gap:0"><span class="nav-upper">Upper</span><span class="nav-harbour">Harbour</span></span>
       <span class="nav-divider"></span>

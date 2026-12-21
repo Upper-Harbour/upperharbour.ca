@@ -224,8 +224,8 @@
     <h2>Get your compliance documentation</h2>
     <p>Transfer Impact Assessments, jurisdiction mapping, and Canadian alternatives for every tool in your stack. Industry-specific reports from $99.</p>
     <a href="/comply" class="cta-btn">Get Your Compliance Documents →</a>
-    <p style="font-size:13px;color:var(--muted);margin-top:16px;">Look up any tool's jurisdiction: <a href="/tools" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3);">Search the Sovereignty Index →</a></p>
-    <p style="font-size:13px;color:var(--muted);margin-top:8px;">Need compliance documentation? <a href="mailto:josh@upperharbour.ca" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3);">Get in touch →</a></p>
+    <p style="font-size:13px;color:var(--muted);margin-top:16px;">Look up any tool's jurisdiction: <a href="/tools" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Search the Sovereignty Index →</a></p>
+    <p style="font-size:13px;color:var(--muted);margin-top:8px;">Need compliance documentation? <a href="mailto:josh@upperharbour.ca" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Get in touch →</a></p>
   </section>
 
     <footer>
@@ -268,6 +268,8 @@
     </div>
   </footer>
   <script>
-    document.querySelectorAll('.reveal').forEach(el => {
-      new IntersectionObserver(entries => {
-        entries.fo
+    (function(){var els=document.querySelectorAll('.reveal');if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('visible');});return;}var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');o.unobserve(e.target);}});},{threshold:0.08});els.forEach(function(e){o.observe(e);});})();
+  </script>
+<script src="/assets/track.js" defer></script>
+</body>
+</html>

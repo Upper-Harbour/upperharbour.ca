@@ -79,8 +79,8 @@
     @keyframes fadeUp { from { opacity:0; transform:translateY(18px) } to { opacity:1; transform:translateY(0) } }
 
     .v-hero { position:relative; padding:150px 52px 80px; overflow:hidden }
-    .v-hero-bg { position:absolute; inset:0; background:radial-gradient(ellipse 60% 55% at 50% 30%, rgba(60,184,176,0.06) 0%, transparent 65%), radial-gradient(ellipse 45% 65% at 85% 70%, rgba(201,168,76,0.04) 0%, transparent 55%), var(--bg); z-index:0 }
-    .v-hero-bg::after { content:''; position:absolute; inset:0; background-image:linear-gradient(rgba(234,240,244,0.015) 1px, transparent 1px), linear-gradient(90deg, rgba(234,240,244,0.015) 1px, transparent 1px); background-size:72px 72px }
+    .v-hero-bg { position:absolute; inset:0; background:none, none, var(--bg); z-index:0 }
+    .v-hero-bg::after { content:''; position:absolute; inset:0; background-image:none; background-size:72px 72px }
     .v-inner { position:relative; z-index:1; max-width:1120px; margin:0 auto }
     .v-eyebrow { font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight:600;   color:var(--teal-deep); margin-bottom:24px; opacity:0; animation:fadeUp 0.7s ease forwards 0.15s }
     .v-h1 { font-family:var(--display); font-size:clamp(38px,5.5vw,64px); font-weight:900; color:var(--ice); line-height:1.08; letter-spacing:-0.8px; margin-bottom:28px; max-width:780px; opacity:0; animation:fadeUp 0.7s ease forwards 0.3s }
@@ -102,8 +102,8 @@
     .section-body { font-size:15px; color:var(--slate); line-height:1.75; max-width:580px }
 
     /* Buttons */
-    .btn-primary { font-size:13px; font-weight:800; color:var(--bg); background:var(--teal); padding:16px 32px; text-decoration:none; border-radius:4px; transition:background 0.2s, transform 0.15s; display:inline-flex; align-items:center; gap:6px; box-shadow:0 0 16px rgba(60,184,176,0.25) }
-    .btn-primary:hover { background:#47cec5; transform:translateY(-1px) }
+    .btn-primary { font-size:13px; font-weight:800; color:var(--bg); background:var(--teal); padding:16px 32px; text-decoration:none; border-radius:4px; transition:background 0.2s, transform 0.15s; display:inline-flex; align-items:center; gap:6px; box-shadow:0 0 16px rgba(61,181,163,0.25) }
+    .btn-primary:hover { background:#4CC4B2; transform:translateY(-1px) }
     .btn-ghost { font-size:13px; font-weight:500; color:var(--slate); text-decoration:none; padding:14px 4px; border-bottom:1px solid var(--border-md); transition:color 0.2s, border-color 0.2s }
     .btn-ghost:hover { color:var(--teal); border-color:var(--teal) }
 
@@ -113,7 +113,7 @@
     .svc:hover { background:var(--surface-2) }
     .svc-name { font-family:var(--display); font-size:20px; font-weight:700; color:var(--ice); line-height:1.2; margin-bottom:4px }
     .svc-price { font-family:var(--display); font-size:32px; font-weight:700; margin-bottom:8px }
-    .svc-price.teal { color:var(--teal) } .svc-price.gold { color:var(--gold) } .svc-price.green { color:#10B981 }
+    .svc-price.teal { color:var(--teal) } .svc-price.gold { color:var(--gold) } .svc-price.green { color:#3DB5A3 }
     .svc-tag { font-size:13px; color:var(--teal); margin-bottom:20px; line-height:1.4; font-weight:500 }
     .svc-items { list-style:none; margin:0; padding:0; flex:1 }
     .svc-items li { font-size:13px; color:var(--slate); line-height:1.5; padding:7px 0 7px 20px; position:relative }
@@ -123,9 +123,9 @@
     a.svc-cta { display:block; margin-top:20px; padding:12px 0; font-size:13px; font-weight:700; text-align:center; text-decoration:none; border-radius:4px; transition:background 0.2s, transform 0.15s }
     a.svc-cta:hover { transform:translateY(-1px) }
     a.svc-cta.primary { background:var(--teal); color:var(--bg) }
-    a.svc-cta.primary:hover { background:#47cec5 }
+    a.svc-cta.primary:hover { background:#4CC4B2 }
     a.svc-cta.ghost { background:transparent; color:var(--teal); border:1px solid var(--teal) }
-    a.svc-cta.ghost:hover { background:rgba(60,184,176,0.08) }
+    a.svc-cta.ghost:hover { background:rgba(61,181,163,0.08) }
 
     /* Bundle */
     .bundle { display:flex; align-items:center; justify-content:space-between; background:var(--surface); border:1px solid var(--gold); border-radius:8px; padding:28px 36px; margin-top:32px }
@@ -153,7 +153,7 @@
     .cta-section h2 { font-family:var(--display); font-size:clamp(28px,3.5vw,44px); font-weight:700; color:var(--ice); margin-bottom:12px }
     .cta-section p { font-size:15px; color:var(--slate); margin-bottom:32px }
     .cta-contact { font-size:13px; color:var(--muted); margin-top:16px }
-    .cta-contact a { color:var(--teal); text-decoration:none; border-bottom:1px solid rgba(60,184,176,0.3) }
+    .cta-contact a { color:var(--teal); text-decoration:none; border-bottom:1px solid rgba(61,181,163,0.3) }
 
     /* FAQ */
     .faq-section { padding:80px 0; border-top:1px solid var(--border) }
@@ -181,16 +181,16 @@
     .form-note { font-size:11px; color:var(--muted); margin-top:4px; line-height:1.4 }
     .form-check { display:flex; align-items:flex-start; gap:10px; margin:20px 0 4px; font-size:13px; color:var(--slate); line-height:1.5; cursor:pointer }
     .form-check input { margin-top:3px; accent-color:var(--teal); flex-shrink:0 }
-    .form-next { margin-top:20px; padding-top:18px; border-top:1px solid rgba(16,185,129,0.2) }
+    .form-next { margin-top:20px; padding-top:18px; border-top:1px solid rgba(61,181,163,0.2) }
     .form-next-label { font-size:13px; color:var(--muted); margin-bottom:6px }
     .form-next h4 { font-family:var(--display); font-size:17px; font-weight:700; color:var(--ice); margin-bottom:6px }
     .form-next-fine { font-size:12px !important; color:var(--muted) !important; margin-top:8px }
     .form-next-link { display:inline-block; margin:12px 18px 0 0; font-size:14px; font-weight:600; color:var(--teal); text-decoration:none }
     .form-next-link:hover { text-decoration:underline }
-    .form-submit { margin-top:24px; display:inline-flex; align-items:center; gap:6px; font-size:13px; font-weight:800; font-family:var(--body); color:var(--bg); background:var(--teal); padding:16px 32px; border:none; border-radius:4px; cursor:pointer; transition:background 0.2s, transform 0.15s; box-shadow:0 0 16px rgba(60,184,176,0.25) }
-    .form-submit:hover { background:#47cec5; transform:translateY(-1px) }
-    .form-success { display:none; padding:24px; background:rgba(16,185,129,0.08); border:1px solid rgba(16,185,129,0.2); border-radius:6px; margin-top:24px }
-    .form-success h3 { font-family:var(--display); font-size:20px; font-weight:700; color:#10B981; margin-bottom:8px }
+    .form-submit { margin-top:24px; display:inline-flex; align-items:center; gap:6px; font-size:13px; font-weight:800; font-family:var(--body); color:var(--bg); background:var(--teal); padding:16px 32px; border:none; border-radius:4px; cursor:pointer; transition:background 0.2s, transform 0.15s; box-shadow:0 0 16px rgba(61,181,163,0.25) }
+    .form-submit:hover { background:#4CC4B2; transform:translateY(-1px) }
+    .form-success { display:none; padding:24px; background:rgba(61,181,163,0.08); border:1px solid rgba(61,181,163,0.2); border-radius:6px; margin-top:24px }
+    .form-success h3 { font-family:var(--display); font-size:20px; font-weight:700; color:#3DB5A3; margin-bottom:8px }
     .form-success p { font-size:14px; color:var(--slate); line-height:1.6 }
 
     /* Mobile */
@@ -259,10 +259,10 @@
     <p>Regulators and public purchasers ask for privacy assessments by name, and several put the work on the software supplier. Four examples.</p>
   </div>
   <div>
-    <div class="q"><span class="who">QUEBEC &middot; LAW 25</span><div><span class="say">A privacy impact assessment before a business communicates personal information outside Quebec.</span><span class="law">Section 17 of the Act respecting the protection of personal information in the private sector, in force since September 2023. <a href="https://www.legisquebec.gouv.qc.ca/en/pdf/cs/P-39.1.pdf#page=10" target="_blank" rel="noopener">The Act &rarr;</a></span></div></div>
-    <div class="q"><span class="who">ALBERTA &middot; HEALTH INFORMATION ACT</span><div><span class="say">A privacy impact assessment before a custodian introduces or changes a system that handles individually identifying health information.</span><span class="law">Section 64. Each custodian submits its own to the Commissioner. <a href="https://oipc.ab.ca/privacy-impact-assessments/" target="_blank" rel="noopener">Commissioner&rsquo;s guidance &rarr;</a></span></div></div>
-    <div class="q"><span class="who">ONTARIO &middot; AI SCRIBE PROGRAM</span><div><span class="say">Regular privacy and threat risk assessments by qualified independent professionals.</span><span class="law">Listed among the requirements for vendors on the provincial arrangement. <a href="https://www.supplyontario.ca/vor/software/tender-20123-artificial-intelligent-solutions-ai-scribe/" target="_blank" rel="noopener">Supply Ontario &rarr;</a></span></div></div>
-    <div class="q"><span class="who">ONTARIO &middot; EDUCATION PROCUREMENT</span><div><span class="say">Privacy and threat risk assessments for each customer that deploys the system, at no additional cost to the customer.</span><span class="law">Section 2.9 of OECM&rsquo;s request for proposals for finance, human resources and payroll systems. <a href="https://oecm.ca/wp-content/uploads/2025/12/OECM-2025-489-RFP.pdf#page=23" target="_blank" rel="noopener">Request for proposals &rarr;</a></span></div></div>
+    <div class="q"><span class="who">Quebec &middot; Law 25</span><div><span class="say">A privacy impact assessment before a business communicates personal information outside Quebec.</span><span class="law">Section 17 of the Act respecting the protection of personal information in the private sector, in force since September 2023. <a href="https://www.legisquebec.gouv.qc.ca/en/pdf/cs/P-39.1.pdf#page=10" target="_blank" rel="noopener">The Act &rarr;</a></span></div></div>
+    <div class="q"><span class="who">Alberta &middot; Health Information Act</span><div><span class="say">A privacy impact assessment before a custodian introduces or changes a system that handles individually identifying health information.</span><span class="law">Section 64. Each custodian submits its own to the Commissioner. <a href="https://oipc.ab.ca/privacy-impact-assessments/" target="_blank" rel="noopener">Commissioner&rsquo;s guidance &rarr;</a></span></div></div>
+    <div class="q"><span class="who">Ontario &middot; AI scribe program</span><div><span class="say">Regular privacy and threat risk assessments by qualified independent professionals.</span><span class="law">Listed among the requirements for vendors on the provincial arrangement. <a href="https://www.supplyontario.ca/vor/software/tender-20123-artificial-intelligent-solutions-ai-scribe/" target="_blank" rel="noopener">Supply Ontario &rarr;</a></span></div></div>
+    <div class="q"><span class="who">Ontario &middot; Education procurement</span><div><span class="say">Privacy and threat risk assessments for each customer that deploys the system, at no additional cost to the customer.</span><span class="law">Section 2.9 of OECM&rsquo;s request for proposals for finance, human resources and payroll systems. <a href="https://oecm.ca/wp-content/uploads/2025/12/OECM-2025-489-RFP.pdf#page=23" target="_blank" rel="noopener">Request for proposals &rarr;</a></span></div></div>
   </div>
 </section>
 

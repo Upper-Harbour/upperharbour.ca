@@ -23,17 +23,17 @@
 
   <style>
     .bento{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 40px;padding-top:8px}
-    .bento-cell{background:rgba(20,30,42,0.95);border:1px solid rgba(255,255,255,0.06);border-radius:8px;padding:20px;border-left:4px solid #6B7280}
-    .bento-cell.b-red{border-left-color:#EF4444}
-    .bento-cell.b-amber{border-left-color:#F59E0B}
-    .bento-cell.b-green{border-left-color:#10B981}
-    .bento-cell.b-grey{border-left-color:#6B7280}
+    .bento-cell{background:rgba(15,21,25,0.95);border:1px solid rgba(255,255,255,0.06);border-radius:8px;padding:20px;}
+    .bento-cell.b-red{border-color:#E4685A}
+    .bento-cell.b-amber{border-color:#C8A24B}
+    .bento-cell.b-green{border-color:#3DB5A3}
+    
     .bento-label{font-size:13px;font-weight:700;color:var(--muted);margin-bottom:6px}
     .bento-value{font-size:15px;font-weight:600;color:var(--ice)}
     .badge{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:700;padding:3px 9px;border-radius:3px}
-    .badge.red{background:rgba(239,68,68,0.12);color:#EF4444}
-    .badge.amber{background:rgba(245,158,11,0.12);color:#F59E0B}
-    .badge.green{background:rgba(16,185,129,0.12);color:#10B981}
+    .badge.red{background:rgba(228,104,90,0.12);color:#E4685A}
+    .badge.amber{background:rgba(200,162,75,0.12);color:#C8A24B}
+    .badge.green{background:rgba(61,181,163,0.12);color:#3DB5A3}
     .badge-sm{font-size:11px;padding:2px 7px}
 
     .expand-section{border-top:1px solid var(--border-md);margin-top:0}
@@ -48,7 +48,7 @@
     .expand-content p:last-child{margin-bottom:0}
     .expand-content h3{font-size:16px;font-weight:700;color:var(--ice);margin:16px 0 8px}
     .expand-content h3:first-child{margin-top:0}
-    .expand-content a{color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3)}
+    .expand-content a{color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3)}
     .expand-content ul{padding-left:20px;margin-bottom:16px}
     .expand-content li{font-size:14px;color:var(--slate);line-height:1.7;margin-bottom:6px}
     .expand-content li:last-child{margin-bottom:0}
@@ -56,19 +56,19 @@
     .compare-table{width:100%;border-collapse:collapse;margin:16px 0;font-size:13px}
     .compare-table th{font-size:13px;font-weight:700;color:var(--muted);text-align:left;padding:10px 12px;border-bottom:2px solid var(--border-md)}
     .compare-table td{padding:10px 12px;border-bottom:1px solid var(--border);color:var(--slate)}
-    .compare-table tr:hover td{background:rgba(60,184,176,0.03)}
-    .compare-table .current td{background:rgba(16,185,129,0.06);border-bottom-color:rgba(16,185,129,0.2)}
-    .compare-table .current td:first-child{box-shadow:inset 3px 0 0 #10B981}
-    .compare-table .exposed td{background:rgba(239,68,68,0.04)}
-    .ct-yes{color:#10B981;font-weight:600}.ct-no{color:#EF4444;font-weight:600}.ct-partial{color:#F59E0B;font-weight:600}
+    .compare-table tr:hover td{background:rgba(61,181,163,0.03)}
+    .compare-table .current td{background:rgba(61,181,163,0.06);border-bottom-color:rgba(61,181,163,0.2)}
+    .compare-table .current td:first-child{box-shadow:inset 3px 0 0 #3DB5A3}
+    .compare-table .exposed td{background:rgba(228,104,90,0.04)}
+    .ct-yes{color:#3DB5A3;font-weight:600}.ct-no{color:#E4685A;font-weight:600}.ct-partial{color:#C8A24B;font-weight:600}
 
-    .mid-cta{background:rgba(20,30,42,0.95);border:1px solid rgba(60,184,176,0.15);border-radius:8px;padding:32px 28px;margin:28px 0;text-align:center}
+    .mid-cta{background:rgba(15,21,25,0.95);border:1px solid rgba(61,181,163,0.15);border-radius:8px;padding:32px 28px;margin:28px 0;text-align:center}
     .mid-cta-text{font-size:14px;color:var(--ice);line-height:1.6;margin-bottom:20px;max-width:560px;margin-left:auto;margin-right:auto}
     .mid-cta-text strong{color:var(--ice)}
     .mid-cta-btn{display:inline-block;font-size:13px;font-weight:800;color:#fff !important;background:var(--teal);padding:14px 32px;border-radius:4px;text-decoration:none;transition:background 0.2s,transform 0.15s}
-    .mid-cta-btn:hover{background:#47cec5;transform:translateY(-1px)}
+    .mid-cta-btn:hover{background:#4CC4B2;transform:translateY(-1px)}
 
-    .notify-box{background:rgba(20,30,42,0.95);border:1px solid rgba(245,158,11,0.15);border-radius:8px;padding:28px;margin:24px 0 32px}
+    .notify-box{background:rgba(15,21,25,0.95);border:1px solid rgba(200,162,75,0.15);border-radius:8px;padding:28px;margin:24px 0 32px}
     .notify-header{display:flex;align-items:center;gap:8px;margin-bottom:8px}
     .notify-icon{font-size:16px}.notify-title{font-size:14px;font-weight:700;color:var(--ice)}
     .notify-box p{font-size:13px;color:var(--muted);margin-bottom:14px;line-height:1.6}
@@ -80,7 +80,7 @@
     .notify-submit:hover{opacity:0.9}
 
     .verified{font-size:11px;color:var(--muted);margin-top:40px;padding-top:20px;border-top:1px solid var(--border-md);line-height:1.7}
-    .verified a{font-size:11px;color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3)}
+    .verified a{font-size:11px;color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3)}
 
     .faq-item-inline{border-bottom:1px solid var(--border);padding:14px 0}
     .faq-item-inline:first-child{padding-top:0}
@@ -102,23 +102,23 @@
     .reveal.in-view{opacity:1;transform:translateY(0)}
 
     .article-hero{position:relative;overflow:visible}
-    .article-hero::before{content:'';position:absolute;top:-60px;right:-120px;width:420px;height:420px;background:radial-gradient(circle,rgba(16,185,129,0.06) 0%,transparent 70%);pointer-events:none;z-index:0}
+    .article-hero::before{content:none}
     .article-hero>*{position:relative;z-index:1}
 
     .bento-cell{transition:transform 0.25s ease-out,box-shadow 0.25s ease-out,border-color 0.25s ease-out}
     .bento-cell:hover{transform:translateY(-3px);box-shadow:0 8px 24px rgba(0,0,0,0.25)}
-    .bento-cell.b-red:hover{border-left-color:#F87171;box-shadow:0 8px 24px rgba(239,68,68,0.12)}
-    .bento-cell.b-amber:hover{border-left-color:#FBBF24;box-shadow:0 8px 24px rgba(245,158,11,0.12)}
-    .bento-cell.b-green:hover{border-left-color:#34D399;box-shadow:0 8px 24px rgba(16,185,129,0.12)}
+    .bento-cell.b-red:hover{border-left-color:#F87171;box-shadow:0 8px 24px rgba(228,104,90,0.12)}
+    .bento-cell.b-amber:hover{border-left-color:#FBBF24;box-shadow:0 8px 24px rgba(200,162,75,0.12)}
+    .bento-cell.b-green:hover{border-left-color:#34D399;box-shadow:0 8px 24px rgba(61,181,163,0.12)}
 
-    .mid-cta-btn{box-shadow:0 0 20px rgba(60,184,176,0.25),0 0 40px rgba(60,184,176,0.1)}
-    .mid-cta-btn:hover{box-shadow:0 0 28px rgba(60,184,176,0.4),0 0 56px rgba(60,184,176,0.15);background:#47cec5;transform:translateY(-2px)}
+    .mid-cta-btn{box-shadow:0 0 20px rgba(61,181,163,0.25),0 0 40px rgba(61,181,163,0.1)}
+    .mid-cta-btn:hover{box-shadow:0 0 28px rgba(61,181,163,0.4),0 0 56px rgba(61,181,163,0.15);background:#4CC4B2;transform:translateY(-2px)}
     .compare-table tbody tr{transition:background 0.2s ease-out}
-    .compare-table tbody tr:hover td{background:rgba(60,184,176,0.06)}
+    .compare-table tbody tr:hover td{background:rgba(61,181,163,0.06)}
     .notify-box{transition:border-color 0.3s ease-out}
-    .notify-box:hover{border-color:rgba(245,158,11,0.35)}
+    .notify-box:hover{border-color:rgba(200,162,75,0.35)}
     .cta-btn{transition:background 0.2s,transform 0.2s,box-shadow 0.2s;color:#fff !important}
-    .cta-btn:hover{box-shadow:0 0 24px rgba(60,184,176,0.35),0 0 48px rgba(60,184,176,0.12);transform:translateY(-2px)}
+    .cta-btn:hover{box-shadow:0 0 24px rgba(61,181,163,0.35),0 0 48px rgba(61,181,163,0.12);transform:translateY(-2px)}
 
     .risk-gauge{display:flex;flex-direction:column;align-items:center;margin:28px 0 4px}
     .risk-gauge-svg{width:220px;height:auto}
@@ -126,17 +126,17 @@
     @keyframes needleSwing{from{transform:rotate(-80deg)}to{transform:rotate(-52deg)}}
     .risk-gauge-meta{text-align:center;margin-top:-4px}
     .risk-gauge-score{font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
-    .risk-gauge-score strong{font-size:26px;color:#10B981;letter-spacing:-0.02em;display:block;line-height:1.1;margin:2px 0}
-    .risk-gauge-label{font-size:11px;font-weight:700;color:#10B981;letter-spacing:.04em;text-transform:uppercase;background:rgba(16,185,129,0.1);padding:3px 10px;border-radius:3px;display:inline-block;margin-top:4px}
+    .risk-gauge-score strong{font-size:26px;color:#3DB5A3;letter-spacing:-0.02em;display:block;line-height:1.1;margin:2px 0}
+    .risk-gauge-label{font-size:11px;font-weight:700;color:#3DB5A3;letter-spacing:.04em;text-transform:uppercase;background:rgba(61,181,163,0.1);padding:3px 10px;border-radius:3px;display:inline-block;margin-top:4px}
     .gauge-glow{animation:gaugeGlow 2s ease-in-out 5s both}
-    @keyframes gaugeGlow{0%{filter:drop-shadow(0 0 0 transparent)}100%{filter:drop-shadow(0 0 12px rgba(16,185,129,0.2))}}
+    @keyframes gaugeGlow{0%{filter:drop-shadow(0 0 0 transparent)}100%{filter:drop-shadow(0 0 12px rgba(61,181,163,0.2))}}
 
     .jurisdiction-flow{display:flex;align-items:stretch;justify-content:center;gap:0;margin:28px 0 8px;padding:20px 0}
-    .jf-node{display:flex;flex-direction:column;align-items:center;gap:4px;padding:16px 18px;border-radius:8px;background:rgba(20,30,42,0.95);border:1px solid rgba(255,255,255,0.06);flex:1;max-width:180px;text-align:center;transition:border-color 0.3s,box-shadow 0.3s}
+    .jf-node{display:flex;flex-direction:column;align-items:center;gap:4px;padding:16px 18px;border-radius:8px;background:rgba(15,21,25,0.95);border:1px solid rgba(255,255,255,0.06);flex:1;max-width:180px;text-align:center;transition:border-color 0.3s,box-shadow 0.3s}
     .jf-node:hover{box-shadow:0 4px 16px rgba(0,0,0,0.2)}
-    .jf-node.jf-safe{border-left:3px solid #10B981}.jf-node.jf-safe:hover{border-color:rgba(16,185,129,0.4)}
-    .jf-node.jf-warn{border-left:3px solid #F59E0B}.jf-node.jf-warn:hover{border-color:rgba(245,158,11,0.4)}
-    .jf-node.jf-danger{border-left:3px solid #EF4444}.jf-node.jf-danger:hover{border-color:rgba(239,68,68,0.4)}
+    .jf-node.jf-safe{border:1px solid #3DB5A3}.jf-node.jf-safe:hover{border-color:rgba(61,181,163,0.4)}
+    .jf-node.jf-warn{border:1px solid #C8A24B}.jf-node.jf-warn:hover{border-color:rgba(200,162,75,0.4)}
+    .jf-node.jf-danger{border:1px solid #E4685A}.jf-node.jf-danger:hover{border-color:rgba(228,104,90,0.4)}
     .jf-icon{font-size:22px}.jf-label{font-size:12px;font-weight:700;color:var(--ice);line-height:1.3}
     .jf-sub{font-size:10px;color:var(--muted);line-height:1.4}
     .jf-arrow{display:flex;align-items:center;padding:0 6px;flex-shrink:0}
@@ -151,12 +151,12 @@
     .scan-dot.done{animation:none;background:var(--teal);opacity:0.5}
     @keyframes dotPulse{0%,100%{opacity:1}50%{opacity:0.2}}
     .scan-progress{height:2px;background:rgba(255,255,255,0.04);border-radius:1px;margin-top:6px;overflow:hidden}
-    .scan-progress-fill{height:100%;width:0;background:linear-gradient(90deg,var(--teal),rgba(60,184,176,0.5));border-radius:1px;transition:width 0.3s ease-out}
+    .scan-progress-fill{height:100%;width:0;background:var(--teal);border-radius:1px;transition:width 0.3s ease-out}
     .bento-cell{position:relative;overflow:hidden}
-    .bento-cell::after{content:'';position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(60,184,176,0.05) 50%,transparent 70%);background-size:200% 100%;border-radius:7px;pointer-events:none;opacity:0}
+    .bento-cell::after{content:'';position:absolute;inset:0;background:none;background-size:200% 100%;border-radius:7px;pointer-events:none;opacity:0}
     @keyframes scanShimmer{0%{background-position:200% 0;opacity:1}80%{opacity:1}100%{background-position:-200% 0;opacity:0}}
     @keyframes dataReveal{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}
-    @keyframes cardFlash{0%{box-shadow:inset 0 0 0 1px rgba(60,184,176,0)}30%{box-shadow:inset 0 0 0 1px rgba(60,184,176,0.25)}100%{box-shadow:inset 0 0 0 1px rgba(60,184,176,0)}}
+    @keyframes cardFlash{0%{box-shadow:inset 0 0 0 1px rgba(61,181,163,0)}30%{box-shadow:inset 0 0 0 1px rgba(61,181,163,0.25)}100%{box-shadow:inset 0 0 0 1px rgba(61,181,163,0)}}
     .bento-cell .bento-value{opacity:0}
     .bento-cell.scanned .bento-value{animation:dataReveal 0.3s ease-out forwards}
     .bento-cell.scanned{animation:cardFlash 0.6s ease-out}
@@ -187,15 +187,15 @@
     <div class="risk-gauge anim-4">
       <svg viewBox="0 0 200 130" class="risk-gauge-svg gauge-glow" aria-label="Risk gauge showing low risk">
         <path d="M 20 110 A 80 80 0 0 1 180 110" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="14" stroke-linecap="round"/>
-        <path d="M 20 110 A 80 80 0 0 1 53 45" fill="none" stroke="#10B981" stroke-width="14" stroke-linecap="round" opacity="0.85"/>
-        <path d="M 57 42 A 80 80 0 0 1 143 42" fill="none" stroke="#F59E0B" stroke-width="14" stroke-linecap="round" opacity="0.55"/>
-        <path d="M 147 45 A 80 80 0 0 1 180 110" fill="none" stroke="#EF4444" stroke-width="14" stroke-linecap="round" opacity="0.55"/>
+        <path d="M 20 110 A 80 80 0 0 1 53 45" fill="none" stroke="#3DB5A3" stroke-width="14" stroke-linecap="round" opacity="0.85"/>
+        <path d="M 57 42 A 80 80 0 0 1 143 42" fill="none" stroke="#C8A24B" stroke-width="14" stroke-linecap="round" opacity="0.55"/>
+        <path d="M 147 45 A 80 80 0 0 1 180 110" fill="none" stroke="#E4685A" stroke-width="14" stroke-linecap="round" opacity="0.55"/>
         <g class="gauge-needle">
-          <line x1="100" y1="110" x2="100" y2="42" stroke="#10B981" stroke-width="2.5" stroke-linecap="round"/>
-          <circle cx="100" cy="110" r="5" fill="#10B981"/>
+          <line x1="100" y1="110" x2="100" y2="42" stroke="#3DB5A3" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="100" cy="110" r="5" fill="#3DB5A3"/>
         </g>
-        <text x="16" y="126" fill="#10B981" font-size="7.5" font-family="sans-serif" font-weight="700" letter-spacing="0.08em">LOW</text>
-        <text x="166" y="126" fill="var(--muted,#6B7B8D)" font-size="7.5" font-family="sans-serif" letter-spacing="0.08em">HIGH</text>
+        <text x="16" y="126" fill="#3DB5A3" font-size="7.5" font-family="DM Sans, sans-serif" font-weight="700" letter-spacing="0.08em">LOW</text>
+        <text x="166" y="126" fill="var(--muted,#6B7B8D)" font-size="7.5" font-family="DM Sans, sans-serif" letter-spacing="0.08em">HIGH</text>
       </svg>
       <div class="risk-gauge-meta">
         <div class="risk-gauge-score">Risk Score<strong id="risk-score">0.0 / 10</strong></div>
@@ -205,7 +205,7 @@
       </div>
     </div>
 
-    <p class="verdict-reveal" style="font-size:17px;line-height:1.65;margin-top:20px;margin-bottom:0;color:var(--slate);opacity:0;transform:translateY(8px);transition:opacity 0.6s ease,transform 0.6s ease;"><span style="color:#10B981;font-weight:700;font-size:19px;">✓ Low Risk</span> — Shopify is Canadian-incorporated (Ottawa, Ontario), listed on the TSX, and not subject to the US CLOUD Act. It is one of the strongest sovereignty options for Canadian e-commerce. Two caveats: Shopify manages all encryption keys, and data may move across global GCP regions for performance.</p>
+    <p class="verdict-reveal" style="font-size:17px;line-height:1.65;margin-top:20px;margin-bottom:0;color:var(--slate);opacity:0;transform:translateY(8px);transition:opacity 0.6s ease,transform 0.6s ease;"><span style="color:#3DB5A3;font-weight:700;font-size:19px;">✓ Low Risk</span> — Shopify is Canadian-incorporated (Ottawa, Ontario), listed on the TSX, and not subject to the US CLOUD Act. It is one of the strongest sovereignty options for Canadian e-commerce. Two caveats: Shopify manages all encryption keys, and data may move across global GCP regions for performance.</p>
   </header>
 
   <article class="article-body">
@@ -221,7 +221,7 @@
 
     <h2 class="reveal">Is Shopify safe for Canadian organizations?</h2>
     <p>Yes — with caveats. Shopify Inc. is incorporated in Canada, headquartered in Ottawa, and listed on the Toronto Stock Exchange (TSX: SHOP). It is not subject to the US CLOUD Act. US authorities cannot compel Shopify to produce data under American legal process. The European Commission has recognized Canada's privacy framework as providing adequate protection — a status that further insulates Shopify from the cross-border data challenges that affect US-based competitors.</p>
-    <p>This makes Shopify one of the strongest options for Canadian e-commerce from a data sovereignty perspective. For organizations that have been evaluating tools like <a href="/tools/quickbooks" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3);">QuickBooks</a> (US, 8.3/10 risk) or considering whether their SaaS stack exposes them to foreign jurisdiction, Shopify is a meaningful data point: a world-class platform that happens to be Canadian-controlled.</p>
+    <p>This makes Shopify one of the strongest options for Canadian e-commerce from a data sovereignty perspective. For organizations that have been evaluating tools like <a href="/tools/quickbooks" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">QuickBooks</a> (US, 8.3/10 risk) or considering whether their SaaS stack exposes them to foreign jurisdiction, Shopify is a meaningful data point: a world-class platform that happens to be Canadian-controlled.</p>
     <p>The caveats are real but manageable. Shopify runs on Google Cloud Platform and <strong>dynamically rebalances storage across multiple GCP regions</strong>, which means data may not always reside in Canada. And Shopify manages all encryption keys — customer-managed encryption is not available. These are worth understanding, but neither changes the fundamental jurisdictional advantage of a Canadian parent company.</p>
 
 
@@ -241,7 +241,7 @@
             <div class="jf-sub">Customer orders, addresses<br>Payment data · Analytics</div>
           </div>
           <div class="jf-arrow">
-            <svg viewBox="0 0 48 24"><line x1="0" y1="12" x2="38" y2="12" stroke="#10B981" stroke-width="2" class="jf-arrow-line"/><polygon points="38,6 48,12 38,18" fill="#10B981"/></svg>
+            <svg viewBox="0 0 48 24"><line x1="0" y1="12" x2="38" y2="12" stroke="#3DB5A3" stroke-width="2" class="jf-arrow-line"/><polygon points="38,6 48,12 38,18" fill="#3DB5A3"/></svg>
           </div>
           <div class="jf-node jf-safe">
             <div class="jf-icon">🏢</div>
@@ -249,12 +249,12 @@
             <div class="jf-sub">Ottawa, Canada<br>TSX: SHOP · Canadian law</div>
           </div>
           <div class="jf-arrow">
-            <svg viewBox="0 0 48 24"><line x1="0" y1="12" x2="38" y2="12" stroke="#10B981" stroke-width="2" class="jf-arrow-line"/><polygon points="38,6 48,12 38,18" fill="#10B981"/></svg>
+            <svg viewBox="0 0 48 24"><line x1="0" y1="12" x2="38" y2="12" stroke="#3DB5A3" stroke-width="2" class="jf-arrow-line"/><polygon points="38,6 48,12 38,18" fill="#3DB5A3"/></svg>
           </div>
           <div class="jf-node jf-safe">
             <div class="jf-icon">🛡️</div>
             <div class="jf-label">Canadian Jurisdiction</div>
-            <div class="jf-sub">PIPEDA · Law 25<br><strong style="color:#10B981;">Protected from CLOUD Act</strong></div>
+            <div class="jf-sub">PIPEDA · Law 25<br><strong style="color:#3DB5A3;">Protected from CLOUD Act</strong></div>
           </div>
         </div>
 
@@ -269,7 +269,7 @@
       </div>
     </div>
 
-    <p class="reveal" style="font-size:15px;color:var(--slate);line-height:1.8;margin-top:20px;">Shopify is one of <span id="counter-768">789</span> tools in the <a href="/tools" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3);">Upper Harbour Sovereignty Index</a>. It is also one of only <strong>132 Canadian-owned tools</strong> in the index — 17% of the total. Most Canadian organizations rely on a mix of Canadian and foreign-controlled SaaS. Understanding which tools in your stack are Canadian-controlled and which are not is the foundation of any sovereignty assessment.</p>
+    <p class="reveal" style="font-size:15px;color:var(--slate);line-height:1.8;margin-top:20px;">Shopify is one of <span id="counter-768">789</span> tools in the <a href="/tools" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Upper Harbour Sovereignty Index</a>. It is also one of only <strong>132 Canadian-owned tools</strong> in the index — 17% of the total. Most Canadian organizations rely on a mix of Canadian and foreign-controlled SaaS. Understanding which tools in your stack are Canadian-controlled and which are not is the foundation of any sovereignty assessment.</p>
 
     <div class="mid-cta reveal">
       <div class="mid-cta-text">See which of your other tools share Shopify's sovereignty profile — and which don't.</div>
@@ -293,7 +293,7 @@
             <tr class="exposed"><td>WooCommerce</td><td>US (Automattic)</td><td class="ct-no">Exposed</td><td class="ct-partial">Self-hosted option</td><td class="ct-partial">If self-hosted</td></tr>
           </tbody>
         </table>
-        <p style="font-size:13px;color:var(--muted);">Based on <a href="/tools" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3);">Upper Harbour Sovereignty Index</a> data. Other Canadian e-commerce tools: Bold Commerce (Winnipeg), Tulip (Toronto), Smile.io (Kitchener), Stamped.io (Vancouver).</p>
+        <p style="font-size:13px;color:var(--muted);">Based on <a href="/tools" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Upper Harbour Sovereignty Index</a> data. Other Canadian e-commerce tools: Bold Commerce (Winnipeg), Tulip (Toronto), Smile.io (Kitchener), Stamped.io (Vancouver).</p>
       </div>
     </div>
 
@@ -320,7 +320,7 @@
     <h2>What about the rest of your stack?</h2>
     <p>Shopify is one of the good ones. Most Canadian organizations use 15–30 SaaS products — and the majority aren't Canadian-owned. See which ones send data outside of Canadian jurisdiction.</p>
     <a href="/harbourscan" class="cta-btn">Check your software →</a>
-    <p style="font-size:13px;color:var(--muted);margin-top:16px;">Need compliance documentation? <a href="/comply" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3);">TIA and PIA reports from $99 →</a></p>
+    <p style="font-size:13px;color:var(--muted);margin-top:16px;">Need compliance documentation? <a href="/comply" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">TIA and PIA reports from $99 →</a></p>
   </section>
 
   <footer><div class="footer-inner"><div><div class="footer-logo"><svg width="22" height="22" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="hg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1C4F5E"/><stop offset="100%" stop-color="#32A8A4"/></linearGradient></defs><path d="M 0,0 L 80,0 L 80,54 Q 80,80 54,80 L 26,80 Q 0,80 0,54 Z M 20,0 L 60,0 L 60,48 Q 60,64 40,64 Q 20,64 20,48 Z" fill="#EAF0F4" fill-rule="evenodd"/><path d="M 20,17 L 33,28 L 60,10 L 60,48 Q 60,64 40,64 Q 20,64 20,48 Z" fill="url(#hg2)"/></svg><span style="display:inline-flex;align-items:baseline;gap:0"><span style="font-size:14px;font-weight:400;color:var(--slate);font-family:var(--body)">Upper</span><span style="font-size:14px;font-weight:800;color:var(--ice);letter-spacing:-0.5px;margin-left:4px;font-family:var(--body)">Harbour</span></span></div><p class="footer-desc">Technology risk and data sovereignty intelligence. Upper Harbour researches who owns the software Canadian organizations use, where their customers&rsquo; information is stored and which countries&rsquo; laws may apply.</p></div><div><div class="footer-col-title">Platform</div><ul class="footer-links"><li><a href="/harbourscan">HarbourScan</a></li><li><a href="/tools">Sovereignty Index</a></li><li><a href="/signals">Signals</a></li><li><a href="/research">Research</a></li><li><a href="/methodology">Methodology</a></li><li><a href="/resources">Compliance Guides</a></li>

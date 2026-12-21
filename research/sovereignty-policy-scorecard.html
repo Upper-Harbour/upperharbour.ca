@@ -47,18 +47,18 @@
 
 <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    :root { --bg: #0A0E11; --surface: #0F1519; --surface-2: #111A24; --teal: #3DB5A3; --teal-dim: rgba(60,184,176,0.08); --gold: #C8A24B; --gold-dim: rgba(201,168,76,0.08); --red: #E4685A; --red-dim: rgba(224,96,80,0.08); --ice: #EAF0F4; --slate: #B4C1CF; --muted: #97A6B7; --border: rgba(234,240,244,0.06); --border-md: rgba(234,240,244,0.1); --display: 'Playfair Display', Georgia, serif; --body: 'DM Sans', sans-serif; --mono: 'JetBrains Mono', monospace; }
+    :root { --bg: #0A0E11; --surface: #0F1519; --surface-2: #141C21; --teal: #3DB5A3; --teal-dim: rgba(61,181,163,0.08); --gold: #C8A24B; --gold-dim: rgba(200,162,75,0.08); --red: #E4685A; --red-dim: rgba(228,104,90,0.08); --ice: #EAF0F4; --slate: #B4C1CF; --muted: #97A6B7; --border: rgba(234,240,244,0.06); --border-md: rgba(234,240,244,0.1); --display: 'Playfair Display', Georgia, serif; --body: 'DM Sans', sans-serif; --mono: 'JetBrains Mono', monospace; }
     html { scroll-behavior: smooth; } body { font-family: var(--body); background: var(--bg); color: var(--ice); line-height: 1.6; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
     .nav-logo { display: flex; align-items: center; gap: 12px; text-decoration: none; } .nav-upper { font-size: 17px; font-weight: 400; color: var(--slate); } .nav-harbour { font-size: 17px; font-weight: 800; color: var(--ice); letter-spacing: -0.8px; margin-left: 4px; }
     .article-hero { padding: 140px 52px 32px; max-width: 820px; margin: 0 auto; } .breadcrumb { font-size: 12px; color: var(--muted); margin-bottom: 24px; } .breadcrumb a { color: var(--teal); text-decoration: none; }
-    .meta { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; flex-wrap: wrap; } .tag { font-family:DM Sans,system-ui,sans-serif; font-size: 9px; font-weight: 600; letter-spacing:.04em; text-transform: uppercase; color:#2A8A84; background: var(--teal-dim); border:1px solid rgba(42,138,132,0.2); padding: 4px 10px; border-radius: 3px; } .tag-red { color: var(--red); background: var(--red-dim); border-color: rgba(224,96,80,0.2); } .tag-gold { color: var(--gold); background: var(--gold-dim); border-color: rgba(201,168,76,0.2); } .date { font-size: 12px; color: var(--muted); }
+    .meta { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; flex-wrap: wrap; } .tag { font-family:DM Sans,system-ui,sans-serif; font-size: 9px; font-weight: 600; letter-spacing:.04em; text-transform: uppercase; color:#2A8A84; background: var(--teal-dim); border:1px solid rgba(42,138,132,0.2); padding: 4px 10px; border-radius: 3px; } .tag-red { color: var(--red); background: var(--red-dim); border-color: rgba(228,104,90,0.2); } .tag-gold { color: var(--gold); background: var(--gold-dim); border-color: rgba(200,162,75,0.2); } .date { font-size: 12px; color: var(--muted); }
     .h1 { font-family: var(--display); font-size: clamp(32px, 5vw, 48px); font-weight: 700; color: var(--ice); line-height: 1.1; letter-spacing: -0.5px; margin-bottom: 20px; } .h1 em { font-style: italic; color: var(--gold); }
     .author { font-size: 13px; color: var(--muted); margin-bottom: 8px; } .author a { color: var(--teal); text-decoration: none; }
     .intro { font-size: 17px; color: var(--slate); line-height: 1.72; margin-bottom: 24px; max-width: 660px; }
     .body { max-width: 820px; margin: 0 auto; padding: 0 52px 80px; }
     .body h2 { font-family: var(--display); font-size: 28px; font-weight: 700; color: var(--ice); margin: 32px 0 16px; } .body h3 { font-size: 17px; font-weight: 700; color: var(--ice); margin: 32px 0 12px; }
-    .body p { font-size: 15px; color: var(--slate); line-height: 1.8; margin-bottom: 20px; } .body strong { color: var(--ice); font-weight: 600; } .body a { color: var(--teal); text-decoration: none; border-bottom: 1px solid rgba(60,184,176,0.3); }
-    .callout { background: var(--surface); border: 1px solid var(--border-md); border-left:3px solid #2A8A84; border-radius: 0 6px 6px 0; padding: 24px 28px; margin: 32px 0; } .callout-label { font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 600;   color:#2A8A84; margin-bottom: 8px; } .callout p { font-size: 14px; color: var(--slate); line-height: 1.7; margin-bottom: 0; }
+    .body p { font-size: 15px; color: var(--slate); line-height: 1.8; margin-bottom: 20px; } .body strong { color: var(--ice); font-weight: 600; } .body a { color: var(--teal); text-decoration: none; border-bottom: 1px solid rgba(61,181,163,0.3); }
+    .callout { background: var(--surface); border: 1px solid var(--border-md); border-radius:4px; padding: 24px 28px; margin: 32px 0; } .callout-label { font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 600;   color:#2A8A84; margin-bottom: 8px; } .callout p { font-size: 14px; color: var(--slate); line-height: 1.7; margin-bottom: 0; }
     .callout-red { border-left-color: var(--red); } .callout-red .callout-label { color: var(--red); }
     .callout-gold { border-left-color: var(--gold); } .callout-gold .callout-label { color: var(--gold); }
 
@@ -90,7 +90,7 @@
     .rank-table td { padding: 10px 8px; border-bottom: 1px solid var(--border); color: var(--slate); }
     .rank-table td:first-child { font-weight: 700; color: var(--ice); }
     .rank-table .score-cell { font-family: var(--mono); font-weight: 700; text-align: center; }
-    .rank-table tr:hover { background: rgba(60,184,176,0.03); }
+    .rank-table tr:hover { background: rgba(61,181,163,0.03); }
 
     /* JURISDICTION DEEP DIVE */
     .jur-card { background: var(--surface); border: 1px solid var(--border-md); border-radius: 10px; overflow: hidden; margin: 28px 0; }
@@ -98,8 +98,8 @@
     .jur-name { font-family: var(--display); font-size: 22px; font-weight: 700; color: var(--ice); }
     .jur-score-badge { font-family:DM Sans,system-ui,sans-serif; font-size:13px; font-weight: 600; padding: 4px 12px; border-radius: 4px; }
     .badge-high { background: var(--teal-dim); color:#2A8A84; border:1px solid rgba(42,138,132,0.2); }
-    .badge-mid { background: var(--gold-dim); color: var(--gold); border: 1px solid rgba(201,168,76,0.2); }
-    .badge-low { background: var(--red-dim); color: var(--red); border: 1px solid rgba(224,96,80,0.2); }
+    .badge-mid { background: var(--gold-dim); color: var(--gold); border: 1px solid rgba(200,162,75,0.2); }
+    .badge-low { background: var(--red-dim); color: var(--red); border: 1px solid rgba(228,104,90,0.2); }
     .jur-body { padding: 24px 28px; }
     .jur-dims { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
     .jur-dim { }
@@ -270,8 +270,8 @@
           <div class="jur-dim"><div class="jur-dim-label">Legislation</div><div class="jur-dim-score">3/4 — PIPA + FIPPA (public sector residency)</div><div class="jur-dim-bar"><div class="jur-dim-fill" style="width:75%;background:#7BC67E;"></div></div></div>
           <div class="jur-dim"><div class="jur-dim-label">Enforcement</div><div class="jur-dim-score">2/4 — OIPC has order power, limited volume</div><div class="jur-dim-bar"><div class="jur-dim-fill" style="width:50%;background:var(--gold);"></div></div></div>
           <div class="jur-dim"><div class="jur-dim-label">Procurement</div><div class="jur-dim-score">3/4 — FIPPA PIA requirement for foreign-stored data</div><div class="jur-dim-bar"><div class="jur-dim-fill" style="width:75%;background:#7BC67E;"></div></div></div>
-          <div class="jur-dim"><div class="jur-dim-label">Transfer Controls</div><div class="jur-dim-score">2/4 — FIPPA PIA required for sensitive PI outside Canada</div><div class="jur-dim-bar"><div class="jur-dim-fill" style="width:50%;background:#C9A84C;"></div></div></div>
-          <div class="jur-dim"><div class="jur-dim-label">CLOUD Act Awareness</div><div class="jur-dim-score">2/4 — PIA must assess foreign access laws (post-2021)</div><div class="jur-dim-bar"><div class="jur-dim-fill" style="width:50%;background:#C9A84C;"></div></div></div>
+          <div class="jur-dim"><div class="jur-dim-label">Transfer Controls</div><div class="jur-dim-score">2/4 — FIPPA PIA required for sensitive PI outside Canada</div><div class="jur-dim-bar"><div class="jur-dim-fill" style="width:50%;background:#C8A24B;"></div></div></div>
+          <div class="jur-dim"><div class="jur-dim-label">CLOUD Act Awareness</div><div class="jur-dim-score">2/4 — PIA must assess foreign access laws (post-2021)</div><div class="jur-dim-bar"><div class="jur-dim-fill" style="width:50%;background:#C8A24B;"></div></div></div>
           <div class="jur-dim"><div class="jur-dim-label">Penalty & Accountability</div><div class="jur-dim-score">2/4 — Limited fines, no private right of action</div><div class="jur-dim-bar"><div class="jur-dim-fill" style="width:50%;background:var(--gold);"></div></div></div>
         </div>
         <div class="jur-analysis">BC was historically the only province that mandated data residency in Canada for public bodies under FIPPA section 30.1. The 2021 amendment (Bill 22) relaxed this blanket prohibition, replacing it with a risk-assessment framework — public bodies can now store sensitive personal information outside Canada after completing a privacy impact assessment that evaluates jurisdictional risk, including foreign government access laws. This is arguably a more sophisticated sovereignty posture than the old binary rule, as it requires active jurisdictional analysis rather than simple geography checks. PIPA provides a provincial private-sector framework, but it lacks the cross-border transfer controls, penalty severity, and enforcement volume of Law 25.</div>
@@ -398,19 +398,13 @@
     <h2>See how sovereignty affects <strong>your stack</strong></h2>
     <p>HarbourScan maps your organization's SaaS tools to the jurisdictional framework that applies in your province. Free. No signup needed to see your results.</p>
     <a href="/harbourscan" class="cta-btn">Check your software →</a>
-    <p style="font-size:13px;color:var(--muted);margin-top:20px;">Need help operationalizing HarbourScan? <a href="mailto:josh@upperharbour.ca" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3);">Get in touch →</a></p>
+    <p style="font-size:13px;color:var(--muted);margin-top:20px;">Need help operationalizing HarbourScan? <a href="mailto:josh@upperharbour.ca" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Get in touch →</a></p>
   </section>
 
   <!-- FOOTER -->
-  <footer>
-    <div class="footer-inner">
-      <div><div class="footer-logo"><svg width="24" height="24" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="hg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1C4F5E"/><stop offset="100%" stop-color="#32A8A4"/></linearGradient></defs><path d="M 0,0 L 80,0 L 80,54 Q 80,80 54,80 L 26,80 Q 0,80 0,54 Z M 20,0 L 60,0 L 60,48 Q 60,64 40,64 Q 20,64 20,48 Z" fill="#EAF0F4" fill-rule="evenodd"/><path d="M 20,17 L 33,28 L 60,10 L 60,48 Q 60,64 40,64 Q 20,64 20,48 Z" fill="url(#hg)"/></svg><span style="font-weight:800;color:var(--ice);font-size:15px;">Upper Harbour</span></div><p class="footer-desc">Independent research on Canadian data sovereignty, SaaS jurisdictional exposure, and compliance strategy.</p></div>
-      <div><div class="footer-col-title">Research</div><ul class="footer-links"><li><a href="/research/canadian-technology-sovereignty-index">Sovereignty Index</a></li><li><a href="/research/sovereignty-policy-scorecard">Policy Scorecard</a></li><li><a href="/research/government-saas-audit">Government SaaS Audit</a></li><li><a href="/research/provincial-exposure-index">Provincial Exposure Index</a></li><li><a href="/research/sovereignty-acquisition-tracker">Acquisition Tracker</a></li></ul></div>
-      <div><div class="footer-col-title">Guides</div><ul class="footer-links"><li><a href="/resources/law-25-saas-compliance">Law 25 & SaaS Compliance</a></li><li><a href="/resources/cloud-act-canadian-data">CLOUD Act & Canadian Data</a></li><li><a href="/resources/model-tia-template">Model TIA Template</a></li><li><a href="/resources/data-residency-vs-data-sovereignty-canada">Residency vs Sovereignty</a></li></ul></div>
-    </div>
-</span></div>
-  <div class="footer-bottom"><span class="footer-copy">&copy; 2026 Upper Harbour. All rights reserved. &middot; <a href="/privacy" style="color:var(--muted);text-decoration:none;border-bottom:1px solid rgba(107,123,141,0.3);">Privacy</a> &middot; <a href="/terms" style="color:var(--muted);text-decoration:none;border-bottom:1px solid rgba(107,123,141,0.3);">Terms</a></span><span class="footer-copy">Canadian-owned and operated. Data stays in Canada.</span></div>
-  </footer>
+  <footer><div class="footer-inner"><div><div class="footer-logo"><svg width="22" height="22" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="hg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1C4F5E"/><stop offset="100%" stop-color="#32A8A4"/></linearGradient></defs><path d="M 0,0 L 80,0 L 80,54 Q 80,80 54,80 L 26,80 Q 0,80 0,54 Z M 20,0 L 60,0 L 60,48 Q 60,64 40,64 Q 20,64 20,48 Z" fill="#EAF0F4" fill-rule="evenodd"/><path d="M 20,17 L 33,28 L 60,10 L 60,48 Q 60,64 40,64 Q 20,64 20,48 Z" fill="url(#hg2)"/></svg><span style="display:inline-flex;align-items:baseline;gap:0"><span style="font-size:14px;font-weight:400;color:var(--slate);font-family:var(--body)">Upper</span><span style="font-size:14px;font-weight:800;color:var(--ice);letter-spacing:-0.5px;margin-left:4px;font-family:var(--body)">Harbour</span></span></div><p class="footer-desc">Technology risk and data sovereignty intelligence. Upper Harbour researches who owns the software Canadian organizations use, where their customers&rsquo; information is stored and which countries&rsquo; laws may apply.</p></div><div><div class="footer-col-title">Platform</div><ul class="footer-links"><li><a href="/harbourscan">HarbourScan</a></li><li><a href="/tools">Sovereignty Index</a></li><li><a href="/signals">Signals</a></li><li><a href="/research">Research</a></li><li><a href="/methodology">Methodology</a></li><li><a href="/resources">Compliance Guides</a></li>
+          <li><a href="/consulting">Consulting</a></li>
+          <li><a href="/vendors">Vendors</a></li><li><a href="/comply">Compliance Reports</a></li></ul></div><div><div class="footer-col-title">About</div><ul class="footer-links"><li><a href="/founder">Founder</a></li><li><a href="https://joshuavanes.ca" target="_blank">joshuavanes.ca</a></li><li><a href="mailto:josh@upperharbour.ca">Contact us</a></li><li><a href="https://www.linkedin.com/company/upper-harbour/" target="_blank">LinkedIn</a></li></ul></div></div><div class="footer-bottom"><span class="footer-copy">© 2026 Upper Harbour. All rights reserved. · <a href="/privacy" style="color:var(--muted);text-decoration:none;border-bottom:1px solid rgba(107,123,141,0.3);">Privacy</a> · <a href="/terms" style="color:var(--muted);text-decoration:none;border-bottom:1px solid rgba(107,123,141,0.3);">Terms</a></span><span class="footer-copy">Canadian-owned and operated. Data stays in Canada.</span></div></footer>
   <script>
     document.querySelectorAll('.reveal').forEach(el => {
       new IntersectionObserver((entries) => {

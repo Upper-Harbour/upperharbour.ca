@@ -31,20 +31,20 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400;1,700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
-      --midnight: #0A1018; --navy: #0F1C2E; --teal: #3CB8B0;
-      --ice: #EAF0F4; --slate: #B4C1CF; --gold: #C9A84C; --muted: #97A6B7;
-      --red: #C8392B; --red-soft: rgba(200,57,43,0.08);
+      --midnight: #0A0E11; --navy: #0F1519; --teal: #3DB5A3;
+      --ice: #EAF0F4; --slate: #B4C1CF; --gold: #C8A24B; --muted: #97A6B7;
+      --red: #C8392B; --red-soft: rgba(228,104,90,0.08);
       --border: rgba(234,240,244,0.07); --border-md: rgba(234,240,244,0.13);
-      --serif: 'Playfair Display', Georgia, serif; --font: 'Inter', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
+      --serif: 'Playfair Display', Georgia, serif; --font: 'DM Sans', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
     }
     html { scroll-behavior: smooth; }
     body { font-family: var(--font); background: var(--midnight); color: var(--ice); line-height: 1.6; overflow-x: hidden; }
     .alert-bar { background: var(--red); text-align: center; padding: 10px 24px; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; color: #fff; }
-    nav { position: sticky; top: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 0 48px; height: 62px; background: rgba(10,16,24,0.94); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); }
+    nav { position: sticky; top: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 0 48px; height: 62px; background: rgba(10,14,17,0.94); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); }
     .nav-logo { display: flex; align-items: center; gap: 11px; text-decoration: none; }
     .nav-upper { font-size: 17px; font-weight: 400; color: var(--slate); letter-spacing: -0.2px; }
     .nav-harbour { font-size: 17px; font-weight: 800; color: var(--ice); letter-spacing: -0.8px; margin-left: 4px; }
@@ -55,11 +55,11 @@
     .hero { padding: 80px 48px 72px; background: var(--navy); overflow: hidden; position: relative; }
     .hero::before { content: '25'; position: absolute; right: -10px; top: 50%; transform: translateY(-50%); font-size: clamp(200px, 28vw, 380px); font-weight: 800; color: rgba(234,240,244,0.025); letter-spacing: -10px; pointer-events: none; line-height: 1; }
     .hero-inner { max-width: 1120px; margin: 0 auto; display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 64px; align-items: center; position: relative; z-index: 1; }
-    .hero-tag { display: inline-flex; align-items: center; gap: 8px; font-size: 11px; font-weight: 700; letter-spacing:.04em; text-transform: uppercase; color: var(--red); border: 1px solid rgba(200,57,43,0.35); background: rgba(200,57,43,0.08); padding: 6px 14px; border-radius: 3px; margin-bottom: 24px; opacity: 0; animation: fadeUp 0.65s ease forwards 0.15s; }
+    .hero-tag { display: inline-flex; align-items: center; gap: 8px; font-size: 11px; font-weight: 700; letter-spacing:.04em; text-transform: uppercase; color: var(--red); border: 1px solid rgba(228,104,90,0.35); background: rgba(228,104,90,0.08); padding: 6px 14px; border-radius: 3px; margin-bottom: 24px; opacity: 0; animation: fadeUp 0.65s ease forwards 0.15s; }
     .tag-dot { width: 6px; height: 6px; background: var(--red); border-radius: 50%; animation: pulse 1.8s ease infinite; }
     @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:.5;transform:scale(.7)} }
     .hero-h1 { font-family: var(--serif); font-size: clamp(38px, 5.5vw, 68px); font-weight: 800; color: var(--ice); line-height: 1.07; letter-spacing: -1.5px; margin-bottom: 22px; opacity: 0; animation: fadeUp 0.65s ease forwards 0.3s; }
-    .hero-h1 em { font-style: italic; font-weight: 400; font-family: Georgia, serif; color: var(--gold); }
+    .hero-h1 em { font-style: italic; font-weight: 400; font-family: var(--serif); color: var(--gold); }
     .hero-sub { font-size: 16px; color: var(--muted); line-height: 1.72; max-width: 480px; margin-bottom: 18px; opacity: 0; animation: fadeUp 0.65s ease forwards 0.44s; }
     .hero-list { font-size: 15px; color: var(--muted); line-height: 1.8; max-width: 480px; margin: 0 0 32px 18px; padding: 0; list-style: none; opacity: 0; animation: fadeUp 0.65s ease forwards 0.5s; }
     .hero-list li::before { content: '→ '; color: var(--red); font-weight: 600; }
@@ -77,7 +77,7 @@
     .f-btn { width: 100%; display: flex; align-items: center; justify-content: center; gap: 8px; font-family: var(--font); font-size: 13px; font-weight: 700; color: #fff; background: var(--red); border: none; border-radius: 4px; padding: 14px; cursor: pointer; transition: background 0.2s, transform 0.15s; margin-top: 4px; }
     .f-btn:hover { background: #a82e22; transform: translateY(-1px); }
     .f-note { font-size: 11px; color: var(--muted); text-align: center; margin-top: 10px; line-height: 1.5; }
-    .f-note.error { color: #e06050; }
+    .f-note.error { color: #E4685A; }
     .form-success { display: none; text-align: center; padding: 20px 0; }
     .success-icon { font-size: 36px; margin-bottom: 10px; }
     .success-title { font-size: 20px; font-weight: 800; color: var(--ice); margin-bottom: 6px; }
@@ -85,11 +85,11 @@
     .container { max-width: 1120px; margin: 0 auto; padding: 0 48px; }
     .section-label { font-size:13px; font-weight: 700; color: var(--teal); margin-bottom: 14px; }
     .section-title { font-family: var(--serif); font-size: clamp(26px, 3.2vw, 42px); font-weight: 800; color: var(--ice); letter-spacing: -0.8px; line-height: 1.1; margin-bottom: 16px; }
-    .section-title em { font-style: italic; font-weight: 400; font-family: Georgia, serif; color: var(--gold); }
+    .section-title em { font-style: italic; font-weight: 400; font-family: var(--serif); color: var(--gold); }
     .section-body { font-size: 15px; color: var(--muted); line-height: 1.75; max-width: 580px; }
     .explainer { padding: 100px 0; border-top: 1px solid var(--border); }
     .explainer-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; margin-top: 52px; }
-    .exp-card { padding: 36px 32px; background: var(--navy); border-left: 2px solid transparent; transition: border-color 0.25s; }
+    .exp-card { padding: 36px 32px; background: var(--navy); transition: border-color 0.25s; }
     .exp-card:hover { border-color: var(--teal); }
     .exp-icon { font-size: 26px; margin-bottom: 16px; }
     .exp-title { font-family: var(--serif); font-size: 18px; font-weight: 700; color: var(--ice); letter-spacing: -0.3px; margin-bottom: 10px; }
@@ -101,21 +101,21 @@
     .ob-num { font-size: 10px; font-weight: 700; letter-spacing: 0.15em; color: var(--teal); opacity: 0.7; margin-bottom: 14px; }
     .ob-title { font-family: var(--serif); font-size: 17px; font-weight: 700; color: var(--ice); margin-bottom: 8px; letter-spacing: -0.2px; }
     .ob-body { font-size: 13px; color: var(--muted); line-height: 1.7; }
-    .ob-flag { display: inline-block; font-size:13px; font-weight: 700; color: var(--teal); background: rgba(60,184,176,0.1); border: 1px solid rgba(60,184,176,0.25); padding: 3px 10px; border-radius: 3px; margin-top: 14px; }
+    .ob-flag { display: inline-block; font-size:13px; font-weight: 700; color: var(--teal); background: rgba(61,181,163,0.1); border: 1px solid rgba(61,181,163,0.25); padding: 3px 10px; border-radius: 3px; margin-top: 14px; }
     .solution { padding: 100px 0; border-top: 1px solid var(--border); }
     .solution-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; margin-top: 52px; align-items: start; }
     .sol-steps { display: flex; flex-direction: column; gap: 2px; }
-    .sol-step { display: flex; gap: 20px; padding: 26px 24px; background: var(--navy); border-left: 2px solid transparent; transition: border-color 0.25s; }
+    .sol-step { display: flex; gap: 20px; padding: 26px 24px; background: var(--navy); transition: border-color 0.25s; }
     .sol-step:hover { border-color: var(--teal); }
     .sol-num { font-size: 20px; font-weight: 800; color: rgba(234,240,244,0.1); line-height: 1; flex-shrink: 0; min-width: 28px; }
     .sol-title { font-family: var(--serif); font-size: 17px; font-weight: 700; color: var(--ice); margin-bottom: 5px; letter-spacing: -0.2px; }
     .sol-body { font-size: 13px; color: var(--muted); line-height: 1.7; }
-    .penalty-box { background: var(--red-soft); border: 1px solid rgba(200,57,43,0.2); border-radius: 6px; padding: 28px 32px; margin-bottom: 16px; }
+    .penalty-box { background: var(--red-soft); border: 1px solid rgba(228,104,90,0.2); border-radius: 6px; padding: 28px 32px; margin-bottom: 16px; }
     .penalty-label { font-size:13px; font-weight: 700; color: var(--red); margin-bottom: 10px; }
     .penalty-amount { font-size: 52px; font-weight: 800; color: var(--red); line-height: 1; letter-spacing: -2px; margin-bottom: 8px; }
     .penalty-desc { font-size: 13px; color: var(--muted); line-height: 1.65; }
-    .quote-card { border-left: 3px solid var(--teal); background: rgba(60,184,176,0.05); padding: 24px 28px; border-radius: 0 6px 6px 0; }
-    .quote-text { font-family: Georgia, serif; font-style: italic; font-size: 16px; color: var(--ice); line-height: 1.65; margin-bottom: 12px; }
+    .quote-card { border:1px solid rgba(255,255,255,.09); background: rgba(61,181,163,0.05); padding: 24px 28px; border-radius:4px; }
+    .quote-text { font-family: var(--serif); font-style: italic; font-size: 16px; color: var(--ice); line-height: 1.65; margin-bottom: 12px; }
     .quote-source { font-size:13px; font-weight: 700; color: var(--teal); opacity: 0.8; }
     .pilot { padding: 120px 0; border-top: 1px solid var(--border); background: var(--navy); }
     .pilot-inner { max-width: 800px; margin: 0 auto; padding: 0 48px; text-align: center; }
@@ -146,7 +146,8 @@
       .row2{grid-template-columns:1fr;} .pilot-inner{padding:0 20px;} .pilot-form{padding:28px 20px;}
       footer{padding:40px 0 24px;} .footer-inner,.footer-bottom{padding-left:20px;padding-right:20px;}
       .footer-bottom{flex-direction:column;} .hero-stats{gap:20px;padding-bottom:40px;}
-      .nav-cta{font-size:11px;padding:7px 12px;white-space:nowrap;}
+      .nav-cta{font-size:12px;padding:7px 12px;white-space:nowrap;}
+      nav > div > a:not(.nav-cta){display:none}
       .nav-divider,.nav-sub{display:none;}
     }
   </style>
@@ -158,7 +159,7 @@
     <a href="/" class="nav-logo">
       <svg width="26" height="26" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
         <path d="M 0,0 L 80,0 L 80,54 Q 80,80 54,80 L 26,80 Q 0,80 0,54 Z M 20,0 L 60,0 L 60,48 Q 60,64 40,64 Q 20,64 20,48 Z" fill="#EAF0F4" fill-rule="evenodd"/>
-        <path d="M 20,17 L 33,28 L 60,10 L 60,48 Q 60,64 40,64 Q 20,64 20,48 Z" fill="#3CB8B0"/>
+        <path d="M 20,17 L 33,28 L 60,10 L 60,48 Q 60,64 40,64 Q 20,64 20,48 Z" fill="#3DB5A3"/>
       </svg>
       <span style="display:inline-flex;align-items:baseline;gap:0"><span class="nav-upper">Upper</span><span class="nav-harbour">Harbour</span></span>
     </a>
@@ -292,7 +293,7 @@
         <div class="footer-logo">
           <svg width="22" height="22" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
             <path d="M 0,0 L 80,0 L 80,54 Q 80,80 54,80 L 26,80 Q 0,80 0,54 Z M 20,0 L 60,0 L 60,48 Q 60,64 40,64 Q 20,64 20,48 Z" fill="#EAF0F4" fill-rule="evenodd"/>
-            <path d="M 20,17 L 33,28 L 60,10 L 60,48 Q 60,64 40,64 Q 20,64 20,48 Z" fill="#3CB8B0"/>
+            <path d="M 20,17 L 33,28 L 60,10 L 60,48 Q 60,64 40,64 Q 20,64 20,48 Z" fill="#3DB5A3"/>
           </svg>
           <span style="display:inline-flex;align-items:baseline;gap:0"><span style="font-size:14px;font-weight:400;color:var(--slate)">Upper</span><span style="font-size:14px;font-weight:800;color:var(--ice);letter-spacing:-0.5px;margin-left:4px">Harbour</span></span>
         </div>

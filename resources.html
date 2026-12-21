@@ -64,10 +64,10 @@
 <style>
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
     :root{
-      --bg:#0A0E11;--surface:#0F1519;--surface-2:#111A24;
-      --teal:#3DB5A3;--teal-dim:rgba(60,184,176,0.07);
-      --gold:#C8A24B;--gold-dim:rgba(201,168,76,0.07);
-      --red:#E4685A;--red-dim:rgba(224,96,80,0.06);
+      --bg:#0A0E11;--surface:#0F1519;--surface-2:#141C21;
+      --teal:#3DB5A3;--teal-dim:rgba(61,181,163,0.07);
+      --gold:#C8A24B;--gold-dim:rgba(200,162,75,0.07);
+      --red:#E4685A;--red-dim:rgba(228,104,90,0.06);
       --ice:#EAF0F4;--slate:#B4C1CF;--muted:#97A6B7;
       --border:rgba(234,240,244,0.06);--border-md:rgba(234,240,244,0.10);--border-lg:rgba(234,240,244,0.15);
       --display:'Playfair Display', Georgia, serif;
@@ -80,8 +80,8 @@
     /* ── Hero ──────────────────────── */
     .hero{position:relative;padding:150px 52px 64px;overflow:hidden}
     .hero-bg{position:absolute;inset:0;z-index:0}
-    .hero-bg::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 55% at 50% 30%,rgba(60,184,176,0.05) 0%,transparent 65%),var(--bg)}
-    .hero-bg::after{content:'';position:absolute;inset:0;background-image:linear-gradient(rgba(234,240,244,0.015) 1px,transparent 1px),linear-gradient(90deg,rgba(234,240,244,0.015) 1px,transparent 1px);background-size:72px 72px}
+    .hero-bg::before{content:'';position:absolute;inset:0;background:none,var(--bg)}
+    .hero-bg::after{content:'';position:absolute;inset:0;background-image:none;background-size:72px 72px}
     .hero-inner{position:relative;z-index:1;max-width:1120px;margin:0 auto}
     .hero-eyebrow{font-family:DM Sans,system-ui,sans-serif;font-size:13px;font-weight:600;color:#2A8A84;margin-bottom:20px;display:inline-flex;align-items:center;gap:10px;opacity:0;animation:fadeUp 0.6s ease forwards 0.15s}
     .hero-eyebrow::before{content:'';width:24px;height:1px;background:var(--teal);opacity:0.5}
@@ -95,25 +95,25 @@
     /* ── Article Cards ─────────────── */
     .articles{max-width:920px;margin:0 auto;padding:48px 52px 80px}
     .article-card{display:block;background:var(--surface);border:1px solid var(--border-md);border-radius:8px;padding:32px;margin-bottom:20px;text-decoration:none;transition:border-color 0.25s,transform 0.15s}
-    .article-card:hover{border-color:rgba(60,184,176,0.25);transform:translateY(-2px)}
+    .article-card:hover{border-color:rgba(61,181,163,0.25);transform:translateY(-2px)}
     .article-card-tags{display:flex;gap:6px;margin-bottom:14px;flex-wrap:wrap;align-items:center}
-    .article-card-tag{font-family:DM Sans,system-ui,sans-serif;font-size:9px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--teal);background:var(--teal-dim);border:1px solid rgba(60,184,176,0.2);padding:3px 8px;border-radius:3px}
+    .article-card-tag{font-family:DM Sans,system-ui,sans-serif;font-size:9px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--teal);background:var(--teal-dim);border:1px solid rgba(61,181,163,0.2);padding:3px 8px;border-radius:3px}
     .article-card-meta{font-family:DM Sans,system-ui,sans-serif;font-size:13px;color:var(--muted);margin-left:4px}
     .article-card h2{font-family:var(--display);font-size:22px;font-weight:700;color:var(--ice);line-height:1.2;margin-bottom:10px}
     .article-card p{font-size:14px;color:var(--slate);line-height:1.7;margin-bottom:14px}
     .article-card-link{font-family:var(--body);font-size:13px;font-weight:700;color:var(--teal)}
     .article-card-featured{border-top:2px solid var(--gold)}
-    .tag-gold{color:var(--gold);border-color:rgba(201,168,76,0.25);background:var(--gold-dim)}
+    .tag-gold{color:var(--gold);border-color:rgba(200,162,75,0.25);background:var(--gold-dim)}
     .link-gold{color:var(--gold)}
 
     /* ── CTA ───────────────────────── */
-    .cta-section{padding:80px 52px;text-align:center;border-top:1px solid var(--border);background:radial-gradient(ellipse 60% 50% at 50% 50%,rgba(60,184,176,0.04) 0%,transparent 70%)}
+    .cta-section{padding:80px 52px;text-align:center;border-top:1px solid var(--border);background:none}
     .cta-section h2{font-family:var(--display);font-size:clamp(28px,3.5vw,40px);font-weight:700;color:var(--ice);margin-bottom:12px}
     .cta-section h2 em{font-style:italic;color:var(--gold)}
     .cta-section p{font-size:15px;color:var(--muted);margin-bottom:28px;max-width:520px;margin-left:auto;margin-right:auto;line-height:1.7}
-    .cta-btn{display:inline-block;font-family:var(--body);font-size:14px;font-weight:800;color:var(--bg);background:var(--teal);padding:16px 32px;border-radius:4px;text-decoration:none;transition:background 0.2s,transform 0.15s}.cta-btn:hover{background:#47cec5;transform:translateY(-1px)}
+    .cta-btn{display:inline-block;font-family:var(--body);font-size:14px;font-weight:800;color:var(--bg);background:var(--teal);padding:16px 32px;border-radius:4px;text-decoration:none;transition:background 0.2s,transform 0.15s}.cta-btn:hover{background:#4CC4B2;transform:translateY(-1px)}
     .cta-note{font-size:13px;color:var(--muted);margin-top:20px}
-    .cta-note a{color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3)}
+    .cta-note a{color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3)}
 
     /* ── Footer ────────────────────── */
     footer{padding:64px 0 32px;border-top:1px solid var(--border)}
@@ -384,7 +384,7 @@
       <span class="article-card-link link-gold">Read guide →</span>
     </a>
 
-    <a href="/alberta-pia" class="article-card reveal" style="border-left:3px solid var(--teal);">
+    <a href="/alberta-pia" class="article-card reveal" style="border-top:1px solid var(--teal);padding-top:18px;">
       <div class="article-card-tags">
         <span class="article-card-tag">Tool</span>
         <span class="article-card-tag">$199</span>
@@ -498,7 +498,7 @@
     <h2>Ready to map your <em>exposure?</em></h2>
     <p>HarbourScan identifies jurisdictional risk across your entire SaaS stack — free, browser-based, in about 10 minutes.</p>
     <a href="/harbourscan" class="cta-btn">Check your software →</a>
-    <p class="cta-note">Need compliance documentation? <a href="/comply" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3);">TIA and PIA reports from $99 →</a></p>
+    <p class="cta-note">Need compliance documentation? <a href="/comply" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">TIA and PIA reports from $99 →</a></p>
   </section>
 
   <footer>

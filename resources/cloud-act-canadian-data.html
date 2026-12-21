@@ -35,18 +35,18 @@
 
     /* ── Bento data cards ───────────────────────────── */
     .bento{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 40px;padding-top:8px}
-    .bento-cell{background:rgba(20,30,42,0.95);border:1px solid rgba(255,255,255,0.06);border-radius:8px;padding:20px;border-left:4px solid #6B7280;position:relative;overflow:hidden;transition:transform 0.2s ease-out,box-shadow 0.2s ease-out}
+    .bento-cell{background:rgba(15,21,25,0.95);border:1px solid rgba(255,255,255,0.06);border-radius:8px;padding:20px;position:relative;overflow:hidden;transition:transform 0.2s ease-out,box-shadow 0.2s ease-out}
     .bento-cell:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,0.3)}
-    .bento-cell.b-red{border-left-color:#EF4444}
-    .bento-cell.b-amber{border-left-color:#F59E0B}
-    .bento-cell.b-green{border-left-color:#10B981}
-    .bento-cell.b-grey{border-left-color:#6B7280}
+    .bento-cell.b-red{border-color:#E4685A}
+    .bento-cell.b-amber{border-color:#C8A24B}
+    .bento-cell.b-green{border-color:#3DB5A3}
+    
     .bento-label{font-size:13px;font-weight:700;color:var(--muted);margin-bottom:6px}
     .bento-value{font-size:15px;font-weight:600;color:var(--ice)}
     .badge{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:700;padding:3px 9px;border-radius:3px}
-    .badge.red{background:rgba(239,68,68,0.12);color:#EF4444}
-    .badge.amber{background:rgba(245,158,11,0.12);color:#F59E0B}
-    .badge.green{background:rgba(16,185,129,0.12);color:#10B981}
+    .badge.red{background:rgba(228,104,90,0.12);color:#E4685A}
+    .badge.amber{background:rgba(200,162,75,0.12);color:#C8A24B}
+    .badge.green{background:rgba(61,181,163,0.12);color:#3DB5A3}
 
     /* ── Expandable sections ─────────────────────────── */
     .expand-section{border-top:1px solid var(--border-md);margin-top:0}
@@ -60,12 +60,12 @@
 
 
     /* ── Jurisdiction Flow ──────────────────────────── */
-    .jurisdiction-flow{display:flex;align-items:center;justify-content:center;gap:0;margin:32px 0;padding:28px 20px;background:rgba(20,30,42,0.6);border:1px solid rgba(255,255,255,0.06);border-radius:8px}
-    .jf-node{text-align:center;padding:16px 12px;border-radius:8px;border:1px solid rgba(255,255,255,0.08);background:rgba(15,23,32,0.8);min-width:120px;transition:transform 0.2s}
+    .jurisdiction-flow{display:flex;align-items:center;justify-content:center;gap:0;margin:32px 0;padding:28px 20px;background:rgba(15,21,25,0.6);border:1px solid rgba(255,255,255,0.06);border-radius:8px}
+    .jf-node{text-align:center;padding:16px 12px;border-radius:8px;border:1px solid rgba(255,255,255,0.08);background:rgba(15,21,25,0.8);min-width:120px;transition:transform 0.2s}
     .jf-node:hover{transform:translateY(-2px)}
-    .jf-safe{border-color:rgba(16,185,129,0.25)}
-    .jf-warn{border-color:rgba(245,158,11,0.25)}
-    .jf-danger{border-color:rgba(239,68,68,0.25)}
+    .jf-safe{border-color:rgba(61,181,163,0.25)}
+    .jf-warn{border-color:rgba(200,162,75,0.25)}
+    .jf-danger{border-color:rgba(228,104,90,0.25)}
     .jf-icon{font-size:24px;margin-bottom:6px}
     .jf-label{font-size:12px;font-weight:700;color:var(--ice);margin-bottom:2px}
     .jf-sub{font-size:10px;color:var(--muted);line-height:1.4}
@@ -75,36 +75,36 @@
     @keyframes flowDash{to{stroke-dashoffset:-10}}
 
     /* ── Mid CTA ────────────────────────────────────── */
-    .mid-cta{background:rgba(20,30,42,0.95);border:1px solid rgba(60,184,176,0.15);border-radius:8px;padding:32px 28px;margin:28px 0;text-align:center}
+    .mid-cta{background:rgba(15,21,25,0.95);border:1px solid rgba(61,181,163,0.15);border-radius:8px;padding:32px 28px;margin:28px 0;text-align:center}
     .mid-cta-text{font-size:14px;color:var(--ice);line-height:1.6;margin-bottom:20px;max-width:560px;margin-left:auto;margin-right:auto}
     .mid-cta-text strong{color:var(--ice)}
     .mid-cta-btn{display:inline-block;font-size:13px;font-weight:800;color:#fff !important;background:var(--teal);padding:14px 32px;border-radius:4px;text-decoration:none;transition:background 0.2s,transform 0.15s}
-    .mid-cta-btn:hover{background:#47cec5;transform:translateY(-1px)}
+    .mid-cta-btn:hover{background:#4CC4B2;transform:translateY(-1px)}
 
     /* ── Action Cards ───────────────────────────────── */
     .action-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:24px 0 32px}
-    .action-card{background:rgba(20,30,42,0.95);border:1px solid rgba(255,255,255,0.06);border-radius:8px;padding:24px 20px;text-align:center;transition:transform 0.2s,box-shadow 0.2s,border-color 0.2s;display:flex;flex-direction:column}
-    .action-card:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(0,0,0,0.3);border-color:rgba(60,184,176,0.2)}
+    .action-card{background:rgba(15,21,25,0.95);border:1px solid rgba(255,255,255,0.06);border-radius:8px;padding:24px 20px;text-align:center;transition:transform 0.2s,box-shadow 0.2s,border-color 0.2s;display:flex;flex-direction:column}
+    .action-card:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(0,0,0,0.3);border-color:rgba(61,181,163,0.2)}
     .action-icon{font-size:28px;margin-bottom:12px}
     .action-title{font-size:14px;font-weight:700;color:var(--ice);margin-bottom:6px}
     .action-desc{font-size:12px;color:var(--muted);line-height:1.5;margin-bottom:16px}
     .action-link{display:inline-block;align-self:center;margin-top:auto;font-size:12px;font-weight:700;color:#fff !important;background:var(--teal);padding:10px 20px;border-radius:4px;text-decoration:none;transition:background 0.2s,transform 0.15s}
-    .action-link:hover{background:#47cec5;transform:translateY(-1px)}
-    .action-link.secondary{background:transparent;border:1px solid rgba(60,184,176,0.4);color:var(--teal) !important}
-    .action-link.secondary:hover{background:rgba(60,184,176,0.08)}
+    .action-link:hover{background:#4CC4B2;transform:translateY(-1px)}
+    .action-link.secondary{background:transparent;border:1px solid rgba(61,181,163,0.4);color:var(--teal) !important}
+    .action-link.secondary:hover{background:rgba(61,181,163,0.08)}
 
 
     /* ── Email Capture ───────────────────────────────── */
-    .notify-box{background:rgba(20,30,42,0.95);border:1px solid rgba(245,158,11,0.15);border-radius:8px;padding:24px;margin:24px 0 32px;transition:border-color 0.3s ease-out}
-    .notify-box:hover{border-color:rgba(245,158,11,0.35)}
+    .notify-box{background:rgba(15,21,25,0.95);border:1px solid rgba(200,162,75,0.15);border-radius:8px;padding:24px;margin:24px 0 32px;transition:border-color 0.3s ease-out}
+    .notify-box:hover{border-color:rgba(200,162,75,0.35)}
     .notify-title{font-size:14px;font-weight:700;color:var(--ice);margin-bottom:4px}
     .notify-desc{font-size:12px;color:var(--muted);line-height:1.5;margin-bottom:14px}
     .notify-form{display:flex;gap:8px}
-    .notify-input{flex:1;padding:10px 12px;border:1px solid rgba(255,255,255,0.1);border-radius:4px;background:rgba(15,23,32,0.8);color:var(--ice);font-size:13px;font-family:var(--body)}
+    .notify-input{flex:1;padding:10px 12px;border:1px solid rgba(255,255,255,0.1);border-radius:4px;background:rgba(15,21,25,0.8);color:var(--ice);font-size:13px;font-family:var(--body)}
     .notify-input:focus{outline:none;border-color:var(--teal)}
     .notify-input::placeholder{color:var(--muted)}
     .notify-submit{padding:10px 20px;border:none;border-radius:4px;background:var(--teal);color:#fff !important;font-size:12px;font-weight:700;cursor:pointer;white-space:nowrap;transition:background 0.2s}
-    .notify-submit:hover{background:#47cec5}
+    .notify-submit:hover{background:#4CC4B2}
     @media(max-width:700px){.notify-form{flex-direction:column}}
 
     /* ── Entrance Animations ────────────────────────── */
@@ -120,10 +120,10 @@
     .reveal.in-view{opacity:1;transform:translateY(0)}
 
     /* ── CTA Glow ───────────────────────────────────── */
-    .mid-cta-btn{box-shadow:0 0 20px rgba(60,184,176,0.25),0 0 40px rgba(60,184,176,0.1)}
-    .mid-cta-btn:hover{box-shadow:0 0 28px rgba(60,184,176,0.4),0 0 56px rgba(60,184,176,0.15)}
+    .mid-cta-btn{box-shadow:0 0 20px rgba(61,181,163,0.25),0 0 40px rgba(61,181,163,0.1)}
+    .mid-cta-btn:hover{box-shadow:0 0 28px rgba(61,181,163,0.4),0 0 56px rgba(61,181,163,0.15)}
     .cta-btn{transition:background 0.2s,transform 0.2s,box-shadow 0.2s;color:#fff !important}
-    .cta-btn:hover{box-shadow:0 0 24px rgba(60,184,176,0.35),0 0 48px rgba(60,184,176,0.12);transform:translateY(-2px)}
+    .cta-btn:hover{box-shadow:0 0 24px rgba(61,181,163,0.35),0 0 48px rgba(61,181,163,0.12);transform:translateY(-2px)}
 
     /* ── Responsive ─────────────────────────────────── */
     @media(max-width:700px){
@@ -167,7 +167,7 @@
     </div>
 
     <!-- Verdict — the 67% stat does the visual work here -->
-    <p class="anim-4" style="font-size:17px;line-height:1.65;margin-top:24px;margin-bottom:0;color:var(--slate);"><strong style="color:#EF4444;">67% of SaaS tools used by Canadian organizations are US-owned</strong> and subject to the CLOUD Act — a US law that lets federal authorities compel access to data held by American companies, regardless of where that data is stored. If your stack includes Microsoft, Google, Salesforce, Slack, or Dropbox, your data is exposed.</p>
+    <p class="anim-4" style="font-size:17px;line-height:1.65;margin-top:24px;margin-bottom:0;color:var(--slate);"><strong style="color:#E4685A;">67% of SaaS tools used by Canadian organizations are US-owned</strong> and subject to the CLOUD Act — a US law that lets federal authorities compel access to data held by American companies, regardless of where that data is stored. If your stack includes Microsoft, Google, Salesforce, Slack, or Dropbox, your data is exposed.</p>
   </header>
 
 
@@ -204,7 +204,7 @@
         <div class="jf-sub">Canadian data<br>under PIPEDA / Law 25</div>
       </div>
       <div class="jf-arrow">
-        <svg viewBox="0 0 48 24"><line x1="0" y1="12" x2="38" y2="12" stroke="#F59E0B" stroke-width="2" class="jf-arrow-line"/><polygon points="38,6 48,12 38,18" fill="#F59E0B"/></svg>
+        <svg viewBox="0 0 48 24"><line x1="0" y1="12" x2="38" y2="12" stroke="#C8A24B" stroke-width="2" class="jf-arrow-line"/><polygon points="38,6 48,12 38,18" fill="#C8A24B"/></svg>
       </div>
       <div class="jf-node jf-warn">
         <div class="jf-icon">🏢</div>
@@ -212,16 +212,16 @@
         <div class="jf-sub">Toronto, ON<br>Managed by US parent</div>
       </div>
       <div class="jf-arrow">
-        <svg viewBox="0 0 48 24"><line x1="0" y1="12" x2="38" y2="12" stroke="#EF4444" stroke-width="2" class="jf-arrow-line"/><polygon points="38,6 48,12 38,18" fill="#EF4444"/></svg>
+        <svg viewBox="0 0 48 24"><line x1="0" y1="12" x2="38" y2="12" stroke="#E4685A" stroke-width="2" class="jf-arrow-line"/><polygon points="38,6 48,12 38,18" fill="#E4685A"/></svg>
       </div>
       <div class="jf-node jf-danger">
         <div class="jf-icon">⚖️</div>
         <div class="jf-label">US Legal Process</div>
-        <div class="jf-sub">CLOUD Act · Subpoena<br><strong style="color:#EF4444;">Full data access</strong></div>
+        <div class="jf-sub">CLOUD Act · Subpoena<br><strong style="color:#E4685A;">Full data access</strong></div>
       </div>
     </div>
     <p style="font-size:13px;color:var(--muted);text-align:center;margin-top:-20px;margin-bottom:4px;">Even with Canadian data residency, the US parent can be compelled to produce your data under US legal process.</p>
-    <p style="font-size:12px;text-align:center;margin-bottom:28px;"><a href="/tools" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3);">Check any tool's exposure →</a></p>
+    <p style="font-size:12px;text-align:center;margin-bottom:28px;"><a href="/tools" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Check any tool's exposure →</a></p>
 
     <p>This isn't a theoretical concern. US law enforcement agencies issue thousands of legal process requests to major technology companies every year. Microsoft's transparency reports show they receive tens of thousands of requests annually. Google, Salesforce, Amazon, and other major SaaS providers all receive similar volumes.</p>
 
@@ -245,7 +245,7 @@
         <p>Many SaaS vendors market "Canadian data residency" as a compliance solution. It addresses one concern (physical location of data) but not the more fundamental one (legal jurisdiction over data). For organizations subject to Quebec's Law 25 or conducting Transfer Impact Assessments, the jurisdictional question is what matters.</p>
 
         <h3>What about customer-managed encryption?</h3>
-        <p>Some vendors offer customer-managed encryption keys (CMEK) as a mitigation. In theory, if you hold the encryption keys, the vendor cannot decrypt your data even under compulsion. In practice, CMEK does not fully protect against CLOUD Act orders in most implementations: the vendor still has access to metadata, account information, file names, sharing structures, and activity logs. A CLOUD Act order can compel production of all of this. CMEK is a meaningful layer of defence — it's a factor in our <a href="/tools" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3);">risk scoring methodology</a> — but it is not a complete shield against jurisdictional exposure.</p>
+        <p>Some vendors offer customer-managed encryption keys (CMEK) as a mitigation. In theory, if you hold the encryption keys, the vendor cannot decrypt your data even under compulsion. In practice, CMEK does not fully protect against CLOUD Act orders in most implementations: the vendor still has access to metadata, account information, file names, sharing structures, and activity logs. A CLOUD Act order can compel production of all of this. CMEK is a meaningful layer of defence — it's a factor in our <a href="/tools" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">risk scoring methodology</a> — but it is not a complete shield against jurisdictional exposure.</p>
 
         <div class="callout warning-callout">
           <div class="callout-label">The residency trap</div>
@@ -262,19 +262,19 @@
         <span class="expand-arrow">▾</span>
       </div>
       <div class="expand-content">
-        <p>Any SaaS vendor that is incorporated in the United States, has its principal operations in the United States, or is a subsidiary of a US parent company is subject to the CLOUD Act. This includes virtually all of the dominant SaaS tools used by Canadian organizations: Microsoft 365, Google Workspace, Salesforce, Slack, Zoom, Dropbox, HubSpot, AWS, Intuit (QuickBooks), Adobe, Atlassian, and hundreds more. Upper Harbour tracks <strong>789 SaaS tools</strong> by parent jurisdiction and CLOUD Act status in the <a href="/tools" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3);">Sovereignty Index</a>.</p>
+        <p>Any SaaS vendor that is incorporated in the United States, has its principal operations in the United States, or is a subsidiary of a US parent company is subject to the CLOUD Act. This includes virtually all of the dominant SaaS tools used by Canadian organizations: Microsoft 365, Google Workspace, Salesforce, Slack, Zoom, Dropbox, HubSpot, AWS, Intuit (QuickBooks), Adobe, Atlassian, and hundreds more. Upper Harbour tracks <strong>789 SaaS tools</strong> by parent jurisdiction and CLOUD Act status in the <a href="/tools" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Sovereignty Index</a>.</p>
 
         <h3>See how specific tools score</h3>
         <p>Each tool in the Sovereignty Index receives a risk score based on parent jurisdiction, CLOUD Act exposure, Canadian data residency options, and encryption architecture:</p>
         <p style="line-height:2.2;">
-          <a href="/tools/dropbox" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3);">Dropbox</a> <span class="badge red" style="font-size:11px;">8.8 / 10</span> ·
-          <a href="/tools/quickbooks" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3);">QuickBooks</a> <span class="badge red" style="font-size:11px;">8.3 / 10</span> ·
-          <a href="/tools/hubspot" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3);">HubSpot</a> <span class="badge amber" style="font-size:11px;">6.2 / 10</span> ·
-          <a href="/tools/shopify" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3);">Shopify</a> <span class="badge green" style="font-size:11px;">2.1 / 10</span>
+          <a href="/tools/dropbox" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Dropbox</a> <span class="badge red" style="font-size:11px;">8.8 / 10</span> ·
+          <a href="/tools/quickbooks" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">QuickBooks</a> <span class="badge red" style="font-size:11px;">8.3 / 10</span> ·
+          <a href="/tools/hubspot" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">HubSpot</a> <span class="badge amber" style="font-size:11px;">6.2 / 10</span> ·
+          <a href="/tools/shopify" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Shopify</a> <span class="badge green" style="font-size:11px;">2.1 / 10</span>
         </p>
 
         <p>Even some tools that appear Canadian may be CLOUD Act exposed. A company incorporated in Canada but acquired by a US parent becomes subject to US jurisdiction through its parent. This is why understanding the full corporate ownership chain matters — not just the brand name.</p>
-        <p style="font-size:14px;color:var(--muted);margin-top:16px;">Look up any tool → <a href="/tools" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3);">Search the Sovereignty Index</a></p>
+        <p style="font-size:14px;color:var(--muted);margin-top:16px;">Look up any tool → <a href="/tools" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Search the Sovereignty Index</a></p>
       </div>
     </div>
 
@@ -402,7 +402,7 @@
     <h2>See if your SaaS stack is CLOUD Act exposed</h2>
     <p>HarbourScan maps every tool in your stack to its parent jurisdiction and flags CLOUD Act exposure. Free, browser-based, 10 minutes.</p>
     <a href="/harbourscan" class="cta-btn">Run a Free Scan →</a>
-    <p style="font-size:13px;color:var(--muted);margin-top:16px;">Look up a specific tool: <a href="/tools" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(60,184,176,0.3);">Search the Sovereignty Index →</a></p>
+    <p style="font-size:13px;color:var(--muted);margin-top:16px;">Look up a specific tool: <a href="/tools" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Search the Sovereignty Index →</a></p>
   </section>
 
 
