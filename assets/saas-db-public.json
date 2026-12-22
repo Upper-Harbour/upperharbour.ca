@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T02:03:35.972067+00:00",
-  "count": 789,
+  "generated_at": "2026-12-22T01:39:24.877851+00:00",
+  "count": 790,
   "fields": [
     "name",
     "parent",
@@ -11918,6 +11918,22 @@
         "technology"
       ],
       "slug": "disco"
+    },
+    {
+      "name": "Skyvern",
+      "parent": "Independent (Ikonomos Inc., doing business as Skyvern; US company, venture-backed, Y Combinator S23)",
+      "hq": "San Francisco, California, United States",
+      "jurisdiction": "United States",
+      "cloudAct": true,
+      "dataResidency": "US (AWS; region not published)",
+      "risk": "exposed",
+      "category": "ai",
+      "industries": [
+        "technology",
+        "software",
+        "ai"
+      ],
+      "slug": "skyvern"
     }
   ]
 }

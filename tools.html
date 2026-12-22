@@ -11,13 +11,13 @@
   gtag('config', 'G-3KSW0FVBL1');
 </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Canadian Technology Sovereignty Index — 789 Tools Mapped by Jurisdiction | Upper Harbour</title>
-  <meta name="description" content="Search 789 SaaS and cloud infrastructure tools mapped to parent jurisdiction, CLOUD Act exposure, and Canadian data residency. The definitive sovereignty lookup for Law 25 and PIPEDA compliance." />
+  <title>Canadian Technology Sovereignty Index — 790 Tools Mapped by Jurisdiction | Upper Harbour</title>
+  <meta name="description" content="Search 790 SaaS and cloud infrastructure tools mapped to parent jurisdiction, CLOUD Act exposure, and Canadian data residency. The definitive sovereignty lookup for Law 25 and PIPEDA compliance." />
   <link rel="canonical" href="https://www.upperharbour.ca/tools" />
   <link rel="icon" type="image/x-icon" href="/favicon.ico" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
-  <meta property="og:title" content="Canadian Technology Sovereignty Index — 789 Tools Mapped by Jurisdiction" />
-  <meta property="og:description" content="Search 789 SaaS and cloud infrastructure tools mapped to parent jurisdiction, CLOUD Act exposure, and Canadian data residency. Free sovereignty lookup." />
+  <meta property="og:title" content="Canadian Technology Sovereignty Index — 790 Tools Mapped by Jurisdiction" />
+  <meta property="og:description" content="Search 790 SaaS and cloud infrastructure tools mapped to parent jurisdiction, CLOUD Act exposure, and Canadian data residency. Free sovereignty lookup." />
   <meta property="og:image" content="https://www.upperharbour.ca/assets/og-image.png" />
   <meta property="og:url" content="https://www.upperharbour.ca/tools" />
   <meta property="og:type" content="website" />
@@ -186,7 +186,7 @@
     "@context": "https://schema.org",
     "@type": "WebApplication",
     "name": "Canadian Technology Sovereignty Index — Tool Lookup",
-    "description": "Search 789 tools to check parent jurisdiction, CLOUD Act exposure status, and Canadian data residency availability. Free, instant lookup.",
+    "description": "Search 790 tools to check parent jurisdiction, CLOUD Act exposure status, and Canadian data residency availability. Free, instant lookup.",
     "url": "https://www.upperharbour.ca/tools",
     "applicationCategory": "BusinessApplication",
     "operatingSystem": "Web",
@@ -290,7 +290,7 @@
         <div class="lookup-gate-eyebrow">5 / 5 tools previewed</div>
         <h2 class="lookup-gate-title">Unlock the full Sovereignty Index.</h2>
         <p class="lookup-gate-body">
-          Enter your email and we'll send you a one-time link to unlock the full database — <strong style="color:var(--ice);font-weight:600;">789 tools</strong>, hand-classified against CLOUD Act exposure, parent jurisdiction, and Canadian data residency — on this browser. No password, no account.
+          Enter your email and we'll send you a one-time link to unlock the full database — <strong style="color:var(--ice);font-weight:600;">790 tools</strong>, hand-classified against CLOUD Act exposure, parent jurisdiction, and Canadian data residency — on this browser. No password, no account.
         </p>
         <form class="lookup-gate-form" id="lookupGateForm" onsubmit="submitLookupGate(event)">
           <input type="email" id="lookupGateEmail" placeholder="you@yourorg.ca" required autocomplete="email" />
@@ -526,7 +526,7 @@
     // view; users see vendor + parent + jurisdiction + CLOUD-Act
     // boolean, but not Upper Harbour's editorial risk call.
     //
-    // Public snapshot at /assets/saas-db-public.json: all 789 tools
+    // Public snapshot at /assets/saas-db-public.json: all 790 tools
     // with the `risk` classification visible. The `note` field
     // (research methodology + classification reasoning — the actual
     // editorial layer) is stripped from this snapshot and only
@@ -733,7 +733,7 @@
       t.classList.add('visible');
       setTimeout(function() { t.classList.remove('visible'); }, 3200);
     }
-    // Fetch the full 789-tool snapshot from /api/snapshot using the
+    // Fetch the full 790-tool snapshot from /api/snapshot using the
     // access_token in localStorage as Bearer credentials. Replaces
     // the in-memory saasDB and re-renders. No-op if no access_token
     // (anonymous visitors stay on the 8-tool featured slice).
@@ -762,7 +762,7 @@
           if (!data || !Array.isArray(data.tools)) return false;
           window.saasDB = data.tools;
           // Re-render with the full dataset so search, filters, and
-          // featured cards now resolve against all 789 tools.
+          // featured cards now resolve against all 790 tools.
           if (typeof renderFeatured === 'function') renderFeatured();
           if (typeof render === 'function') render();
           return true;
@@ -798,7 +798,7 @@
             _setUnlocked();
             // Store the long-lived access_token returned by the
             // server. Used as Bearer on /api/snapshot calls so this
-            // browser can fetch the full 789-tool dataset on every
+            // browser can fetch the full 790-tool dataset on every
             // future visit without re-prompting the visitor.
             if (res.access_token) {
               try {
@@ -816,7 +816,7 @@
             } catch (e) {}
             // Auto-expand the tool the visitor was originally
             // trying to open via the email link. saasDB is already
-            // loaded with all 789 + classifications (public
+            // loaded with all 790 + classifications (public
             // snapshot), so there's nothing to re-fetch.
             if (pendingTool && saasDB && saasDB.length) {
               var match = saasDB.find(function(t) {
