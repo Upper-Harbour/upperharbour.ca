@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enterprise Contract Readiness Check | Upper Harbour</title>
+  <meta name="description" content="Prototype for review." />
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,700;0,6..72,900;1,6..72,400;1,6..72,700&family=DM+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/site.css" />
+<style>
+    .meth-hero{padding:140px 52px 48px;max-width:820px;margin:0 auto}
+    .meth-hero .breadcrumb{font-size:12px;color:var(--muted);margin-bottom:24px}.breadcrumb a{color:var(--teal);text-decoration:none}
+    .meth-hero h1{font-family:var(--display);font-size:clamp(32px,5vw,48px);font-weight:900;color:var(--ice);line-height:1.1;letter-spacing:-0.5px;margin-bottom:20px}
+    .meth-hero h1 em{font-style:italic;font-weight:700;color:var(--gold)}
+    .meth-hero .intro a{color:var(--teal);text-decoration:none}
+    .meth-hero .intro{font-size:17px;color:var(--slate);line-height:1.72;max-width:660px;margin-bottom:12px}
+    .meth-hero .meta{font-size:12px;color:var(--muted)}
+
+    .meth-body{max-width:820px;margin:0 auto;padding:0 52px 80px}
+    .meth-body h2{font-family:var(--display);font-size:28px;font-weight:700;color:var(--ice);margin:48px 0 16px;line-height:1.2}
+    .meth-body h3{font-family:var(--display);font-size:20px;font-weight:700;color:var(--ice);margin:32px 0 12px;line-height:1.25}
+    .meth-body p{font-size:15px;color:var(--slate);line-height:1.8;margin-bottom:16px}
+    .meth-body strong{color:var(--ice);font-weight:600}
+    .meth-body a{color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3)}
+
+    .principle-box{background:var(--surface);border:1px solid var(--border-md);border-radius:4px;padding:24px 28px;margin:32px 0}
+    .principle-box .label{font-family:DM Sans,system-ui,sans-serif;font-size:13px;font-weight:700;color:var(--teal);margin-bottom:8px}
+    .principle-box p{font-size:15px;color:var(--ice);line-height:1.7;margin-bottom:0;font-weight:500}
+
+    .tier-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:32px 0}
+    .tier-card{background:var(--surface);border:1px solid var(--border-md);border-radius:8px;padding:24px;border-top:3px solid}
+    .tier-card.exposed{border-top-color:var(--red)}.tier-card.review{border-top-color:var(--gold)}.tier-card.non-exposed{border-top-color:var(--slate)}.tier-card.canadian{border-top-color:var(--teal)}
+    .tier-name{font-family:DM Sans,system-ui,sans-serif;font-size:13px;font-weight:700;margin-bottom:8px}
+    .tier-name.exposed{color:var(--red)}.tier-name.review{color:var(--gold)}.tier-name.non-exposed{color:var(--slate)}.tier-name.canadian{color:var(--teal)}
+    .tier-def{font-size:14px;color:var(--ice);font-weight:600;margin-bottom:8px;line-height:1.4}
+    .tier-desc{font-size:13px;color:var(--muted);line-height:1.65}
+    .tier-examples{font-size:12px;color:var(--slate);margin-top:8px;font-style:italic}
+
+    .decision-tree{background:var(--surface);border:1px solid var(--border-md);border-radius:8px;padding:36px;margin:32px 0;font-family:DM Sans,system-ui,sans-serif;font-size:13px;color:var(--slate);line-height:2.4;white-space:pre-wrap}
+    .decision-tree .q{color:var(--ice);font-weight:600}
+    .decision-tree .yes{color:var(--teal)}.decision-tree .no{color:var(--red)}
+    .decision-tree .result{font-weight:700;padding:2px 8px;border-radius:3px;font-size:11px;letter-spacing:0.06em}
+    .decision-tree .r-exposed{background:var(--red-dim);color:var(--red)}
+    .decision-tree .r-review{background:var(--gold-dim);color:var(--gold)}
+    .decision-tree .r-non{background:rgba(138,157,176,0.1);color:var(--slate)}
+    .decision-tree .r-cdn{background:var(--teal-dim);color:var(--teal)}
+
+    .juris-table{width:100%;border-collapse:collapse;margin:24px 0;font-size:13px}
+    .juris-table th{font-family:DM Sans,system-ui,sans-serif;font-size:13px;font-weight:700;color:var(--muted);text-align:left;padding:10px 12px;border-bottom:2px solid var(--border-md)}
+    .juris-table td{padding:12px;border-bottom:1px solid var(--border);color:var(--slate);vertical-align:top}
+    .juris-table tr:hover td{background:rgba(61,181,163,0.03)}
+    .juris-table .country{color:var(--ice);font-weight:600}
+
+    .score-section{margin:48px 0}
+    .score-factors{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0}
+    .score-factor{background:var(--surface);border:1px solid var(--border-md);border-radius:6px;padding:20px;text-align:center}
+    .score-factor-name{font-family:DM Sans,system-ui,sans-serif;font-size:13px;font-weight:600;color:var(--teal);margin-bottom:6px}
+    .score-factor-desc{font-size:12px;color:var(--muted);line-height:1.5}
+
+    @media(max-width:768px){
+      .meth-hero{padding:100px 20px 40px}
+      .meth-body{padding:0 20px 60px}
+      .tier-grid{grid-template-columns:1fr}
+      .score-factors{grid-template-columns:1fr}
+      .decision-tree{padding:20px;font-size:11px;overflow-x:auto}
+    }
+</style>
+
+<style>
+.rc-wrap{max-width:760px;margin:0 auto;padding:150px 28px 96px}
+.rc-wrap h1{font-family:var(--display);font-size:clamp(32px,4.6vw,48px);font-weight:900;color:var(--ice);line-height:1.1;letter-spacing:-0.6px;margin:0 0 20px}
+.rc-lead{font-size:17px;color:var(--slate);line-height:1.7;margin:0 0 10px}
+.rc-note{font-size:14px;color:var(--muted);margin:0 0 44px}
+.rc-q{border-top:1px solid var(--border-md);padding:26px 0}
+.rc-q legend{font-size:16px;font-weight:700;color:var(--ice);line-height:1.45;padding:0;margin-bottom:14px}
+.rc-q fieldset{border:0;padding:0;margin:0}
+.rc-opts{display:flex;flex-wrap:wrap;gap:10px}
+.rc-opts label{cursor:pointer}
+.rc-opts input{position:absolute;opacity:0;pointer-events:none}
+.rc-opts span{display:inline-block;font-size:14px;color:var(--slate);border:1px solid var(--border-md);border-radius:4px;padding:10px 16px;transition:border-color .15s,color .15s,background .15s}
+.rc-opts input:checked+span{border-color:var(--teal);color:var(--ice);background:var(--teal-dim)}
+.rc-opts input:focus-visible+span{outline:2px solid var(--teal);outline-offset:2px}
+.rc-actions{border-top:1px solid var(--border-md);padding-top:28px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.rc-btn{font-family:var(--body);font-size:14px;font-weight:700;color:#fff;background:var(--teal);border:0;border-radius:4px;padding:14px 26px;cursor:pointer;text-decoration:none;display:inline-block}
+.rc-btn.ghost{background:transparent;color:var(--ice);border:1px solid var(--border-md)}
+.rc-msg{font-size:14px;color:var(--gold)}
+#rc-result{display:none;margin-top:56px}
+#rc-result h2{font-family:var(--display);font-size:30px;font-weight:700;color:var(--ice);margin:0 0 8px}
+.rc-date{font-size:13px;color:var(--muted);margin:0 0 30px}
+.rc-group{border-top:1px solid var(--border-md);padding:24px 0}
+.rc-group h3{font-size:16px;font-weight:700;color:var(--ice);margin:0 0 12px}
+.rc-group ul{margin:0;padding-left:20px}
+.rc-group li{font-size:15px;color:var(--slate);line-height:1.65;margin-bottom:9px}
+.rc-group a{color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3)}
+.rc-small{font-size:13px;color:var(--muted);line-height:1.65;margin:22px 0 0}
+.rc-cta{border:1px solid var(--border-md);border-radius:8px;background:var(--surface);padding:28px;margin-top:34px}
+.rc-cta h3{font-size:16px;font-weight:700;color:var(--ice);margin:0 0 8px}
+.rc-cta p{font-size:14px;color:var(--slate);line-height:1.65;margin:0 0 16px}
+@media print{
+  nav,footer,.rc-form,.rc-actions,.rc-cta .rc-btn,.rc-print{display:none!important}
+  body{background:#fff!important}
+  .rc-wrap{padding:0;max-width:none}
+  .rc-wrap h1,#rc-result h2,.rc-group h3,.rc-cta h3{color:#000!important}
+  .rc-group li,.rc-lead,.rc-date,.rc-small,.rc-cta p{color:#222!important}
+  .rc-group,.rc-cta{border-color:#bbb!important;background:#fff!important}
+  .rc-group a{color:#000!important}
+  #rc-result{margin-top:0}
+}
+</style>
+</head>
+<body>
+  <nav>
+    <a href="/" class="nav-logo" aria-label="Upper Harbour home">
+      <svg aria-hidden="true" width="28" height="28" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+        <defs><linearGradient id="hg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1C4F5E"/><stop offset="100%" stop-color="#32A8A4"/></linearGradient></defs>
+        <path d="M 0,0 L 80,0 L 80,54 Q 80,80 54,80 L 26,80 Q 0,80 0,54 Z M 20,0 L 60,0 L 60,48 Q 60,64 40,64 Q 20,64 20,48 Z" fill="#EAF0F4" fill-rule="evenodd"/>
+        <path d="M 20,17 L 33,28 L 60,10 L 60,48 Q 60,64 40,64 Q 20,64 20,48 Z" fill="url(#hg)"/>
+      </svg>
+      <span style="display:inline-flex;align-items:baseline;gap:0"><span class="nav-upper">Upper</span><span class="nav-harbour">Harbour</span></span>
+    </a>
+    <div class="nav-links"><a href="/tools" class="nav-link">Software Index</a><a href="/research" class="nav-link">Research</a><a href="/pricing" class="nav-link">Services &amp; pricing</a><a href="/founder" class="nav-link">About</a><a href="/vendors" class="nav-link">For vendors</a><a href="/harbourscan" class="nav-cta">Check your software</a></div>
+    <button class="nav-hamburger" onclick="document.body.classList.toggle('nav-mobile-open')" aria-label="Menu">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#8A9DB0" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </nav>
+  <main class="rc-wrap">
+    <h1>Are your customer contracts ready for enterprise sales?</h1>
+    <p class="rc-lead">Larger customers will often ask for more than a subscription agreement. Find out which documents and questions you should have ready before you enter negotiations.</p>
+    <p class="rc-note">Free. No account or confidential documents required.</p>
+    <div class="rc-form"><div class="rc-q"><fieldset><legend>1. Who are you selling to?</legend><div class="rc-opts"><label><input type="radio" name="q1" value="business"><span>A private business</span></label><label><input type="radio" name="q1" value="public"><span>A public body</span></label><label><input type="radio" name="q1" value="supplier"><span>A supplier to the public sector</span></label></div></fieldset></div><div class="rc-q"><fieldset><legend>2. Whose agreement is on the table?</legend><div class="rc-opts"><label><input type="radio" name="q2" value="own"><span>Our own customer agreement</span></label><label><input type="radio" name="q2" value="theirs"><span>The customer's agreement</span></label><label><input type="radio" name="q2" value="none"><span>Nothing yet</span></label></div></fieldset></div><div class="rc-q"><fieldset><legend>3. Will you process personal information on the customer's behalf?</legend><div class="rc-opts"><label><input type="radio" name="q3" value="yes"><span>Yes</span></label><label><input type="radio" name="q3" value="no"><span>No</span></label><label><input type="radio" name="q3" value="unsure"><span>Not sure</span></label></div></fieldset></div><div class="rc-q"><fieldset><legend>4. Do you have a data processing agreement or equivalent terms?</legend><div class="rc-opts"><label><input type="radio" name="q4" value="yes"><span>Yes</span></label><label><input type="radio" name="q4" value="draft"><span>In progress</span></label><label><input type="radio" name="q4" value="no"><span>No</span></label></div></fieldset></div><div class="rc-q"><fieldset><legend>5. Do you rely on third-party hosting, integration or AI providers?</legend><div class="rc-opts"><label><input type="radio" name="q5" value="yes"><span>Yes</span></label><label><input type="radio" name="q5" value="ai"><span>Yes, including AI providers</span></label><label><input type="radio" name="q5" value="no"><span>No</span></label></div></fieldset></div><div class="rc-q"><fieldset><legend>6. Has the customer asked for specific storage or processing locations?</legend><div class="rc-opts"><label><input type="radio" name="q6" value="yes"><span>Yes</span></label><label><input type="radio" name="q6" value="no"><span>No</span></label><label><input type="radio" name="q6" value="unsure"><span>Not yet clear</span></label></div></fieldset></div><div class="rc-q"><fieldset><legend>7. Have you defined what you may do with customer data, including AI training and product improvement?</legend><div class="rc-opts"><label><input type="radio" name="q7" value="yes"><span>Yes</span></label><label><input type="radio" name="q7" value="partly"><span>Partly</span></label><label><input type="radio" name="q7" value="no"><span>No</span></label></div></fieldset></div><div class="rc-q"><fieldset><legend>8. Can you point to your obligations on security incidents, subcontractor changes and the return or deletion of data?</legend><div class="rc-opts"><label><input type="radio" name="q8" value="yes"><span>Yes</span></label><label><input type="radio" name="q8" value="some"><span>Some of them</span></label><label><input type="radio" name="q8" value="no"><span>No</span></label></div></fieldset></div></div>
+    <div class="rc-actions"><button type="button" class="rc-btn" id="rc-go">Show my checklist</button><span class="rc-msg" id="rc-msg" role="status"></span></div>
+    <section id="rc-result" aria-live="polite">
+      <h2>Your checklist</h2>
+      <p class="rc-date" id="rc-date"></p>
+      <div id="rc-groups"></div>
+      <p class="rc-small">This checklist is general information based on your answers. It is not legal advice, and completing it does not establish that your contracts or product comply with any law.</p>
+      <p class="rc-print" style="margin-top:22px"><button type="button" class="rc-btn ghost" id="rc-print">Print or save as PDF</button></p>
+      <div class="rc-cta">
+        <h3>Have a customer agreement in front of you?</h3>
+        <p>Ember Legal reviews and drafts SaaS agreements, master services agreements and data processing terms. Get a clear scope and quote before work begins.</p>
+        <a class="rc-btn" href="https://www.emberlegal.ca/services/saas-agreement-review" target="_blank" rel="noopener">Request a review →</a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <div class="footer-logo"><svg width="22" height="22" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="hg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1C4F5E"/><stop offset="100%" stop-color="#32A8A4"/></linearGradient></defs><path d="M 0,0 L 80,0 L 80,54 Q 80,80 54,80 L 26,80 Q 0,80 0,54 Z M 20,0 L 60,0 L 60,48 Q 60,64 40,64 Q 20,64 20,48 Z" fill="#EAF0F4" fill-rule="evenodd"/><path d="M 20,17 L 33,28 L 60,10 L 60,48 Q 60,64 40,64 Q 20,64 20,48 Z" fill="url(#hg2)"/></svg><span style="display:inline-flex;align-items:baseline;gap:0"><span style="font-size:14px;font-weight:400;color:var(--slate);font-family:var(--body)">Upper</span><span style="font-size:14px;font-weight:800;color:var(--ice);letter-spacing:-0.5px;margin-left:4px;font-family:var(--body)">Harbour</span></span></div>
+        <p class="footer-desc">Technology risk and data sovereignty intelligence. Upper Harbour researches who owns the software Canadian organizations use, where their customers&rsquo; information is stored and which countries&rsquo; laws may apply.</p>
+<p class="footer-desc" style="margin-top:14px;font-size:12px;line-height:1.6;">Upper Harbour is an independent technology-intelligence and research platform founded by Joshua van Es, who also practises business and technology law through <a href="https://www.emberlegal.ca" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;border-bottom:1px solid rgba(107,123,141,0.3);">Ember Legal</a>. Upper Harbour&rsquo;s research is provided for informational purposes. Legal services are provided separately by Ember Legal.</p>
+      </div>
+      <div>
+        <div class="footer-col-title">Platform</div>
+        <ul class="footer-links">
+          <li><a href="/harbourscan">HarbourScan</a></li>
+          <li><a href="/tools">Sovereignty Index</a></li>
+          <li><a href="/signals">Signals</a></li>
+          <li><a href="/research">Research</a></li>
+          <li><a href="/methodology">Methodology</a></li>
+          <li><a href="/resources">Compliance Guides</a></li>
+          <li><a href="/consulting">Consulting</a></li>
+          <li><a href="/vendors">Vendors</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">About</div>
+        <ul class="footer-links">
+          <li><a href="/founder">Founder</a></li>
+          <li><a href="https://joshuavanes.ca" target="_blank">joshuavanes.ca</a></li>
+          <li><a href="https://www.linkedin.com/company/upper-harbour/" target="_blank">LinkedIn</a></li>
+          <li><a href="mailto:josh@upperharbour.ca">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">&copy; 2026 Upper Harbour. All rights reserved. &middot; <a href="/privacy" style="color:var(--muted);text-decoration:none;border-bottom:1px solid rgba(107,123,141,0.3);">Privacy</a> &middot; <a href="/terms" style="color:var(--muted);text-decoration:none;border-bottom:1px solid rgba(107,123,141,0.3);">Terms</a></span>
+    </div>
+  </footer>
+
+<script>
+(function(){
+  var OPC='https://www.priv.gc.ca/en/privacy-topics/privacy-for-businesses/appropriate-handling-of-personal-information/gd_third-party_202609/';
+  var OUT='https://www.priv.gc.ca/en/privacy-topics/employers-and-employees/outsourcing/02_05_d_57_os_01/';
+  function val(n){var e=document.querySelector('input[name="'+n+'"]:checked');return e?e.value:null}
+  function build(a){
+    var docs=[],ask=[],verify=[],src=[],law=[];
+    // Documents to assemble
+    if(a.q2==='own'||a.q2==='none') docs.push('Your current customer agreement or terms of service, with the order form the customer will sign.');
+    if(a.q2==='theirs') docs.push('The customer\u2019s agreement and every schedule, policy and linked document it incorporates, in the versions that will apply.');
+    if(a.q3!=='no'){
+      if(a.q4==='yes') docs.push('Your data processing agreement, and a note of when it was last compared with how the product works today.');
+      else docs.push('Data processing terms. Larger customers will usually ask for them, and may send their own if you have none.');
+      docs.push('A plain description of the personal information you handle for customers and what you do with it.');
+    }
+    if(a.q5!=='no') docs.push('A current list of the hosting, integration'+(a.q5==='ai'?', AI':'')+' and other providers that touch customer data, with the location of each.');
+    docs.push('Your security documentation: a summary of safeguards, any independent audit report, and your incident response procedure.');
+    if(a.q1!=='business') docs.push('Any procurement questionnaire or privacy assessment the '+(a.q1==='public'?'public body':'public-sector customer')+' has asked you to complete, and your earlier answers to similar ones.');
+    // Questions to resolve
+    if(a.q2==='theirs') ask.push('Which document governs if the customer\u2019s terms and your order form disagree?');
+    if(a.q2==='none') ask.push('Will the deal be done on your paper or the customer\u2019s? The answer changes how much of the negotiation is yours to lead.');
+    if(a.q3==='unsure') ask.push('Does the product store or process information about identifiable people for the customer? Settle this first; most of the other questions depend on it.');
+    if(a.q6!=='no') ask.push('What exactly is the location request: storage at rest, processing, backups, support access, or all of them? '+(a.q6==='unsure'?'Ask before the contract arrives.':'Each is a separate commitment.'));
+    if(a.q7!=='yes') ask.push('What will you be permitted to do with customer data beyond providing the service, including product improvement and training AI models?');
+    if(a.q8!=='yes') ask.push('How quickly must you notify the customer of a security incident, and does the clock start on suspicion or on confirmation?');
+    if(a.q8!=='yes') ask.push('What notice must you give before adding or replacing a subcontractor, and can the customer object?');
+    if(a.q8!=='yes') ask.push('When the contract ends, in what format and within what period will you return or delete the customer\u2019s data?');
+    if(a.q1!=='business') ask.push('Which privacy statute governs the customer, and what does it require the customer to obtain from you in writing?');
+    ask.push('What is your liability cap, and does it apply to confidentiality and data protection obligations?');
+    // Commitments to verify
+    if(a.q6!=='no') verify.push('Every location you are asked to promise, against where data is actually stored, processed, backed up and accessed by support staff.');
+    if(a.q5!=='no') verify.push('Your providers\u2019 own terms: you cannot promise a customer more than the companies you depend on have promised you.');
+    if(a.q5==='ai') verify.push('What your AI providers retain, whether they may train on it, and whether your customer-facing terms say the same thing.');
+    if(a.q7!=='yes') verify.push('Any statement about data use in your sales material or website, against what the product and your analytics really do.');
+    verify.push('Availability and support commitments, against your recent uptime and the hours your team can realistically cover.');
+    if(a.q3!=='no') verify.push('Your ability to find, export and delete one customer\u2019s data on request, tested before you agree to a deadline for it.');
+    // Sources
+    src.push('<a href="'+OPC+'" target="_blank" rel="noopener">Office of the Privacy Commissioner of Canada: Guidance on assessing third-party service providers</a>. It sets out what your customers are being told to ask of providers like you.');
+    src.push('<a href="'+OUT+'" target="_blank" rel="noopener">Office of the Privacy Commissioner of Canada: outsourcing and accountability for personal information transferred for processing</a>.');
+    if(a.q5!=='no'||a.q6!=='no') src.push('<a href="/tools">The Sovereignty Index</a>, for the ownership and data location of the providers you rely on.');
+    // Lawyer
+    if(a.q2==='theirs') law.push('The customer\u2019s agreement itself, before you respond to it.');
+    if(a.q3!=='no'&&a.q4!=='yes') law.push('Data processing terms, drafted or reviewed against how the product works.');
+    if(a.q1!=='business') law.push('Public-sector privacy and procurement requirements that the customer must pass down to you.');
+    if(a.q6==='yes') law.push('Any contractual commitment about where data will be stored or processed.');
+    if(a.q5==='ai'||a.q7!=='yes') law.push('Clauses on permitted data use and AI training.');
+    law.push('Limits of liability and indemnities, particularly where they are uncapped for data incidents.');
+    return [['Documents to assemble',docs],['Questions to resolve before signing',ask],['Commitments to verify against how the product works',verify],['General guidance and official sources',src],['Items that may warrant a lawyer\u2019s review',law]];
+  }
+  document.getElementById('rc-go').addEventListener('click',function(){
+    var a={},missing=0;['q1','q2','q3','q4','q5','q6','q7','q8'].forEach(function(k){a[k]=val(k);if(!a[k])missing++});
+    var msg=document.getElementById('rc-msg');
+    if(missing){msg.textContent=missing+(missing===1?' question is':' questions are')+' still unanswered.';return}
+    msg.textContent='';
+    var html='';build(a).forEach(function(g){html+='<div class="rc-group"><h3>'+g[0]+'</h3><ul>'+g[1].map(function(i){return '<li>'+i+'</li>'}).join('')+'</ul></div>'});
+    document.getElementById('rc-groups').innerHTML=html;
+    document.getElementById('rc-date').textContent='Prepared '+new Date().toLocaleDateString('en-CA',{year:'numeric',month:'long',day:'numeric'})+'. Nothing you entered has left this page.';
+    var r=document.getElementById('rc-result');r.style.display='block';r.scrollIntoView({behavior:'smooth',block:'start'});
+  });
+  document.getElementById('rc-print').addEventListener('click',function(){window.print()});
+})();
+</script>
+
+</body>
+</html>
