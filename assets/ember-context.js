@@ -226,7 +226,7 @@
     if(b){
       var k=b.getAttribute('data-k'),v=b.getAttribute('data-v');
       s[k]=v; for(var i=ORDER.indexOf(k)+1;i<ORDER.length;i++) delete s[ORDER[i]];
-      if(!engaged){engaged=true; if(typeof gtag==='function') gtag('event','harbourscan_context_engaged');}
+      if(!engaged){engaged=true; if(typeof gtag==='function') gtag('event','harbourscan_context_engaged',{reason:s.reason});}
       render();
       var n=root.querySelector('button[data-k="'+k+'"][data-v="'+v+'"]'); if(n) n.focus();
       return;
