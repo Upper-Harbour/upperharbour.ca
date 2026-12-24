@@ -320,7 +320,7 @@
       <div class="bento-cell b-red"><div class="bento-label">CLOUD Act Status</div><div class="bento-value"><span class="badge red">✗ Exposed (structurally)</span></div></div>
       <div class="bento-cell b-green"><div class="bento-label">Canadian Regions</div><div class="bento-value"><span class="badge green">✓ ca-central-1 + ca-west-1</span></div></div>
       <div class="bento-cell b-green"><div class="bento-label">Encryption</div><div class="bento-value"><span class="badge green">✓ Customer-Managed Keys</span></div></div>
-      <div class="bento-cell b-grey"><div class="bento-label">TIA / PIA Required</div><div class="bento-value"><span class="badge amber">⚠ Depends on config</span></div></div>
+      <div class="bento-cell b-grey"><div class="bento-label">Privacy assessment</div><div class="bento-value">Depends on the organization and intended use.</div></div>
       <div class="bento-cell b-green"><div class="bento-label">Service Type</div><div class="bento-value">IaaS — you control the data</div></div>
     </div>
 
@@ -360,6 +360,8 @@
         <p>Many Canadian SaaS companies host on AWS ca-central-1. When a vendor says "data is stored in Canada," they often mean it's on AWS Montr&eacute;al. This is legitimate Canadian data residency — but the CLOUD Act exposure exists through AWS as the underlying infrastructure provider. This creates a layered jurisdiction question that organizations should document in their TIAs. Tools like <a href="/tools/hootsuite" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Hootsuite</a>, <a href="/tools/freshbooks" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">FreshBooks</a>, and <a href="/tools/clio" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Clio</a> all run on public cloud infrastructure.</p>
 
         <h3>Quebec Law 25</h3>
+        <p>Quebec&rsquo;s private-sector privacy legislation requires an enterprise to conduct a privacy impact assessment in connection with certain information technology projects involving personal information. A separate assessment requirement applies before personal information is communicated outside Quebec or certain activities involving that information are entrusted to a person or organization outside Quebec.</p>
+        <p>In assessing AWS, organizations should establish where personal information is stored, processed and accessed, the parties involved and the contractual safeguards governing those arrangements.</p>
         <p>The <a href="/resources/transfer-impact-assessments-law-25" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">TIA</a> for AWS should document: specific region configuration (ca-central-1 and/or ca-west-1), encryption architecture and key management approach, which services are in use and whether any are global, whether AI services process Canadian data, and the shared responsibility model's implications. AWS provides extensive compliance documentation via AWS Artifact. Upper Harbour provides <a href="/comply" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">compliance-ready TIA documentation</a> starting at $99.</p>
 
         <h3>Alberta POPA &amp; BC FIPPA</h3>

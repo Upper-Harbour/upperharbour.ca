@@ -320,7 +320,7 @@
       <div class="bento-cell b-red"><div class="bento-label">CLOUD Act Status</div><div class="bento-value"><span class="badge red">✗ Exposed</span></div></div>
       <div class="bento-cell b-green"><div class="bento-label">Canadian Data Residency</div><div class="bento-value"><span class="badge amber">⚠ Toronto + Quebec City</span></div></div>
       <div class="bento-cell b-amber"><div class="bento-label">Encryption</div><div class="bento-value"><span class="badge amber">⚠ AES-256 / Enterprise BYOK</span></div></div>
-      <div class="bento-cell b-grey"><div class="bento-label">TIA / PIA Required</div><div class="bento-value"><span class="badge red">Yes — signed contracts</span></div></div>
+      <div class="bento-cell b-grey"><div class="bento-label">Privacy assessment</div><div class="bento-value">Depends on the organization and intended use.</div></div>
       <div class="bento-cell b-red"><div class="bento-label">Data Sensitivity</div><div class="bento-value">Executed legal agreements</div></div>
     </div>
 
@@ -354,10 +354,14 @@
         <p>DocuSign has expanded beyond e-signatures into Intelligent Agreement Management (IAM) and Contract Lifecycle Management (CLM). IAM uses AI for contract analysis, risk assessment, and clause extraction. CLM manages full contract lifecycles from drafting to archiving. These features process contract content through AI models — organizations should verify where this processing occurs and whether it constitutes additional cross-border transfers beyond the configured data region.</p>
 
         <h3>Quebec Law 25</h3>
-        <p>Quebec organizations must complete a <a href="/resources/transfer-impact-assessments-law-25" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Transfer Impact Assessment</a> for DocuSign. Given the sensitivity of signed legal agreements, this TIA warrants thorough analysis. Document: Canadian data residency is configured, user metadata may still be globally replicated, BYOK status (enterprise only), and what categories of agreements flow through DocuSign. Upper Harbour provides <a href="/comply" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">compliance-ready TIA documentation</a> starting at $99.</p>
+        <p>Quebec&rsquo;s private-sector privacy legislation requires an enterprise to conduct a privacy impact assessment in connection with certain information technology projects involving personal information. A separate assessment requirement applies before personal information is communicated outside Quebec or certain activities involving that information are entrusted to a person or organization outside Quebec.</p>
+        <p>In assessing DocuSign, organizations should establish where personal information is stored, processed and accessed, the parties involved and the contractual safeguards governing those arrangements.</p>
+        <p>Given the sensitivity of signed legal agreements, this TIA warrants thorough analysis. Document: Canadian data residency is configured, user metadata may still be globally replicated, BYOK status (enterprise only), and what categories of agreements flow through DocuSign. Upper Harbour provides <a href="/comply" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">compliance-ready TIA documentation</a> starting at $99.</p>
 
         <h3>Alberta POPA</h3>
-        <p>Alberta public bodies using DocuSign for contracts involving personal information must complete a PIA. The Canadian data centres are a strong mitigation, but CLOUD Act exposure through the US parent must be documented. The <a href="/alberta-pia" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">PIA Research Tool</a> generates these answers automatically.</p>
+        <p>Alberta public bodies must conduct a privacy impact assessment in prescribed circumstances when introducing a new initiative or substantially changing an existing one involving personal information. Relevant considerations include the sensitivity of the information, the potential consequences of unauthorized disclosure and the use of innovative technology.</p>
+        <p>Whether the introduction of DocuSign requires an assessment will depend on the proposed implementation and the information involved.</p>
+        <p>The Canadian data centres are a strong mitigation, but CLOUD Act exposure through the US parent must be documented. The <a href="/alberta-pia" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">PIA Research Tool</a> generates these answers automatically.</p>
 
         <h3>Government procurement</h3>
         <p>For organizations handling government contracts, the presence of signed government agreements in a US-jurisdictional platform may conflict with procurement sovereignty requirements. This should be explicitly assessed. DocuSign's Canadian data centres help satisfy residency components, but the CLOUD Act exposure means foreign access to government contract terms remains possible.</p>

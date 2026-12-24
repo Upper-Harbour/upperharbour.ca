@@ -153,7 +153,7 @@
       .nav-upper, .nav-harbour { display: none; }
       .process-steps { grid-template-columns: 1fr; }
       [style*="grid-template-columns:repeat(4,1fr)"] { grid-template-columns: 1fr !important; }
-      .dash-grid { grid-template-columns: repeat(2, 1fr); }
+      .dash-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
     }
 
     /* ── Print: hide landing ───────────────────────────────────────── */
@@ -296,7 +296,7 @@
     .q-radio.selected { border-color: var(--teal); background: var(--teal-dim); color: var(--teal); }
 
     /* ── Dashboard (Step 4) ───────────────────────────────────────── */
-    .dash-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 32px; }
+    .dash-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 16px; margin-bottom: 32px; }
     .dash-stat { background: var(--navy); border: 1px solid var(--border-md); border-radius: 6px; padding: 20px; text-align: center; }
     .dash-stat-num { font-size: 36px; font-weight: 800; line-height: 1; }
     .dash-stat-label { font-size:13px; font-weight: 600; color: var(--muted); margin-top: 6px; }
@@ -366,7 +366,8 @@
       .progress-line { min-width: 8px; }
       .field-row { grid-template-columns: 1fr; }
       .q-checks { grid-template-columns: 1fr; }
-      .dash-grid { grid-template-columns: repeat(3, 1fr); }
+      .dash-grid { grid-template-columns: repeat(3, minmax(0,1fr)); gap: 10px; }
+      .dash-stat { padding: 16px 8px; min-width: 0; }
       .report-inner { padding: 24px; }
       .btn-row { flex-direction: column; }
       .stack-tally { flex-wrap: wrap; gap: 16px; }

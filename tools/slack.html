@@ -320,7 +320,7 @@
       <div class="bento-cell b-red"><div class="bento-label">CLOUD Act Status</div><div class="bento-value"><span class="badge red">✗ Exposed</span></div></div>
       <div class="bento-cell b-amber"><div class="bento-label">Canadian Data Residency</div><div class="bento-value"><span class="badge amber">⚠ Business+ / Enterprise</span></div></div>
       <div class="bento-cell b-amber"><div class="bento-label">Encryption</div><div class="bento-value"><span class="badge amber">⚠ EKM (Enterprise Grid)</span></div></div>
-      <div class="bento-cell b-grey"><div class="bento-label">TIA / PIA Required</div><div class="bento-value"><span class="badge red">Yes — Law 25 &amp; POPA</span></div></div>
+      <div class="bento-cell b-grey"><div class="bento-label">Privacy assessment</div><div class="bento-value">Depends on the organization and intended use.</div></div>
       <div class="bento-cell b-grey"><div class="bento-label">Acquisition</div><div class="bento-value">Salesforce $27.7B (2021)</div></div>
     </div>
 
@@ -350,16 +350,22 @@
         <p>Slack Connect allows channels shared between different organizations. When a Canadian organization shares a Slack Connect channel with a client or vendor, data from both organizations flows through Slack's US infrastructure. This creates a cross-border transfer not just for your own data, but potentially for your clients' personal information as well. Under <a href="/resources/transfer-impact-assessments-law-25" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Law 25</a>, each Slack Connect channel involving Quebec residents' personal information constitutes a cross-border transfer requiring assessment.</p>
 
         <h3>Quebec Law 25</h3>
-        <p>Quebec organizations must complete a <a href="/resources/transfer-impact-assessments-law-25" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Transfer Impact Assessment</a> for Slack. The assessment should document: US incorporation (Salesforce), CLOUD Act exposure, which data region the workspace actually uses (Canadian residency exists only on Business+ and Enterprise, and only if enabled), and the sensitivity of communications flowing through Slack. Upper Harbour provides <a href="/comply" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">compliance-ready TIA documentation</a> starting at $99.</p>
+        <p>Quebec&rsquo;s private-sector privacy legislation requires an enterprise to conduct a privacy impact assessment in connection with certain information technology projects involving personal information. A separate assessment requirement applies before personal information is communicated outside Quebec or certain activities involving that information are entrusted to a person or organization outside Quebec.</p>
+        <p>In assessing Slack, organizations should establish where personal information is stored, processed and accessed, the parties involved and the contractual safeguards governing those arrangements.</p>
+        <p>The assessment should document: US incorporation (Salesforce), CLOUD Act exposure, which data region the workspace actually uses (Canadian residency exists only on Business+ and Enterprise, and only if enabled), and the sensitivity of communications flowing through Slack. Upper Harbour provides <a href="/comply" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">compliance-ready TIA documentation</a> starting at $99.</p>
 
         <h3>Alberta POPA</h3>
-        <p>Alberta public bodies using Slack must complete a PIA. Internal communications frequently contain personal information about employees, clients, and citizens. The <a href="/alberta-pia" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">PIA Research Tool</a> generates these answers automatically.</p>
+        <p>Alberta public bodies must conduct a privacy impact assessment in prescribed circumstances when introducing a new initiative or substantially changing an existing one involving personal information. Relevant considerations include the sensitivity of the information, the potential consequences of unauthorized disclosure and the use of innovative technology.</p>
+        <p>Whether the introduction of Slack requires an assessment will depend on the proposed implementation and the information involved.</p>
+        <p>Internal communications frequently contain personal information about employees, clients, and citizens. The <a href="/alberta-pia" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">PIA Research Tool</a> generates these answers automatically.</p>
 
         <h3>AI features and data processing</h3>
         <p>Salesforce has integrated AI capabilities into Slack — search summarization, channel digests, and Agentforce integrations. These features process message content through AI models, raising questions about where processing occurs and how it interacts with data protection obligations. Organizations should verify whether opting out of AI processing is available on their plan tier.</p>
 
         <h3>BC FIPPA</h3>
-        <p>BC public bodies using Slack with sensitive personal information must complete a FIPPA privacy impact assessment. Slack's CLOUD Act exposure, and US hosting unless Canadian residency has been enabled on a Business+ or Enterprise plan, make the jurisdictional risk assessment particularly relevant. <a href="/resources/fippa-saas-compliance-bc-public-bodies" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Full FIPPA SaaS compliance guide →</a></p>
+        <p>British Columbia public bodies are required to conduct privacy impact assessments for new initiatives that have not previously been assessed and before implementing significant changes to existing initiatives. Additional assessment requirements apply where sensitive personal information is disclosed for storage outside Canada.</p>
+        <p>In evaluating Slack, public bodies should consider the information involved, the available hosting arrangements and the circumstances in which information may be accessed from other jurisdictions.</p>
+        <p>Slack's CLOUD Act exposure, and US hosting unless Canadian residency has been enabled on a Business+ or Enterprise plan, make the jurisdictional risk assessment particularly relevant. <a href="/resources/fippa-saas-compliance-bc-public-bodies" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Full FIPPA SaaS compliance guide →</a></p>
       </div>
     </div>
 

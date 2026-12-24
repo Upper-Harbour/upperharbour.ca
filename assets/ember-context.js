@@ -49,22 +49,24 @@
   };
   var QA={q:'Do you already have an agreement to review?',o:[['received','Yes, we have received one.'],['prepare','We need one prepared.'],['negotiating','We\u2019re negotiating an existing agreement.'],['unsure','We\u2019re not sure yet.']]};
   var QO={q:'Who is joining the business?',o:[['cofounder','A co-founder.'],['investor','An investor.']]};
+  var QR={q:'Has the purchaser specified any of the following requirements?',o:[['storage','Canadian data storage.'],['processing','Canadian processing or support access.'],['ownership','Canadian ownership or control.'],['subcontractors','Restrictions on subcontractors.'],['docs','Privacy or security documentation.'],['unknown','We haven\u2019t established the requirements yet.']]};
   var QT={q:'When do you need to have this resolved?',o:[['days','Within the next few days.'],['weeks','Within two weeks.'],['month','Within a month.'],['later','More than a month from now.'],['none','There is no fixed deadline.']]};
 
   var UHV=['Upper Harbour assists suppliers in establishing where their products store and process information and preparing the supporting documentation requested by purchasers.','Procurement and vendor services','/vendors'];
   var UHI=['The Canadian Technology Sovereignty Index contains information on the ownership, jurisdiction and available hosting arrangements of individual software products.','Explore the Sovereignty Index','/tools'];
   var UHA=['Upper Harbour provides research and supporting documentation for professional advisers undertaking technology assessments on behalf of their clients.','Research and advisory services','/pricing#advisers'];
   var C={
-    c41:{h:'Reviewing your software agreement',p:['A provider may offer Canadian data storage without committing to it in your agreement. The availability of a Canadian hosting region also tells you relatively little about where information is processed, backed up or accessed by support personnel.','The order form, subscription agreement and data processing terms should be considered together.'],m:['Which categories of information are covered by the provider\u2019s storage commitments.','Whether the provider can change its hosting arrangements or appoint additional subcontractors.','What happens to your information when the agreement ends.'],e:'Ember Legal reviews software agreements and advises purchasers on proposed changes to their terms.'},
-    c41c:{h:'Comparing software providers',p:['A provider may offer Canadian data storage on some subscription plans and not others. The availability of a Canadian hosting region also tells you relatively little about where information is processed, backed up or accessed by support personnel.'],m:['Which subscription plans include the hosting arrangements you require.','Who owns each provider and where it is headquartered.','What each provider publishes about processing, backups and support access.'],e:''},
+    c41:{h:'Reviewing your software agreement',i:'The provider\u2019s published hosting arrangements and the commitments contained in your agreement may differ.',p:['A provider may offer Canadian data storage without committing to it in your agreement. The availability of a Canadian hosting region also tells you relatively little about where information is processed, backed up or accessed by support personnel.','The order form, subscription agreement and data processing terms should be considered together.'],m:['Which categories of information are covered by the provider\u2019s storage commitments.','Whether the provider can change its hosting arrangements or appoint additional subcontractors.','What happens to your information when the agreement ends.'],e:'Ember Legal reviews software agreements and advises purchasers on proposed changes to their terms.'},
+    c41c:{h:'Comparing software providers',p:['The availability of Canadian hosting can depend on the product, subscription plan and arrangements selected by the customer.'],m:['Which subscription plans include the hosting arrangements you require.','Who owns each provider and where it is headquartered.','What each provider publishes about processing, backups and support access.'],e:''},
     c42:{h:'Reviewing your existing arrangements',p:['The circumstances in which you use a product may have changed considerably since you acquired it. Your organization may now collect additional information, use new features or rely on integrations that were never considered when the original agreement was signed.'],m:['The information employees and customers enter into each product.','Which providers and subcontractors can access that information.','Whether the arrangements are consistent with your existing policies and agreements.'],e:'Ember Legal advises businesses on their privacy obligations and the arrangements governing the collection, use and disclosure of personal information.'},
     c43:{h:'What have you agreed to provide?',p:['A customer may ask you to confirm that its information will remain in Canada, that subcontractors will be subject to particular restrictions or that you will report a security incident within a specified period.','Your ability to fulfil those commitments may depend on the arrangements you have with your own software providers.'],m:['Whether your providers offer the same commitments your customer is requesting.','Whether their reporting deadlines allow you to meet your own.','Whether your customer agreement permits the use of your existing subcontractors and software providers.'],e:'Ember Legal reviews customer agreements alongside the supplier arrangements on which businesses depend.'},
+    c43r:{h:'Your proposed commitment to the customer',p:['Whether you can undertake to keep your customer\u2019s information in Canada depends in part on the arrangements available from the providers you use to deliver the service.'],m:['Whether your providers offer the same commitments your customer is requesting.','Whether their reporting deadlines allow you to meet your own.','Whether your customer agreement permits the use of your existing subcontractors and software providers.'],e:'Ember Legal reviews proposed customer commitments alongside the supplier agreements on which businesses depend.'},
     c44:{h:'The proposed data processing arrangements',p:['A data processing agreement generally addresses how personal information may be handled, the circumstances in which it may be disclosed to other providers and the responsibilities of each party if something goes wrong.','Those provisions should reflect how the service actually operates.'],m:['The purposes for which information may be used.','Restrictions on subcontracting and international transfers.','Responsibilities for security incidents, retention and deletion.'],e:'Ember Legal reviews proposed data processing agreements and advises on amendments to their terms.'},
     c45:{h:'Reviewing the proposed procurement terms',p:['A representation made in a procurement response may subsequently form part of the contract. Requirements concerning Canadian data residency, subcontractors, security incidents and access to information deserve particular attention where you rely on third-party software.'],m:['Which requirements are mandatory and which permit alternative arrangements.','Whether your proposed solution depends on commitments from other providers.','Whether the proposed contract incorporates your submission or supporting documentation.'],e:'Ember Legal advises suppliers on the commercial and privacy provisions of procurement documents and proposed agreements.'},
     c46:{h:'How will your information be used?',p:['An AI provider\u2019s treatment of prompts, uploaded documents and generated material may vary across products, subscription plans and account settings. Its terms may also distinguish between providing the service, improving the product and training its models.'],m:['Whether employees will submit personal or confidential information.','How long the provider retains submitted information.','Whether the provider may use that information for other purposes.'],e:'Ember Legal advises businesses purchasing AI products and reviewing the terms governing their use.'},
     c47:{h:'Preparing to sell your software',p:['A prospective customer may want to know where its information will be stored. It may also want to establish who owns the resulting work, what happens if the service becomes unavailable and who bears the cost of a security incident.','The answers to those questions will depend in considerable part on your commercial agreements.'],m:['Ownership of the software and contributions made by employees and contractors.','The terms on which customers can access and use the product.','The relationship between your customer commitments and your supplier agreements.'],e:'Ember Legal prepares subscription agreements, master services agreements, licensing arrangements and related commercial documentation for technology companies.'},
     c47b:{h:'Bringing another owner into the business',p:['The admission of a new shareholder raises questions about the value of the business, the ownership of its intellectual property, the respective contributions of its founders and the circumstances in which either of them may leave.'],m:[],e:'Ember Legal assists founders with share ownership, shareholders\u2019 agreements and the corporate documentation required to put those arrangements in place.'},
-    c48:{h:'Technology and privacy due diligence',p:['A prospective investor or purchaser may want to establish who owns the company\u2019s intellectual property, whether its software licences will continue following the transaction and what obligations it has undertaken in relation to customer information.','These enquiries often extend to arrangements made considerably earlier in the life of the business.'],m:['Intellectual property created by founders, employees and independent contractors.','Assignment and change-of-control provisions in material agreements.','Corporate records and agreements governing ownership of the company.'],e:'Ember Legal assists business owners with corporate and commercial matters in preparation for an investment or sale.'},
+    c48:{h:'Technology and privacy due diligence',i:'A prospective purchaser may want to establish which elements of the company\u2019s technology it owns, which it licenses and whether its existing arrangements will continue following the transaction.',p:['A prospective investor or purchaser may want to establish who owns the company\u2019s intellectual property, whether its software licences will continue following the transaction and what obligations it has undertaken in relation to customer information.','These enquiries often extend to arrangements made considerably earlier in the life of the business.'],m:['Intellectual property created by founders, employees and independent contractors.','Assignment and change-of-control provisions in material agreements.','Corporate records and agreements governing ownership of the company.'],e:'Ember Legal assists business owners with corporate and commercial matters in preparation for an investment or sale.'},
     c49:{h:'Assisting a client',p:['Upper Harbour\u2019s research can assist professional advisers in establishing who owns a technology provider, where information is handled and what arrangements are available to Canadian customers.'],m:[],e:'Where an engagement also raises questions about contractual obligations, privacy legislation or the allocation of responsibility between suppliers and customers, Ember Legal can provide legal advice in connection with the project.'},
     c410:{h:'Further research',p:[],m:[],e:''}
   };
@@ -95,7 +97,7 @@
         if(a==='negotiating') return R('c44','negotiation','active',{fee:1});
         return R('c44','dpa','prelim',{name:'Data processing and sharing agreements'});
       }
-      if(b==='residency') return R('c43','review','active',{cta:'Discuss your customer agreement'});
+      if(b==='residency') return R('c43r','review','active',{cta:'Discuss your customer agreement'});
       if(b==='amendments') return R('c43','negotiation','active',{fee:1,cta:'Discuss your customer agreement'});
       return R('c43',null,'general',{uh:UHV});
     }
@@ -153,37 +155,107 @@
     return null;
   }
 
-  /* Findings drawn from the visitor's own scan: only what the Index records,
-     only where relevant to the stated purpose, one sentence per kind of finding. */
+  /* Findings drawn from the visitor's own scan. Approved wording; each appears only
+     where the Index records the fact it depends on. Nothing here is inferred about
+     the visitor's own agreement, plan or settings. */
+  var NOTES={slack:{migrate:1}};            /* product-specific research already published on the product page */
+  var INFRA={cloud_infrastructure:1,devops:1,integration:1,ai:1};
+  var ACQ=[]; try{fetch('/acquisitions.json').then(function(r){return r.json()}).then(function(d){ACQ=(d&&d.acquisitions)||[]}).catch(function(){})}catch(e){}
   function findings(s,r){
     var tools=[]; try{tools=(typeof state!=='undefined'&&state.selectedTools)||[]}catch(e){}
-    if(!tools.length||r.c==='c410'||r.c==='c47b') return [];
-    function nm(t){var g=t.slug||String(t.name||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');return PAGES.indexOf(g)>=0?'<a href="/tools/'+g+'" style="color:var(--ice);border-bottom:1px solid var(--border-md);text-decoration:none">'+esc(t.name)+'</a>':esc(t.name)}
-    function list(a){var n=a.slice(0,4).map(nm),more=a.length-n.length; if(more>0) return n.join(', ')+' and '+more+' other'+(more>1?'s':''); return n.length<2?n.join(''):n.slice(0,-1).join(', ')+' and '+n[n.length-1]}
-    var G={ai:[],opt:[],foreign:[],unknown:[]};
+    if(!tools.length) return [];
+    var org={}; try{org=(typeof state!=='undefined'&&state.org)||{}}catch(e){}
+    function sl(t){return t.slug||String(t.name||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}
+    function nm(t){var g=sl(t);return PAGES.indexOf(g)>=0?'<a href="/tools/'+g+'" style="color:var(--ice);border-bottom:1px solid var(--border-md);text-decoration:none">'+esc(t.name)+'</a>':esc(t.name)}
+    function join(n){return n.length<2?n.join(''):n.slice(0,-1).join(', ')+' and '+n[n.length-1]}
+    var extra=[];
+    function L(a){ if(a.length<=3) return join(a.map(nm)); extra.push(a.slice(3)); return a.slice(0,3).map(nm).join(', ')+' and '+(a.length-3)+' other'+(a.length-3>1?'s':'') }
+    function pl(a,one,many){return a.length>1?many:one}
+    function ca(res){return /canad|montr[e\u00e9]al|toronto|calgary|vancouver/i.test(res)||/\bCA\b/.test(res)}
+    function vague(res){return !res||/^(various|global|multiple regions)$/i.test(res)||/unknown|unclear|not (published|disclosed|confirmed)/i.test(res)}
+    var A={all:tools,foreign:[],opt:[],plan:[],noCA:[],unknown:[],multi:[],ai:[],infra:[],paged:[],acq:[]};
     tools.forEach(function(t){
       var res=String(t.dataResidency||''),foreign=t.jurisdiction&&t.jurisdiction!=='Canada';
-      if(t.category==='ai') G.ai.push(t);
-      if(foreign&&(/canad|montr[e\u00e9]al|toronto|calgary|vancouver/i.test(res)||/\bCA\b/.test(res))) G.opt.push(t);
-      else if(!res||/unknown|unclear|not (published|disclosed|confirmed)/i.test(res)) G.unknown.push(t);
-      else if(foreign) G.foreign.push(t);
+      if(foreign) A.foreign.push(t);
+      if(vague(res)) A.unknown.push(t);
+      else if(foreign&&ca(res)){A.opt.push(t); if(/available|plan|enterprise|business|option|request/i.test(res)) A.plan.push(t)}
+      else if(foreign) A.noCA.push(t);
+      if(!vague(res)&&res.split('/').length>1) A.multi.push(t);
+      if(t.category==='ai') A.ai.push(t);
+      if(INFRA[t.category]) A.infra.push(t);
+      if(PAGES.indexOf(sl(t))>=0) A.paged.push(t);
+      ACQ.forEach(function(q){ if(String(q.target||'').toLowerCase()===String(t.name||'').toLowerCase()&&q.status==='completed'){var y=/\d{4}/.exec(q.date||'');A.acq.push({t:t,parent:String(q.acquirer||'').replace(/\s*\(.*\)\s*$/,''),year:y?y[0]:'',country:q.jurisdictionAfter||''})} });
     });
-    function many(a){return a.length>1}
-    var S={
-      ai:function(a){return 'Your assessment includes '+list(a)+'. Confirm which subscription and account settings govern the retention and use of information submitted to '+(many(a)?'each service':'the service')+'.'},
-      opt:function(a){return list(a)+(many(a)?' offer':' offers')+' Canadian data residency under certain arrangements. Confirm whether the option is available under your subscription and whether it has been enabled for your organization.'},
-      commit:function(a){return 'Your proposed commitment may depend on the arrangements available through '+list(a)+'. '+(many(a)?'Each provider\u2019s':'The provider\u2019s')+' published documentation and the terms of your subscription should be considered together.'},
-      foreign:function(a){var c={};a.forEach(function(t){c[t.jurisdiction]=1});var k=Object.keys(c),where=k.length===1?(k[0]==='United States'?'the United States':k[0]):'other countries';return list(a)+(many(a)?' are owned by companies':' is owned by a company')+' headquartered in '+esc(where)+'. Ownership and the location of infrastructure are separate considerations when assessing who may have access to your information.'},
-      unknown:function(a){return 'We have not identified sufficient public information to establish how '+list(a)+(many(a)?' handle':' handles')+' data location. You may need confirmation from the provider.'},
-      depend:function(a){return 'Your assessment includes '+list(a)+'. A purchaser or investor may ask whether your agreements with these providers can be assigned or will continue following a change of control.'}
+    var byParent={},group=null; tools.forEach(function(t){if(t.parent){(byParent[t.parent]=byParent[t.parent]||[]).push(t)}});
+    Object.keys(byParent).forEach(function(k){if(byParent[k].length>=3&&(!group||byParent[k].length>group[1].length))group=[k,byParent[k]]});
+    var infraGroup=null,ip={}; A.infra.forEach(function(t){if(t.parent){(ip[t.parent]=ip[t.parent]||[]).push(t)}}); Object.keys(ip).forEach(function(k){if(ip[k].length>=2)infraGroup=[k,ip[k]]});
+    var juris={}; tools.forEach(function(t){if(t.jurisdiction)juris[t.jurisdiction]=1});
+    var who=/health/i.test(org.industry||'')?'patient':'client';
+    function f(t,x){return {t:t,x:x}}
+    var D={
+      A1:function(){return A.opt.length&&A.noCA.length?f('Canadian hosting',L(A.opt)+pl(A.opt,' offers',' offer')+' Canadian data residency under certain arrangements. '+L(A.noCA)+pl(A.noCA,' does',' do')+' not currently offer an equivalent Canadian hosting option. If domestic storage is a purchasing requirement, that distinction may narrow your shortlist.'):null},
+      A2:function(){return A.plan.length?f('Subscription requirements','Canadian data residency is available for '+L(A.plan)+' only under certain subscription or configuration arrangements. Establish the applicable plan and its cost when comparing providers.'):null},
+      A3:function(){return A.opt.length?f('Ownership and jurisdiction',L(A.opt)+pl(A.opt,' offers',' offer')+' Canadian data storage but '+pl(A.opt,'is owned by a company','are owned by companies')+' headquartered outside Canada. A purchasing requirement concerning Canadian ownership would need to be considered separately from one concerning the location of information.'):null},
+      A4:function(){return A.unknown.length?f('Information to obtain from suppliers','We have not established where '+L(A.unknown)+pl(A.unknown,' processes',' process')+' all categories of customer information. If this is material to your decision, obtain written confirmation from the '+pl(A.unknown,'provider','providers')+' before finalizing your selection.'):null},
+      B1:function(){return A.opt.length?f('Data residency commitments',L(A.opt)+pl(A.opt,' offers',' offer')+' Canadian data residency under certain arrangements. Check whether the proposed agreement expressly provides for that arrangement and identifies the categories of information it covers.'):null},
+      B3:function(){return A.multi.length?f('Access from other jurisdictions','The delivery of '+L(A.multi)+' involves operations in more than one country. The proposed terms should be examined for restrictions on access to information by affiliated companies, support personnel and subcontractors.'):null},
+      C1:function(){return A.opt.length?f('Available contractual commitments',L(A.opt)+' already '+pl(A.opt,'offers','offer')+' Canadian data residency to certain customers. If that arrangement is important to your organization, there may be an opportunity to have it expressly incorporated into the agreement.'):null},
+      D1:function(){return A.opt.length?f('Available hosting arrangements',L(A.opt)+' currently '+pl(A.opt,'offers','offer')+' Canadian data residency under certain arrangements. A renewal provides an opportunity to establish whether those options are available under your existing subscription and on what terms.'):null},
+      D2:function(){var q=A.acq[0];return q&&q.year?f('Changes in ownership',nm(q.t)+' was acquired by '+esc(q.parent)+' in '+q.year+'. If your organization began using the service before the acquisition, it may be worth establishing whether the contracting entity, applicable terms or arrangements for handling information have subsequently changed.'):null},
+      D3:function(){var a=tools.filter(function(t){return (NOTES[sl(t)]||{}).migrate});return a.length?f('Existing records',L(a)+pl(a,' distinguishes',' distinguish')+' between newly created information and information already held when a different storage region is selected. Establish whether existing records would need to be migrated separately.'):null},
+      E1:function(){return tools.length>1?f('Moving existing information','Your assessment includes '+L(tools)+'. Establish which records are held in each system, how they can be exported and whether replacing one provider will affect access to information held by another.'):null},
+      E2:function(){return Object.keys(juris).length>1?f('Changes in data location','The providers included in your assessment have different arrangements concerning ownership and data location. Identify which categories of information would move to a different jurisdiction as part of the transition.'):null},
+      F1:function(){var n=A.foreign.length;return n?f('Foreign ownership',(n===1?'One of the providers included in your assessment is controlled by a company':n+' of the providers included in your assessment are controlled by companies')+' headquartered outside Canada. Establish what information each receives, which entities can access it and the arrangements governing that access.'):null},
+      F2:function(){return A.opt.length?f('Account configuration',L(A.opt)+pl(A.opt,' offers',' offer')+' Canadian data residency under certain arrangements. Your administrator may be able to confirm whether Canadian storage has been selected and which information is covered.'):null},
+      F3:function(){return A.unknown.length?f('Incomplete provider information','We have been unable to establish the full processing arrangements for '+L(A.unknown)+' from publicly available information. '+pl(A.unknown,'This provider is a sensible starting point','These providers are sensible starting points')+' for further enquiries.'):null},
+      F4:function(){return group?f('Common ownership',L(group[1])+' are ultimately owned by '+esc(group[0])+'. Although your organization uses them for different purposes, several of its technology arrangements depend on the same corporate group.'):null},
+      G1:function(){var q=A.acq.filter(function(x){return x.country&&x.country!=='Canada'})[0];return q?f('Foreign ownership following an acquisition','Following its acquisition by '+esc(q.parent)+', '+nm(q.t)+' became part of a corporate group headquartered in '+esc(q.country==='United States'?'the United States':q.country)+'. Establish whether information can now be accessed by additional affiliated companies and whether the provider has amended its privacy or contractual terms.'):null},
+      G2:function(){var q=A.acq.filter(function(x){return A.opt.indexOf(x.t)>=0||ca(String(x.t.dataResidency||''))})[0];return q?f('Continuity of Canadian hosting',nm(q.t)+' continues to offer Canadian hosting following its acquisition. The location of the infrastructure and the identity of the company controlling the service should be considered separately in reviewing the arrangement.'):null},
+      H1:function(){return tools.length>1?f('Mapping the flow of information','Your assessment includes '+tools.length+' providers. A useful starting point is to identify which of them receive personal information, the categories of information involved and the purpose for which each provider receives it.'):null},
+      H2:function(){return A.noCA.length?f('Processing locations',L(A.noCA)+pl(A.noCA,' processes',' process')+' some customer information outside Canada. Identify the information involved and the circumstances in which it is transferred or made accessible from another jurisdiction.'):null},
+      H3:function(){return A.unknown.length?f('Supporting documentation','Further information is required to establish the processing arrangements for '+L(A.unknown)+'. The providers\u2019 data processing terms, subprocessor lists and technical documentation may assist in completing the assessment.'):null},
+      J1:function(){return f('Information provided to customers','Your assessment includes '+L(tools)+'. If '+pl(tools,'this service is','these services are')+' used to deliver work to your customer, consider which receive its information and whether they need to be identified in your response.')},
+      J2:function(){return A.opt.length?f('Confirming your actual arrangements',L(A.opt)+pl(A.opt,' offers',' offer')+' Canadian data residency under certain arrangements. Confirm your own subscription and configuration before representing to a customer that its information is stored in Canada.'):null},
+      J3:function(){return A.unknown.length?f('Statements requiring confirmation','We have not established the complete processing arrangements for '+L(A.unknown)+'. A definitive answer concerning those arrangements may require confirmation from the providers.'):null},
+      K1:function(){return f('Subcontractors and service providers','If '+L(tools)+pl(tools,' receives',' receive')+' personal information in the course of providing services to your customer, their involvement may need to be addressed in the proposed data processing agreement.')},
+      K2:function(){return A.noCA.length?f('Restrictions on international processing',L(A.noCA)+pl(A.noCA,' processes',' process')+' some information outside Canada. Consider whether the proposed agreement permits those arrangements and whether it requires advance notice or approval.'):null},
+      K3:function(){return A.ai.length?f('Use of artificial intelligence','Your assessment includes '+L(A.ai)+'. Where customer information is submitted to '+pl(A.ai,'this service','these services')+', consider whether the agreement permits that use and what restrictions apply to retention, product improvement and model training.'):null},
+      L2:function(){return A.noCA.length?f('Availability of Canadian storage','We have identified '+L(A.noCA)+' as '+pl(A.noCA,'a provider that does','providers that do')+' not currently offer Canadian storage. Establish whether any of your customer\u2019s information will be handled through '+pl(A.noCA,'that service','those services')+'.'):null},
+      L3:function(){return A.opt.length?f('Your current subscription','Canadian storage is available through '+L(A.opt)+', but its availability does not establish that it has been enabled for your organization. Confirm the applicable subscription, configuration and categories of information covered.'):null},
+      L4:function(){return A.opt.length?f('The extent of the proposed commitment','We have not established whether '+L(A.opt)+pl(A.opt,' undertakes',' undertake')+' all processing, backups and support activities in Canada. If your customer is requesting a commitment covering those activities, further confirmation will be necessary.'):null},
+      L5:function(){return A.foreign.length?f('Canadian ownership',L(A.foreign)+pl(A.foreign,' is controlled by a company',' are controlled by companies')+' headquartered outside Canada. Where a customer requires Canadian ownership as well as Canadian storage, the two requirements need to be assessed separately.'):null},
+      M1:function(){return A.foreign.length>=3?f('Consistency between agreements','Your proposed customer commitments may depend on arrangements with '+L(A.foreign)+'. A change to your customer agreement may require a corresponding change to one or more of those supplier arrangements.'):null},
+      N5:function(){return f('Evidence for your submission','The ownership and hosting arrangements identified for '+L(tools)+' can assist in preparing your response. Where the purchaser requires a contractual undertaking or written certification, the provider\u2019s published information may need to be supplemented by further documentation.')},
+      N6:function(){return A.unknown.length?f('Outstanding supplier enquiries','We have not established the data location for '+L(A.unknown)+'. If this information is required for your submission, obtaining confirmation from the providers may affect the time needed to complete it.'):null},
+      P2:function(){return A.ai.length&&/health|legal|law|account/i.test(org.industry||'')?f(who==='patient'?'Client and patient information':'Client and patient information','Your assessment includes '+L(A.ai)+'. Establish whether identifiable '+who+' information will be submitted to '+pl(A.ai,'this service','these services')+', who will have access to it and whether it will be retained after the immediate task is complete.'):null},
+      Q1:function(){return A.ai.length?f('Your agreements with customers','Your product depends on AI services supplied by '+L(A.ai)+'. The commitments you make to customers concerning confidentiality, permitted use and deletion of information should account for the terms on which those services are provided.'):null},
+      R1:function(){return A.infra.length?f('Third-party technology','Your assessment includes '+L(A.infra)+'. If '+pl(A.infra,'this service forms','these services form')+' part of the product you intend to sell, establish whether '+pl(A.infra,'its','their')+' terms permit the proposed commercial use, integration or resale.'):null},
+      R2:function(){return A.infra.length?f('Information handled by other providers','Where '+L(A.infra)+' will receive information belonging to your customers, their involvement should be considered when preparing your customer agreements and privacy documentation.'):null},
+      R3:function(){return A.infra.length?f('Consistency across customers','If your service relies on '+L(A.infra)+', consider which commitments concerning availability, security and data location you can offer consistently across your customer base. Bespoke commitments to individual customers may require separate arrangements with those providers.'):null},
+      S1:function(){return A.infra.length?f('Reliance on other providers','Your ability to meet the proposed customer\u2019s requirements may depend on the terms under which you use '+L(A.infra)+'. In particular, compare the customer\u2019s requirements concerning service availability, confidentiality and incident reporting with those arrangements.'):null},
+      T1:function(){return A.opt.length?f('Settings to confirm with your client',L(A.opt)+pl(A.opt,' offers',' offer')+' Canadian data residency under certain arrangements. The client\u2019s administrative settings and subscription records may establish whether those options have been selected.'):null},
+      T2:function(){return f('Services provided to your client','If you use '+L(tools)+' to deliver managed services, compare the arrangements available from '+pl(tools,'that provider','those providers')+' with any commitments you have made concerning the handling of your client\u2019s information.')},
+      T3:function(){return A.unknown.length?f('Further evidence required','We have not established the data location for '+L(A.unknown)+'. These questions may require direct enquiries to the providers or examination of the client\u2019s contractual documentation.'):null},
+      T5:function(){return A.paged.length?f('Supporting research','We have identified published information concerning the ownership and hosting arrangements of '+L(A.paged)+'. The underlying sources are linked in the individual product analyses. The terms applicable to your client may also be found in its order forms, negotiated amendments and data processing agreements.'):null},
+      U1:function(){return A.infra.length?f('Material technology agreements','Your assessment includes '+L(A.infra)+'. If '+pl(A.infra,'this service is','these services are')+' essential to the operation of the business, a prospective purchaser or investor may want to examine the underlying agreements, the cost of continuing them and any restrictions on their transfer.'):null},
+      U2:function(){return s.reason==='software'&&A.infra.length?f('Third-party components',L(A.infra)+' may form part of the infrastructure underlying your product. A purchaser may want to establish which elements of the technology the company owns and which it is entitled to use under agreements with other providers.'):null},
+      U3:function(){return infraGroup?f('Dependence on a single corporate group',L(infraGroup[1])+' are ultimately owned by '+esc(infraGroup[0])+'. A purchaser assessing the business\u2019s material suppliers may wish to consider the extent of its dependence on that group.'):null},
+      U4:function(){return A.infra.length?f('Commitments to existing customers','If your business has made representations concerning where customer information is stored or who may access it, a purchaser may ask for evidence that the arrangements with '+L(A.infra)+' are consistent with those representations.'):null},
+      U5:function(){var q=A.acq.filter(function(x){return A.infra.indexOf(x.t)>=0})[0];return q&&q.year?f('Changes to material suppliers',nm(q.t)+' was acquired by '+esc(q.parent)+' in '+q.year+'. If the original agreement predates the acquisition, establish which entity currently provides the service and whether the contractual arrangements have changed.'):null}
     };
-    var all=G.opt.concat(G.foreign),plan;
-    if(r.c==='c48') return tools.length?[S.depend(tools)]:[];
-    if(r.c==='c46') return G.ai.length?[S.ai(G.ai)]:[];
-    if(r.c==='c49') plan=[['unknown',G.unknown],['opt',G.opt],['foreign',G.foreign]];
-    else if(r.c==='c43'||r.c==='c44'||r.c==='c45'||r.c==='c47') plan=[['commit',G.foreign],['opt',G.opt],['unknown',G.unknown]];
-    else plan=[['opt',G.opt],['foreign',G.foreign],['unknown',G.unknown]];
-    return plan.filter(function(x){return x[1].length}).slice(0,3).map(function(x){return S[x[0]](x[1])});
+    var plan=[],b=s.sub,max=3,req=s.reqs||[];
+    if(s.reason==='purchasing') plan={comparing:['A1','A2','A3','A4'],received:['B1','D3','B3'],negotiating:['C1','D3','B3'],renewal:['D2','D3','D1'],replacing:['E1','E2']}[b]||[];
+    else if(s.reason==='existing'){ plan={internal:['F3','F2','F1','F4'],changed:['D2','G1','G2'],pia:['H2','H3','H1'],stored:['B3','F2','F3'],precaution:['F3','F2','F1','F4']}[b]||[]; if(b==='precaution') max=2; }
+    else if(s.reason==='customer'||(s.reason==='software'&&b==='privacy')) plan=(s.reason==='software')?['J3','J2','J1']:({questionnaire:['J3','J2','J1'],dpa:['K2','K3','K1'],residency:['L2','L4','L3'],amendments:['M1','L3','K2'],procurement:['J3','J2','L2'],none:['J1']}[b]||[]);
+    else if(s.reason==='rfp'){ if(req.indexOf('ownership')>=0) plan.push('L5'); if(req.indexOf('storage')>=0) plan.push('L2','L3'); if(req.indexOf('processing')>=0) plan.push('L4'); plan.push('N6','N5'); }
+    else if(s.reason==='ai') plan={product:['B1'],processing:['K3','P2'],incorporating:['Q1']}[b]||[];
+    else if(s.reason==='software') plan={launching:['R1','R2'],standard:['R1','R3','Q1'],first:['S1','K3','M1'],enterprise:['S1','M1','K3'],sale:['U1','U2','U4','U3','U5']}[b]||[];
+    else if(s.reason==='adviser') plan={it:['T1','T2'],security:['T3','F4'],dev:['R1','R2','T1'],accounting:['F3','F2','H2'],other:['F3','F2','H2'],legal:['T5']}[b]||[];
+    else if(s.reason==='sale') plan=['U1','U2','U4','U3','U5'];
+    if(s.reason==='ai'&&b==='product'){ var keep=A.opt.filter(function(t){return t.category==='ai'}); A.opt=keep; }
+    var out=[],seen={};
+    plan.forEach(function(k){ if(out.length>=max||seen[k]) return; seen[k]=1; var before=extra.length,v=D[k]&&D[k](); if(v){v.more=extra.slice(before).reduce(function(a,c){return a.concat(c)},[]).map(nm);out.push(v)} else extra.length=before; });
+    return out;
   }
 
   function esc(x){return String(x).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -198,10 +270,14 @@
   }
   function result(s){
     var r=route(s),c=C[r.c],h='<div id="uhResult" style="border-top:1px solid var(--border-md);padding-top:26px"><h3 style="font-size:18px;font-weight:700;color:var(--ice);margin:0 0 12px">'+c.h+'</h3>';
-    c.p.forEach(function(x){h+='<p style="'+P+'">'+x+'</p>'});
-    if(c.m.length) h+='<p style="'+P+';color:var(--ice);font-weight:700;margin-top:18px">Matters worth examining</p><ul style="margin:0 0 16px;padding-left:20px">'+c.m.map(function(x){return '<li style="font-size:14px;color:var(--slate);line-height:1.7;margin-bottom:6px">'+x+'</li>'}).join('')+'</ul>';
     var f=findings(s,r);
-    if(f.length) h+='<p style="'+P+';color:var(--ice);font-weight:700;margin-top:18px">From your assessment</p><ul style="margin:0 0 16px;padding-left:20px">'+f.map(function(x){return '<li style="font-size:14px;color:var(--slate);line-height:1.7;margin-bottom:6px">'+x+'</li>'}).join('')+'</ul>';
+    if(f.length){
+      h+='<p style="'+P+'">'+(c.i||c.p[0]||'')+'</p><p style="'+P+';color:var(--ice);font-weight:700;margin-top:18px">From your assessment</p>';
+      f.forEach(function(x){h+='<p style="'+P+';margin-bottom:4px;color:var(--ice);font-weight:700">'+x.t+'</p><p style="'+P+'">'+x.x+'</p>'+(x.more&&x.more.length?'<details style="margin:-6px 0 12px"><summary style="font-size:13px;color:var(--teal);cursor:pointer">Show the other '+x.more.length+'</summary><p style="'+P+';margin-top:6px">'+x.more.join(', ')+'</p></details>':'')});
+    } else {
+      c.p.forEach(function(x){h+='<p style="'+P+'">'+x+'</p>'});
+      if(c.m.length) h+='<p style="'+P+';color:var(--ice);font-weight:700;margin-top:18px">Matters worth examining</p><ul style="margin:0 0 16px;padding-left:20px">'+c.m.map(function(x){return '<li style="font-size:14px;color:var(--slate);line-height:1.7;margin-bottom:6px">'+x+'</li>'}).join('')+'</ul>';
+    }
     if(!r.svc){
       h+='<p style="'+P+'">'+r.uh[0]+'</p><p style="font-size:14px;margin:4px 0 0"><a href="'+r.uh[2]+'" style="'+TL+'">'+r.uh[1]+' \u2192</a>'+(r.uh2?' &nbsp;&middot;&nbsp; <a href="'+r.uh2[1]+'" style="'+TL+'">'+r.uh2[0]+' \u2192</a>':'')+'</p>';
     } else {
@@ -226,6 +302,7 @@
     if(s.reason&&s.reason!=='general'){
       h+=ask('sub',Q2[s.reason],s.sub);
       if(s.sub){
+        if(s.reason==='rfp'){var rq=s.reqs||[];h+='<div style="margin:0 0 26px"><h3 style="font-size:16px;font-weight:700;color:var(--ice);margin:0 0 8px">'+QR.q+'</h3><div role="group" aria-label="'+esc(QR.q)+'" style="display:flex;flex-wrap:wrap;gap:10px;margin-top:12px">'+QR.o.map(function(o){var on=rq.indexOf(o[0])>=0;return '<button type="button" class="btn btn-secondary" data-m="'+o[0]+'" aria-pressed="'+on+'" style="padding:10px 16px;font-size:13px;text-align:left;'+(on?'border-color:var(--teal);color:var(--ice)':'')+'">'+o[1]+'</button>'}).join('')+'</div></div>';}
         if(s.reason==='ai'&&s.sub!=='exploring') h+=ask('extra',QX.ai,s.extra);
         if(s.reason==='adviser') h+=ask('extra',QX.adviser,s.extra);
         var needX=(s.reason==='ai'&&s.sub!=='exploring')||s.reason==='adviser';
@@ -244,10 +321,12 @@
   root.addEventListener('click',function(ev){
     var ed=ev.target.closest('button[data-edit]');
     if(ed){editing=ed.getAttribute('data-edit');render();var fb=root.querySelector('button[data-k="'+editing+'"]');if(fb)fb.focus();return}
+    var mb=ev.target.closest('button[data-m]');
+    if(mb){var mv=mb.getAttribute('data-m'),cur=s.reqs||[],ix=cur.indexOf(mv);if(ix>=0)cur.splice(ix,1);else{if(mv==='unknown')cur=[];else cur=cur.filter(function(z){return z!=='unknown'});cur.push(mv)}s.reqs=cur;render();var nb=root.querySelector('button[data-m="'+mv+'"]');if(nb)nb.focus();return}
     var b=ev.target.closest('button[data-k]');
     if(b){editing=null;
       var k=b.getAttribute('data-k'),v=b.getAttribute('data-v');
-      s[k]=v; for(var i=ORDER.indexOf(k)+1;i<ORDER.length;i++) delete s[ORDER[i]];
+      s[k]=v; for(var i=ORDER.indexOf(k)+1;i<ORDER.length;i++) delete s[ORDER[i]]; if(k==='reason'||k==='sub') delete s.reqs;
       if(!engaged){engaged=true; if(typeof gtag==='function') gtag('event','harbourscan_context_engaged',{reason:s.reason});}
       render();
       var n=root.querySelector('button[data-k="'+k+'"][data-v="'+v+'"]'); if(n) n.focus();
