@@ -217,12 +217,12 @@
     if(a.q3!=='no'&&a.q4!=='no') D.push('Your data processing terms.');
     if(a.q0==='questionnaire'||a.q0==='rfp'||a.q1==='public'||a.q1==='supplier') D.push('Any privacy or security questionnaire you have completed for the customer.');
     var F,S=(window.UH_EMBER||{}).services||{};
-    if(a.q0==='theirs') F=['Reviewing the proposed agreement','Ember Legal can review the customer\u2019s proposed terms alongside your existing supplier arrangements, identify commitments that may be difficult to fulfil and assist with negotiating amendments.','review',1];
-    else if(a.q0==='own') F=['Preparing your customer agreements','Ember Legal prepares subscription agreements, master services agreements, licensing arrangements and related commercial documentation for technology companies.','drafting',1];
-    else if(a.q0==='rfp') F=['Reviewing the proposed procurement terms','Ember Legal advises suppliers on the commercial and privacy provisions of procurement documents and proposed agreements.','contact',0];
-    else if(a.q0==='preparing') F=['Legal services for software companies','Ember Legal advises technology companies on the preparation and negotiation of these agreements.','tech',0];
-    else if(a.q3!=='no'&&a.q4!=='yes') F=['Preparing a data processing agreement','Ember Legal prepares data processing and sharing agreements tailored to the services a business provides and the information it handles.','dpa',0];
-    else F=['Reviewing your customer agreements','Ember Legal reviews customer agreements alongside the supplier arrangements on which businesses depend.','review',0];
+    if(a.q0==='theirs') F=['Reviewing the proposed agreement','Ember Legal can review the customer\u2019s proposed agreement, identify commitments that may be difficult to fulfil and assist with negotiating amendments.','review',1,'Request a contract review'];
+    else if(a.q0==='own') F=['Preparing your customer agreements','Ember Legal prepares subscription agreements, master services agreements, licensing arrangements and related commercial documentation for technology companies.','drafting',1,'Request a quote'];
+    else if(a.q0==='rfp') F=['Reviewing the proposed procurement terms','Ember Legal advises suppliers on the commercial and privacy provisions of procurement documents and proposed agreements.','contact',0,'Discuss your procurement agreement'];
+    else if(a.q0==='preparing') F=['Legal services for software companies','Ember Legal advises technology companies on the preparation and negotiation of these agreements.','tech',0,'Request a quote'];
+    else if(a.q3!=='no'&&a.q4!=='yes') F=['Preparing a data processing agreement','Ember Legal prepares data processing and sharing agreements tailored to the services a business provides and the information it handles.','dpa',0,'Request a quote'];
+    else F=['Reviewing your customer agreements','Ember Legal reviews customer agreements alongside the supplier arrangements on which businesses depend.','review',0,'Discuss your customer agreement'];
     return {issues:I,docs:D,final:F};
   }
   function issue(i){return '<div class="rc-issue"><h4>'+i.t+'</h4><p>'+i.x+'</p></div>'}
@@ -239,8 +239,8 @@
     var U=window.UH_EMBER||{},v=(U.services||{})[r.final[2]]||{u:'/contact',n:'Contact Ember Legal'},soon=(a.qt==='days'||a.qt==='weeks'),fee=r.final[3]&&v.fee;
     function L(u,t){return '<a href="'+(U.base||'https://www.emberlegal.ca')+u+'" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" data-ember="1">'+t+' \u2192</a>'}
     h+='<div class="rc-group"><h3>Recommended next step</h3><div class="rc-issue"><h4>'+r.final[0]+'</h4><p>'+r.final[1]+'</p></div>';
-    h+='<p class="rc-final">'+(fee?'<strong style="color:var(--ice)">'+v.n+'</strong><br>From '+v.fee+' \u00b7 '+v.turn:(U.quote||''))+'</p>';
-    if(soon) h+='<p class="rc-final">'+(U.deadline||'')+'</p><p>'+L('/contact',fee?'Request a review':'Discuss your deadline')+'</p>';
+    h+='<p class="rc-final">'+(fee?'<strong style="color:var(--ice)">'+v.n+'</strong><br>From '+v.fee+' \u00b7 '+v.turn:(U.quote||''))+'</p>'+(fee&&r.final[2]==='review'?'<p class="rc-final">'+(U.scope||'')+'</p>':'');
+    if(soon) h+='<p class="rc-final">'+(U.deadline||'')+'</p><p>'+L('/contact',r.final[4]||'Request a quote')+'</p>';
     else h+='<p>'+L(v.u,r.final[2]==='contact'?'Discuss the proposed agreement':(fee?'Request a review':v.n))+'</p>';
     if(fee) h+='<p class="rc-small" style="margin-top:14px">'+(U.footnote||'')+'</p>';
     h+='</div>';
