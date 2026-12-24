@@ -164,7 +164,7 @@
     tools.forEach(function(t){
       var res=String(t.dataResidency||''),foreign=t.jurisdiction&&t.jurisdiction!=='Canada';
       if(t.category==='ai') G.ai.push(t);
-      if(foreign&&/canad|montr[e\u00e9]al|toronto|calgary|vancouver/i.test(res)) G.opt.push(t);
+      if(foreign&&(/canad|montr[e\u00e9]al|toronto|calgary|vancouver/i.test(res)||/\bCA\b/.test(res))) G.opt.push(t);
       else if(!res||/unknown|unclear|not (published|disclosed|confirmed)/i.test(res)) G.unknown.push(t);
       else if(foreign) G.foreign.push(t);
     });
