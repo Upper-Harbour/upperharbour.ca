@@ -94,3 +94,4 @@
 .ua .offers{padding-top:clamp(56px,6.6vw,96px);padding-bottom:clamp(56px,6.6vw,96px)}
 .ua .offers h2{margin-bottom:clamp(28px,3.4vw,48px)}
 .ua .o .c.fee{border-color:transparent;padding-left:0;padding-right:0}
+@media(min-width:861px){.ua .ask.two{grid-template-columns:1fr 1fr}}

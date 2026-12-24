@@ -5,7 +5,7 @@
 
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Enterprise Contract Readiness Check | Upper Harbour</title>
+  <title>Selling software to larger customers | Upper Harbour</title>
   <meta name="description" content="Prototype for review." />
   <meta name="robots" content="noindex, nofollow" />
   <link rel="icon" type="image/x-icon" href="/favicon.ico" />
@@ -114,6 +114,13 @@
   .rc-group a{color:#000!important}
   #rc-result{margin-top:0}
 }
+.rc-issue{margin:0 0 18px}
+.rc-issue h4{font-size:15px;font-weight:700;color:var(--ice);margin:0 0 5px}
+.rc-issue p,.rc-final,.rc-none{font-size:15px;color:var(--slate);line-height:1.65;margin:0 0 10px}
+.rc-group p a{color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);font-weight:600}
+.rc-more summary{font-size:14px;color:var(--teal);cursor:pointer;margin:4px 0 16px}
+#rc-result{margin-top:48px}
+@media print{.rc-issue h4{color:#000!important}.rc-issue p,.rc-final{color:#222!important}.rc-more summary{display:none}}
 </style>
 </head>
 <body>
@@ -132,22 +139,16 @@
     </button>
   </nav>
   <main class="rc-wrap">
-    <h1>Are your customer contracts ready for enterprise sales?</h1>
-    <p class="rc-lead">Larger customers will often ask for more than a subscription agreement. Find out which documents and questions you should have ready before you enter negotiations.</p>
+    <h1>Selling software to larger customers</h1>
+    <p class="rc-lead">A prospective customer has asked for a data processing agreement, sent you its own contract or asked you to explain where its information will be stored.</p>
+    <p class="rc-lead">Answer a few questions about the proposed arrangement to identify the documents and contractual issues worth addressing.</p>
     <p class="rc-note">Free. No account or confidential documents required.</p>
-    <div class="rc-form"><div class="rc-q"><fieldset><legend>1. Who are you selling to?</legend><div class="rc-opts"><label><input type="radio" name="q1" value="business"><span>A private business</span></label><label><input type="radio" name="q1" value="public"><span>A public body</span></label><label><input type="radio" name="q1" value="supplier"><span>A supplier to the public sector</span></label></div></fieldset></div><div class="rc-q"><fieldset><legend>2. Whose agreement is on the table?</legend><div class="rc-opts"><label><input type="radio" name="q2" value="own"><span>Our own customer agreement</span></label><label><input type="radio" name="q2" value="theirs"><span>The customer's agreement</span></label><label><input type="radio" name="q2" value="none"><span>Nothing yet</span></label></div></fieldset></div><div class="rc-q"><fieldset><legend>3. Will you process personal information on the customer's behalf?</legend><div class="rc-opts"><label><input type="radio" name="q3" value="yes"><span>Yes</span></label><label><input type="radio" name="q3" value="no"><span>No</span></label><label><input type="radio" name="q3" value="unsure"><span>Not sure</span></label></div></fieldset></div><div class="rc-q"><fieldset><legend>4. Do you have a data processing agreement or equivalent terms?</legend><div class="rc-opts"><label><input type="radio" name="q4" value="yes"><span>Yes</span></label><label><input type="radio" name="q4" value="draft"><span>In progress</span></label><label><input type="radio" name="q4" value="no"><span>No</span></label></div></fieldset></div><div class="rc-q"><fieldset><legend>5. Do you rely on third-party hosting, integration or AI providers?</legend><div class="rc-opts"><label><input type="radio" name="q5" value="yes"><span>Yes</span></label><label><input type="radio" name="q5" value="ai"><span>Yes, including AI providers</span></label><label><input type="radio" name="q5" value="no"><span>No</span></label></div></fieldset></div><div class="rc-q"><fieldset><legend>6. Has the customer asked for specific storage or processing locations?</legend><div class="rc-opts"><label><input type="radio" name="q6" value="yes"><span>Yes</span></label><label><input type="radio" name="q6" value="no"><span>No</span></label><label><input type="radio" name="q6" value="unsure"><span>Not yet clear</span></label></div></fieldset></div><div class="rc-q"><fieldset><legend>7. Have you defined what you may do with customer data, including AI training and product improvement?</legend><div class="rc-opts"><label><input type="radio" name="q7" value="yes"><span>Yes</span></label><label><input type="radio" name="q7" value="partly"><span>Partly</span></label><label><input type="radio" name="q7" value="no"><span>No</span></label></div></fieldset></div><div class="rc-q"><fieldset><legend>8. Can you point to your obligations on security incidents, subcontractor changes and the return or deletion of data?</legend><div class="rc-opts"><label><input type="radio" name="q8" value="yes"><span>Yes</span></label><label><input type="radio" name="q8" value="some"><span>Some of them</span></label><label><input type="radio" name="q8" value="no"><span>No</span></label></div></fieldset></div></div>
-    <div class="rc-actions"><button type="button" class="rc-btn" id="rc-go">Show my checklist</button><span class="rc-msg" id="rc-msg" role="status"></span></div>
+    <div class="rc-form"><div class="rc-q"><fieldset><legend>1. What prompted your review?</legend><div class="rc-opts"><label><input type="radio" name="q0" value="theirs"><span>A prospective customer has sent us an agreement.</span></label><label><input type="radio" name="q0" value="own"><span>A customer has asked us to provide our own agreements.</span></label><label><input type="radio" name="q0" value="questionnaire"><span>We&rsquo;ve received a privacy or security questionnaire.</span></label><label><input type="radio" name="q0" value="rfp"><span>We&rsquo;re responding to an RFP.</span></label><label><input type="radio" name="q0" value="preparing"><span>We&rsquo;re preparing to approach larger customers.</span></label><label><input type="radio" name="q0" value="existing"><span>We&rsquo;re reviewing our existing customer contracts.</span></label></div></fieldset></div><div class="rc-q"><fieldset><legend>2. Who is the customer?</legend><div class="rc-opts"><label><input type="radio" name="q1" value="business"><span>A private business</span></label><label><input type="radio" name="q1" value="public"><span>A public body</span></label><label><input type="radio" name="q1" value="supplier"><span>A supplier to the public sector</span></label></div></fieldset></div><div class="rc-q"><fieldset><legend>3. Will you process personal information on the customer&rsquo;s behalf?</legend><div class="rc-opts"><label><input type="radio" name="q3" value="yes"><span>Yes</span></label><label><input type="radio" name="q3" value="no"><span>No</span></label><label><input type="radio" name="q3" value="unsure"><span>Not sure</span></label></div></fieldset></div><div class="rc-q"><fieldset><legend>4. Do you have a data processing agreement or equivalent terms?</legend><div class="rc-opts"><label><input type="radio" name="q4" value="yes"><span>Yes</span></label><label><input type="radio" name="q4" value="draft"><span>In progress</span></label><label><input type="radio" name="q4" value="no"><span>No</span></label></div></fieldset></div><div class="rc-q"><fieldset><legend>5. Do you rely on third-party hosting, integration or AI providers?</legend><div class="rc-opts"><label><input type="radio" name="q5" value="yes"><span>Yes</span></label><label><input type="radio" name="q5" value="ai"><span>Yes, including AI providers</span></label><label><input type="radio" name="q5" value="no"><span>No</span></label></div></fieldset></div><div class="rc-q"><fieldset><legend>6. Has the customer asked for specific storage or processing locations?</legend><div class="rc-opts"><label><input type="radio" name="q6" value="yes"><span>Yes</span></label><label><input type="radio" name="q6" value="no"><span>No</span></label><label><input type="radio" name="q6" value="unsure"><span>Not yet clear</span></label></div></fieldset></div><div class="rc-q"><fieldset><legend>7. Have you defined what you may do with customer data, including AI training and product improvement?</legend><div class="rc-opts"><label><input type="radio" name="q7" value="yes"><span>Yes</span></label><label><input type="radio" name="q7" value="partly"><span>Partly</span></label><label><input type="radio" name="q7" value="no"><span>No</span></label></div></fieldset></div><div class="rc-q"><fieldset><legend>8. Can you point to your obligations on security incidents, subcontractor changes and the return or deletion of data?</legend><div class="rc-opts"><label><input type="radio" name="q8" value="yes"><span>Yes</span></label><label><input type="radio" name="q8" value="some"><span>Some of them</span></label><label><input type="radio" name="q8" value="no"><span>No</span></label></div></fieldset></div></div>
+    <div class="rc-actions"><button type="button" class="rc-btn" id="rc-go">Show my results</button><span class="rc-msg" id="rc-msg" role="status"></span></div>
     <section id="rc-result" aria-live="polite">
-      <h2>Your checklist</h2>
-      <p class="rc-date" id="rc-date"></p>
       <div id="rc-groups"></div>
-      <p class="rc-small">This checklist is general information based on your answers. It is not legal advice, and completing it does not establish that your contracts or product comply with any law.</p>
+      <p class="rc-small">This is general information based on your answers. It is not legal advice, and it does not establish that your contracts or product comply with any law. Nothing you entered has left this page.</p>
       <p class="rc-print" style="margin-top:22px"><button type="button" class="rc-btn ghost" id="rc-print">Print or save as PDF</button></p>
-      <div class="rc-cta">
-        <h3>Have a customer agreement in front of you?</h3>
-        <p>Ember Legal reviews and drafts SaaS agreements, master services agreements and data processing terms. Get a clear scope and quote before work begins.</p>
-        <a class="rc-btn" href="https://www.emberlegal.ca/services/saas-agreement-review" target="_blank" rel="noopener">Request a review →</a>
-      </div>
     </section>
   </main>
   <footer>
@@ -187,64 +188,56 @@
 
 <script>
 (function(){
-  var OPC='https://www.priv.gc.ca/en/privacy-topics/privacy-for-businesses/appropriate-handling-of-personal-information/gd_third-party_202609/';
-  var OUT='https://www.priv.gc.ca/en/privacy-topics/employers-and-employees/outsourcing/02_05_d_57_os_01/';
+  var E='https://www.emberlegal.ca';
   function val(n){var e=document.querySelector('input[name="'+n+'"]:checked');return e?e.value:null}
   function build(a){
-    var docs=[],ask=[],verify=[],src=[],law=[];
-    // Documents to assemble
-    if(a.q2==='own'||a.q2==='none') docs.push('Your current customer agreement or terms of service, with the order form the customer will sign.');
-    if(a.q2==='theirs') docs.push('The customer\u2019s agreement and every schedule, policy and linked document it incorporates, in the versions that will apply.');
-    if(a.q3!=='no'){
-      if(a.q4==='yes') docs.push('Your data processing agreement, and a note of when it was last compared with how the product works today.');
-      else docs.push('Data processing terms. Larger customers will usually ask for them, and may send their own if you have none.');
-      docs.push('A plain description of the personal information you handle for customers and what you do with it.');
-    }
-    if(a.q5!=='no') docs.push('A current list of the hosting, integration'+(a.q5==='ai'?', AI':'')+' and other providers that touch customer data, with the location of each.');
-    docs.push('Your security documentation: a summary of safeguards, any independent audit report, and your incident response procedure.');
-    if(a.q1!=='business') docs.push('Any procurement questionnaire or privacy assessment the '+(a.q1==='public'?'public body':'public-sector customer')+' has asked you to complete, and your earlier answers to similar ones.');
-    // Questions to resolve
-    if(a.q2==='theirs') ask.push('Which document governs if the customer\u2019s terms and your order form disagree?');
-    if(a.q2==='none') ask.push('Will the deal be done on your paper or the customer\u2019s? The answer changes how much of the negotiation is yours to lead.');
-    if(a.q3==='unsure') ask.push('Does the product store or process information about identifiable people for the customer? Settle this first; most of the other questions depend on it.');
-    if(a.q6!=='no') ask.push('What exactly is the location request: storage at rest, processing, backups, support access, or all of them? '+(a.q6==='unsure'?'Ask before the contract arrives.':'Each is a separate commitment.'));
-    if(a.q7!=='yes') ask.push('What will you be permitted to do with customer data beyond providing the service, including product improvement and training AI models?');
-    if(a.q8!=='yes') ask.push('How quickly must you notify the customer of a security incident, and does the clock start on suspicion or on confirmation?');
-    if(a.q8!=='yes') ask.push('What notice must you give before adding or replacing a subcontractor, and can the customer object?');
-    if(a.q8!=='yes') ask.push('When the contract ends, in what format and within what period will you return or delete the customer\u2019s data?');
-    if(a.q1!=='business') ask.push('Which privacy statute governs the customer, and what does it require the customer to obtain from you in writing?');
-    ask.push('What is your liability cap, and does it apply to confidentiality and data protection obligations?');
-    // Commitments to verify
-    if(a.q6!=='no') verify.push('Every location you are asked to promise, against where data is actually stored, processed, backed up and accessed by support staff.');
-    if(a.q5!=='no') verify.push('Your providers\u2019 own terms: you cannot promise a customer more than the companies you depend on have promised you.');
-    if(a.q5==='ai') verify.push('What your AI providers retain, whether they may train on it, and whether your customer-facing terms say the same thing.');
-    if(a.q7!=='yes') verify.push('Any statement about data use in your sales material or website, against what the product and your analytics really do.');
-    verify.push('Availability and support commitments, against your recent uptime and the hours your team can realistically cover.');
-    if(a.q3!=='no') verify.push('Your ability to find, export and delete one customer\u2019s data on request, tested before you agree to a deadline for it.');
-    // Sources
-    src.push('<a href="'+OPC+'" target="_blank" rel="noopener">Office of the Privacy Commissioner of Canada: Guidance on assessing third-party service providers</a>. It sets out what your customers are being told to ask of providers like you.');
-    src.push('<a href="'+OUT+'" target="_blank" rel="noopener">Office of the Privacy Commissioner of Canada: outsourcing and accountability for personal information transferred for processing</a>.');
-    if(a.q5!=='no'||a.q6!=='no') src.push('<a href="/tools">The Sovereignty Index</a>, for the ownership and data location of the providers you rely on.');
-    // Lawyer
-    if(a.q2==='theirs') law.push('The customer\u2019s agreement itself, before you respond to it.');
-    if(a.q3!=='no'&&a.q4!=='yes') law.push('Data processing terms, drafted or reviewed against how the product works.');
-    if(a.q1!=='business') law.push('Public-sector privacy and procurement requirements that the customer must pass down to you.');
-    if(a.q6==='yes') law.push('Any contractual commitment about where data will be stored or processed.');
-    if(a.q5==='ai'||a.q7!=='yes') law.push('Clauses on permitted data use and AI training.');
-    law.push('Limits of liability and indemnities, particularly where they are uncapped for data incidents.');
-    return [['Documents to assemble',docs],['Questions to resolve before signing',ask],['Commitments to verify against how the product works',verify],['General guidance and official sources',src],['Items that may warrant a lawyer\u2019s review',law]];
+    var I=[]; function add(w,t,x){I.push({w:w,t:t,x:x})}
+    var theirs=a.q0==='theirs'||a.q0==='rfp';
+    if(a.q6==='yes') add(95,'The customer\u2019s data residency requirements','Your customer has requested specific arrangements concerning the location of its information. Establish whether those requirements extend to processing, backups and support access, and whether your providers can accommodate them.');
+    if(a.q6==='unsure') add(60,'Where the customer expects its information to be kept','The customer has not yet said whether it requires particular storage or processing locations. It is worth asking before the agreement arrives, and establishing what your providers can accommodate.');
+    if(a.q5==='ai') add(90,'Your use of third-party AI providers','The proposed agreement should account for any customer information submitted to an AI provider, how long that information is retained and whether it may be used for training or product improvement.');
+    if(a.q3!=='no'&&a.q4==='no') add(88,'Data processing terms','You indicated that you do not currently have a data processing agreement. '+(theirs?'The customer\u2019s proposed terms should be considered alongside the obligations you have undertaken with your own providers.':'Larger customers will generally ask for one, and may supply their own if you cannot.'));
+    if(a.q3!=='no'&&a.q4==='draft') add(70,'Completing your data processing terms','Your data processing terms are still in progress. They should correspond to how the product handles personal information today and to the commitments your providers have made to you.');
+    if(a.q3==='unsure') add(85,'Whether you handle personal information','Establish whether the product stores or processes information about identifiable people for the customer. Most of the customer\u2019s privacy requirements depend on the answer.');
+    if(a.q8!=='yes') add(80,'Responsibility for security incidents','Compare the customer\u2019s reporting deadlines with the notice you are entitled to receive from your subcontractors and hosting providers.');
+    if(a.q7!=='yes') add(75,'Permitted uses of customer information','You have not fully defined what you may do with customer information beyond providing the service. Customers will ask, particularly about product improvement and the training of AI models.');
+    if(a.q5!=='no') add(65,'Commitments that depend on your providers','You rely on third-party providers to deliver the service. What you are able to promise a customer about location, security and subcontractors is limited by what those providers have promised you.');
+    if(a.q1!=='business') add(72,'Public-sector requirements','A '+(a.q1==='public'?'public body':'supplier to the public sector')+' may be required by legislation or by its own customer to obtain particular commitments from you in writing. Ask which requirements it is obliged to pass on.');
+    if(a.q0==='theirs') add(68,'Which terms prevail','Where the customer\u2019s agreement incorporates schedules, policies or linked documents, establish which versions apply and which document governs if they disagree.');
+    if(a.q0==='questionnaire') add(78,'Answers that become commitments','Responses to a privacy or security questionnaire are often incorporated into the contract. Each answer should describe what the product does now, not what is planned.');
+    if(a.q0==='rfp') add(78,'Undertakings in your proposal','An undertaking in a procurement response may subsequently form part of the contract. Consider the privacy and technology requirements alongside the proposed terms of the engagement.');
+    if(a.q8!=='yes') add(55,'Return and deletion of information','Establish in what format and within what period you can return or delete a customer\u2019s information when the agreement ends, before agreeing to a deadline.');
+    I.sort(function(x,y){return y.w-x.w});
+    var D=[];
+    if(a.q0==='theirs'||a.q0==='rfp') D.push('The customer\u2019s proposed agreement and accompanying schedules.');
+    D.push('Your existing subscription or services agreement.');
+    if(a.q5!=='no') D.push('Your hosting'+(a.q5==='ai'?' and AI':'')+' providers\u2019 contractual terms.');
+    if(a.q3!=='no'&&a.q4!=='no') D.push('Your data processing terms.');
+    if(a.q0==='questionnaire'||a.q0==='rfp'||a.q1!=='business') D.push('Any privacy or security questionnaire you have completed for the customer.');
+    var F;
+    if(a.q0==='theirs') F=['Reviewing the proposed agreement','Ember Legal can review the customer\u2019s proposed terms alongside your existing supplier arrangements, identify commitments that may be difficult to fulfil and assist with negotiating amendments.','/services/contract-review','Request a contract review'];
+    else if(a.q0==='own') F=['Preparing your customer agreements','Ember Legal can prepare your subscription or services agreement and accompanying terms so that they reflect how the product works and what your providers have agreed to.','/services/contract-drafting','Commercial agreement drafting'];
+    else if(a.q0==='rfp') F=['Negotiating the customer\u2019s terms','Ember Legal can assist with the commercial and privacy provisions of the proposed contract, including commitments you may have difficulty fulfilling.','/services/contract-negotiation','Commercial contract negotiation'];
+    else if(a.q0==='preparing') F=['Legal services for software companies','Ember Legal advises technology companies on customer agreements, data processing terms and the corporate matters that accompany growth.','/industries/technology','Technology and software'];
+    else if(a.q3!=='no'&&a.q4!=='yes') F=['Preparing a data processing agreement','Ember Legal can prepare data processing terms that correspond to your product, your subcontractors and the commitments your providers have made to you.','/services/data-processing-and-sharing-agreements','Data processing and sharing agreements'];
+    else F=['Reviewing your customer agreements','Ember Legal can review your existing customer agreements alongside your supplier arrangements and identify commitments that may be difficult to fulfil.','/services/contract-review','Request a contract review'];
+    return {issues:I,docs:D,final:F};
   }
+  function issue(i){return '<div class="rc-issue"><h4>'+i.t+'</h4><p>'+i.x+'</p></div>'}
   document.getElementById('rc-go').addEventListener('click',function(){
-    var a={},missing=0;['q1','q2','q3','q4','q5','q6','q7','q8'].forEach(function(k){a[k]=val(k);if(!a[k])missing++});
+    var a={},missing=0;['q0','q1','q3','q4','q5','q6','q7','q8'].forEach(function(k){a[k]=val(k);if(!a[k])missing++});
     var msg=document.getElementById('rc-msg');
     if(missing){msg.textContent=missing+(missing===1?' question is':' questions are')+' still unanswered.';return}
     msg.textContent='';
-    var html='';build(a).forEach(function(g){html+='<div class="rc-group"><h3>'+g[0]+'</h3><ul>'+g[1].map(function(i){return '<li>'+i+'</li>'}).join('')+'</ul></div>'});
-    document.getElementById('rc-groups').innerHTML=html;
-    document.getElementById('rc-date').textContent='Prepared '+new Date().toLocaleDateString('en-CA',{year:'numeric',month:'long',day:'numeric'})+'. Nothing you entered has left this page.';
-    var r=document.getElementById('rc-result');r.style.display='block';r.scrollIntoView({behavior:'smooth',block:'start'});
+    var r=build(a),top=r.issues.slice(0,4),rest=r.issues.slice(4),h='';
+    h+='<div class="rc-group"><h3>Issues to address</h3>'+(top.length?top.map(issue).join(''):'<p class="rc-none">Your answers did not identify a particular issue. The documents below are still worth having to hand.</p>');
+    if(rest.length) h+='<details class="rc-more"><summary>'+rest.length+' further '+(rest.length===1?'issue':'issues')+'</summary>'+rest.map(issue).join('')+'</details>';
+    h+='</div><div class="rc-group"><h3>Documents to have available</h3><ul>'+r.docs.map(function(d){return '<li>'+d+'</li>'}).join('')+'</ul></div>';
+    h+='<div class="rc-group"><h3>'+r.final[0]+'</h3><p class="rc-final">'+r.final[1]+'</p><p><a href="'+E+r.final[2]+'" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">'+r.final[3]+' \u2192</a></p></div>';
+    document.getElementById('rc-groups').innerHTML=h;
+    var el=document.getElementById('rc-result');el.style.display='block';el.scrollIntoView({behavior:'smooth',block:'start'});
   });
-  document.getElementById('rc-print').addEventListener('click',function(){window.print()});
+  document.getElementById('rc-print').addEventListener('click',function(){document.querySelectorAll('.rc-more').forEach(function(d){d.open=true});window.print()});
 })();
 </script>
 
