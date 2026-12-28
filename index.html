@@ -35,6 +35,14 @@
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,700;0,6..72,900;1,6..72,400;1,6..72,700&family=DM+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;0,800;1,400;1,700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/assets/site.css" />
 <link rel="stylesheet" href="/assets/home2a.css" />
+<script>
+(function(){
+  if(location.hash)return;
+  try{var n=performance.getEntriesByType('navigation')[0];if(n&&n.type==='back_forward')return;}catch(e){}
+  function top(){window.scrollTo({top:0,left:0,behavior:'instant'});}
+  window.addEventListener('pageshow',function(e){if(!e.persisted){top();setTimeout(top,0);}});
+})();
+</script>
 </head>
 <body>
   <nav>
