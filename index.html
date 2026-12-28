@@ -37,10 +37,13 @@
 <link rel="stylesheet" href="/assets/home2a.css" />
 <script>
 (function(){
-  if(location.hash)return;
-  try{var n=performance.getEntriesByType('navigation')[0];if(n&&n.type==='back_forward')return;}catch(e){}
-  function top(){window.scrollTo({top:0,left:0,behavior:'instant'});}
-  window.addEventListener('pageshow',function(e){if(!e.persisted){top();setTimeout(top,0);}});
+  if(location.hash||!('scrollRestoration' in history))return;
+  history.scrollRestoration='manual';
+  var t='navigate';try{t=performance.getEntriesByType('navigation')[0].type;}catch(e){}
+  window.addEventListener('pagehide',function(){try{sessionStorage.setItem('uh-y',String(window.scrollY));}catch(e){}});
+  if(t!=='back_forward')return;
+  window.addEventListener('load',function(){var y=0;try{y=parseInt(sessionStorage.getItem('uh-y'),10)||0;}catch(e){}
+    if(y)window.scrollTo({top:y,left:0,behavior:'instant'});});
 })();
 </script>
 </head>
