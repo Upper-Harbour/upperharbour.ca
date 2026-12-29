@@ -35,7 +35,8 @@ jobs:
           path: _site
 
   deploy:
-    if: ${{ inputs.deploy }}
+    # Only the main branch can be deployed, and only when asked.
+    if: ${{ inputs.deploy && github.ref == 'refs/heads/main' }}
     needs: build
     runs-on: ubuntu-latest
     permissions:
