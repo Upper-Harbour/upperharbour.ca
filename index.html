@@ -28,6 +28,17 @@
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,700;0,6..72,900;1,6..72,400;1,6..72,700&family=DM+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;0,800;1,400;1,700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/assets/site.css" />
 <link rel="stylesheet" href="/assets/home2a.css" />
+<script>
+(function(){
+  if(location.hash||!('scrollRestoration' in history))return;
+  history.scrollRestoration='manual';
+  var t='navigate';try{t=performance.getEntriesByType('navigation')[0].type;}catch(e){}
+  window.addEventListener('pagehide',function(){try{sessionStorage.setItem('uh-y',String(window.scrollY));}catch(e){}});
+  if(t!=='back_forward')return;
+  window.addEventListener('load',function(){var y=0;try{y=parseInt(sessionStorage.getItem('uh-y'),10)||0;}catch(e){}
+    if(y)window.scrollTo({top:y,left:0,behavior:'instant'});});
+})();
+</script>
 </head>
 <body>
   <nav>
