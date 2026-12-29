@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <script>/* Analytics is switched off. Calls to gtag do nothing. */function gtag(){}</script>
+  <script src="/assets/analytics.js"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy assessments and procurement documentation for software vendors | Upper Harbour</title>
   <meta name="description" content="Canadian institutions increasingly require software suppliers to document how they collect, store, process and protect information. Upper Harbour helps technology companies prepare the assessments and supporting evidence." />
@@ -396,6 +396,19 @@
             </div>
           </div>
 
+          <div class="form-group full">
+            <label class="form-label" for="discovery_source">How did you hear about Upper Harbour? (optional)</label>
+            <select class="form-select" id="discovery_source" name="discovery_source">
+              <option value="">Select one</option>
+              <option>Search engine</option>
+              <option>AI assistant (ChatGPT, Claude, Perplexity or similar)</option>
+              <option>LinkedIn</option>
+              <option>News article or newsletter</option>
+              <option>Referral from a colleague or customer</option>
+              <option>Other</option>
+            </select>
+          </div>
+
           <div class="form-group full" style="margin-bottom:0">
             <label class="form-label" for="notes">Anything else we should know?</label>
             <textarea class="form-input" id="notes" name="notes" rows="3" placeholder="Encryption details, compliance certifications, hosting architecture notes, etc." style="resize:vertical"></textarea>
@@ -497,7 +510,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span class="footer-copy">&copy; 2027 Upper Harbour. All rights reserved. &middot; <a href="/privacy" style="color:var(--muted);text-decoration:none;border-bottom:1px solid rgba(107,123,141,0.3);">Privacy</a> &middot; <a href="/terms" style="color:var(--muted);text-decoration:none;border-bottom:1px solid rgba(107,123,141,0.3);">Terms</a></span>
+      <span class="footer-copy">&copy; 2027 Upper Harbour. All rights reserved. &middot; <a href="/privacy" style="color:var(--muted);text-decoration:none;border-bottom:1px solid rgba(107,123,141,0.3);">Privacy</a> &middot; <a href="/terms" style="color:var(--muted);text-decoration:none;border-bottom:1px solid rgba(107,123,141,0.3);">Terms</a> &middot; <a href="#" data-cookie-prefs style="color:var(--muted);text-decoration:none;border-bottom:1px solid rgba(107,123,141,0.3);">Cookie preferences</a></span>
     </div>
   </footer>
 
@@ -522,6 +535,8 @@
           headers: { 'Accept': 'application/json' }
         }).then(function(r) {
           if (r.ok) {
+            // Counted once, with no details from the form.
+            if (!form.dataset.counted) { form.dataset.counted = '1'; gtag('event', 'vendor_listing_submitted'); }
             form.style.display = 'none';
             document.getElementById('form-success').style.display = 'block';
           } else {

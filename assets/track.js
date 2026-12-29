@@ -1,4 +1,4 @@
-// Analytics is switched off. Keep calls to gtag harmless on every page.
+// Keep calls to gtag harmless on pages that do not load the analytics script.
 window.gtag = window.gtag || function(){};
 
 // Clean addresses: the .html and /index.html forms go to the page without them.
