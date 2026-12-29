@@ -69,7 +69,7 @@
       {
         "@type": "Question",
         "name": "What is the difference between data residency and data sovereignty?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Data residency refers to the physical location where data is stored. Data sovereignty refers to which country's laws govern the data. A SaaS tool can offer Canadian data residency (servers in Canada) while the parent company remains subject to US jurisdiction through the CLOUD Act. Upper Harbour's research found that of the 790 tools in its Canadian Technology Sovereignty Index, 81% of non-Canadian tools offering Canadian data residency are still CLOUD Act exposed because their parent companies are US-incorporated. Data residency is a geographic configuration; data sovereignty is a legal and corporate structure question." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Data residency refers to the physical location where data is stored. Data sovereignty refers to which country's laws govern the data. A SaaS tool can offer Canadian data residency (servers in Canada) while the parent company remains subject to US jurisdiction through the CLOUD Act. A tool that offers Canadian data residency can still be within reach of the CLOUD Act where its provider is US-controlled. Data residency is a geographic configuration; data sovereignty is a legal and corporate structure question." }
       },
       {
         "@type": "Question",
@@ -94,7 +94,7 @@
       {
         "@type": "Question",
         "name": "What is HarbourScan?",
-        "acceptedAnswer": { "@type": "Answer", "text": "HarbourScan is a free, browser-based SaaS compliance assessment tool built by Upper Harbour. It maps an organization's SaaS tools to their parent jurisdictions, flags CLOUD Act exposure, identifies missing Transfer Impact Assessments and Data Processing Agreements, and generates a compliance gap report. HarbourScan draws on Upper Harbour's database of 790 mapped tools across 41 categories. The assessment takes approximately 10 minutes and shows results in the browser without a signup; a list is sent to Upper Harbour only if the user asks for an emailed summary. HarbourScan was created by Joshua van Es, founder of Upper Harbour, to provide Canadian organizations with an accessible entry point for Law 25 and PIPEDA compliance." }
+        "acceptedAnswer": { "@type": "Answer", "text": "HarbourScan is a free, browser-based SaaS compliance assessment tool built by Upper Harbour. It maps an organization's SaaS tools to their parent jurisdictions, flags CLOUD Act exposure, and identifies questions to investigate, including privacy assessment considerations. HarbourScan draws on Upper Harbour's database of 790 mapped tools across 41 categories. The assessment takes approximately 10 minutes and shows results in the browser without a signup; a list is sent to Upper Harbour only if the user asks for an emailed summary. HarbourScan was created by Joshua van Es, founder of Upper Harbour, to provide Canadian organizations with an accessible entry point for Law 25 and PIPEDA compliance." }
       },
       {
         "@type": "Question",
@@ -109,7 +109,7 @@
       {
         "@type": "Question",
         "name": "Does Canadian data residency protect against the CLOUD Act?",
-        "acceptedAnswer": { "@type": "Answer", "text": "No. Canadian data residency means data is stored on servers physically located in Canada. However, if the SaaS vendor's parent company is US-incorporated, the data remains subject to the CLOUD Act regardless of where it is physically stored. A US court order can compel a US-headquartered company to produce data stored in Canadian data centres. In June 2025, Microsoft France's director of public and legal affairs confirmed under oath before the French Senate that if a legally valid US order is issued, Microsoft is obligated to comply regardless of where data is stored. According to Upper Harbour's analysis, 81% of non-Canadian SaaS tools that offer Canadian data residency are still CLOUD Act exposed because their parent companies are US-incorporated. To achieve true data sovereignty, organizations need Canadian-headquartered vendors — not just Canadian-hosted infrastructure." }
+        "acceptedAnswer": { "@type": "Answer", "text": "No. Canadian data residency means data is stored on servers physically located in Canada. However, if the SaaS vendor's parent company is US-incorporated, the data remains subject to the CLOUD Act regardless of where it is physically stored. A US court order can compel a US-headquartered company to produce data stored in Canadian data centres. In June 2025, Microsoft France's director of public and legal affairs confirmed under oath before the French Senate that if a legally valid US order is issued, Microsoft is obligated to comply regardless of where data is stored. A tool that offers Canadian data residency can still be within reach of the CLOUD Act where its provider is US-controlled. To achieve true data sovereignty, organizations need Canadian-headquartered vendors — not just Canadian-hosted infrastructure." }
       },
       {
         "@type": "Question",
@@ -165,11 +165,10 @@
     <div class="stat-grid">
       <div class="stat-box"><div class="stat-num" id="statTools">790</div><div class="stat-label">tools mapped</div></div>
       <div class="stat-box"><div class="stat-num red" id="statCloudAct">61%</div><div class="stat-label">Subject to the US CLOUD Act</div></div>
-      <div class="stat-box"><div class="stat-num gold" id="statCaResExposed">81%</div><div class="stat-label">With CA residency still CLOUD Act exposed</div></div>
       <div class="stat-box"><div class="stat-num" id="statCanadian">19%</div><div class="stat-label">Canadian-owned</div></div>
     </div>
 
-    <p>Of the <span id="bodyTotal2">790</span> tools in the index, <span id="bodyUSCount">459</span> (<span id="bodyUSPct">58</span>%) are parented in the United States and subject to the CLOUD Act. Among the tools that offer Canadian data residency as an option, <span id="bodyCaResPct">80</span>% are still CLOUD Act exposed because their parent companies are US-incorporated. Only <span id="bodyCdnPct">19</span>% of tools in the index are Canadian-headquartered, offering both data residency and data sovereignty.</p>
+    <p>Of the <span id="bodyTotal2">790</span> tools in the index, <span id="bodyUSCount">459</span> (<span id="bodyUSPct">58</span>%) are parented in the United States and subject to the CLOUD Act. A tool that offers Canadian data residency can still be within reach of the CLOUD Act where its provider is US-controlled. Only <span id="bodyCdnPct">19</span>% of tools in the index are Canadian-headquartered, offering both data residency and data sovereignty.</p>
 
     <h2>Jurisdiction breakdown by category</h2>
     <p>CLOUD Act exposure varies significantly by SaaS category. Categories dominated by US vendors present the highest jurisdictional risk for Canadian organizations under Law 25:</p>
@@ -232,8 +231,8 @@
     </div>
 
     <h2>What this means for Canadian organizations</h2>
-    <p>A typical Canadian organization using 15–20 SaaS tools will find that 60–80% of their stack is CLOUD Act exposed. For Quebec organizations subject to Law 25, this means 10–16 Transfer Impact Assessments are likely required — each documenting the jurisdictional exposure, the legal framework of the receiving jurisdiction, and the contractual safeguards in place.</p>
-    <p>Most Canadian organizations have not completed a single TIA. This requirement has been in effect since September 22, 2023. Organizations that are using cross-border SaaS tools without documented assessments have been technically non-compliant for over two years.</p>
+    <p>A typical Canadian organization using 15–20 SaaS tools will find that 60–80% of their stack is CLOUD Act exposed. For Quebec organizations, each of those tools raises the question of whether section 17&rsquo;s assessment requirement applies to the way it is used.</p>
+    <p> This requirement has been in effect since September 22, 2023. Organizations that are using cross-border SaaS tools without documented assessments have been technically non-compliant for over two years.</p>
 
     <div class="callout">
       <div class="callout-label">About the methodology</div>
@@ -241,7 +240,7 @@
     </div>
 
     <h2>Compliance implications</h2>
-    <p><strong>Under Law 25 (Quebec):</strong> Every US-parented SaaS tool processing personal information of Quebec residents triggers a mandatory Transfer Impact Assessment. The assessment must evaluate the US legal framework — including the CLOUD Act — and document whether adequate protections exist. Canadian data residency does not eliminate this requirement.</p>
+    <p><strong>Under Quebec&rsquo;s private-sector legislation:</strong> Section 17 requires an assessment before an enterprise communicates personal information outside Quebec, or entrusts a person or body outside Quebec with collecting, using, communicating or keeping it on its behalf. Whether that applies to a given tool depends on where the information is stored, processed and accessed, not on the provider&rsquo;s ownership alone. Where it applies, the assessment considers the legal framework of the destination, and the arrangement must be the subject of a written agreement. <a href="https://www.legisquebec.gouv.qc.ca/en/pdf/cs/P-39.1.pdf#page=10" target="_blank" rel="noopener" style="color:var(--teal);">Section 17 &rarr;</a></p>
     <p><strong>Under PIPEDA (Federal):</strong> While PIPEDA doesn't mandate formal TIAs, the Office of the Privacy Commissioner recommends organizations assess the legal framework of foreign jurisdictions. The proposed Consumer Privacy Protection Act (CPPA) would make this assessment mandatory at the federal level.</p>
     <p><strong>For government procurement:</strong> Federal and provincial government RFPs increasingly include data sovereignty requirements. The Government of Canada's Digital Sovereignty Framework identifies foreign technology dependencies as a strategic risk. Vendors selling into government need documented sovereignty positioning across their SaaS stack.</p>
 
@@ -269,7 +268,7 @@
     </div>
     <div class="faq-item">
       <div class="faq-q">Does Canadian data residency protect against the CLOUD Act?</div>
-      <div class="faq-a">No. Canadian data residency means data is stored in Canada, but if the vendor's parent company is US-incorporated, the CLOUD Act still applies. Upper Harbour's research found that 81% of non-Canadian SaaS tools offering Canadian data residency are still CLOUD Act exposed. In June 2025, Microsoft France's director of public and legal affairs confirmed under oath before the French Senate that Microsoft cannot guarantee data sovereignty — if a valid US legal order is issued, the company must comply regardless of where data is stored.</div>
+      <div class="faq-a">No. Canadian data residency means data is stored in Canada, but if the vendor's parent company is US-incorporated, the CLOUD Act still applies. A tool that offers Canadian data residency can still be within reach of the CLOUD Act where its provider is US-controlled. In June 2025, Microsoft France's director of public and legal affairs confirmed under oath before the French Senate that Microsoft cannot guarantee data sovereignty — if a valid US legal order is issued, the company must comply regardless of where data is stored.</div>
     </div>
     <div class="faq-item">
       <div class="faq-q">How many SaaS tools are CLOUD Act exposed?</div>

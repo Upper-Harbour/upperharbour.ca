@@ -60,3 +60,7 @@ build/
 /scratch/
 *.bak
 *.tmp
+
+# ── Built public site ────────────────────────────────────────────
+_site/
+_site-not-published.txt

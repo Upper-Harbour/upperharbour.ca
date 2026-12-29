@@ -310,7 +310,7 @@
     </div>
 
         <!-- Verdict text -->
-    <p class="verdict-reveal" style="font-size:17px;line-height:1.65;margin-top:20px;margin-bottom:0;color:var(--slate);opacity:0;transform:translateY(8px);transition:opacity 0.6s ease,transform 0.6s ease;"><span style="color:#E4685A;font-weight:700;font-size:19px;">✗ High Risk</span> — Trello is owned by Atlassian Corporation (Delaware, US) and fully CLOUD Act exposed. Unlike its sibling products Jira and Confluence, <strong>Trello does not support data residency</strong> — all data is stored in the United States with no option to choose a different region.</p>
+    <p class="verdict-reveal" style="font-size:17px;line-height:1.65;margin-top:20px;margin-bottom:0;color:var(--slate);opacity:0;transform:translateY(8px);transition:opacity 0.6s ease,transform 0.6s ease;"><span style="color:#E4685A;font-weight:700;font-size:19px;">✗ High Risk</span> — Trello is owned by Atlassian Corporation (Delaware, US) and CLOUD Act exposed. Unlike its sibling products Jira and Confluence, <strong>Trello does not support data residency</strong> — all data is stored in the United States with no option to choose a different region.</p>
   </header>
 
   <article class="article-body">
@@ -327,7 +327,7 @@
 
 
     <h2 class="reveal">Is Trello CLOUD Act exposed for Canadian organizations?</h2>
-    <p>Yes — and Trello has a sovereignty story that surprises many organizations. Trello is owned by Atlassian Corporation, the same parent company that owns <a href="/tools/jira" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Jira</a> and Confluence. Atlassian is incorporated in Delaware and fully subject to the CLOUD Act. But here's the critical difference: <strong>while Jira and Confluence offer Canadian data residency across 11 regions on all paid plans, Trello offers no data residency at all.</strong></p>
+    <p>Yes — and Trello has a sovereignty story that surprises many organizations. Trello is owned by Atlassian Corporation, the same parent company that owns <a href="/tools/jira" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Jira</a> and Confluence. Atlassian is incorporated in Delaware and subject to the CLOUD Act. But here's the critical difference: <strong>while Jira and Confluence offer Canadian data residency across 11 regions on all paid plans, Trello offers no data residency at all.</strong></p>
     <p>This is because Trello runs on a separate infrastructure platform. Jira and Confluence run on Atlassian's "Micros" platform — a modern architecture built with data residency support. Trello runs on a legacy "non-Micros" platform that predates Atlassian's data residency infrastructure. Atlassian has not yet migrated Trello to the Micros platform or extended data residency capabilities to it.</p>
     <p>The practical consequence: <strong>all Trello board data, card data, attachments, comments, and user content is stored exclusively in the United States on AWS.</strong> There is no option to pin data to Canada, the EU, or any other region. There is no customer-managed encryption. For sovereignty purposes, Trello is one of the weakest tools in the Atlassian suite.</p>
     <p>This creates an important planning consideration: if you're using both Trello and Jira, your Jira data may be pinned to Canada while your Trello data is stuck in the US. Document this discrepancy in your compliance records.</p>
@@ -489,7 +489,7 @@
       </div>
       <div class="expand-content">
         <div class="faq-item-inline"><h3>Does Trello offer data residency?</h3><p>No. Unlike Jira and Confluence (which offer Canadian data residency on all paid plans across 11 regions), Trello does not support data residency. All data is stored in the US with no option to choose a different region.</p></div>
-        <div class="faq-item-inline"><h3>Is Trello subject to the US CLOUD Act?</h3><p>Yes. Trello is owned by Atlassian Corporation, incorporated in Delaware since October 2022. All data is subject to US legal process under the CLOUD Act.</p></div>
+        <div class="faq-item-inline"><h3>Is Trello subject to the US CLOUD Act?</h3><p>Yes. Trello is owned by Atlassian Corporation, incorporated in Delaware since October 2022. Data the provider possesses, has custody of or controls can be reached by a lawful US order under the CLOUD Act.</p></div>
         <div class="faq-item-inline"><h3>Why does Jira have Canadian data residency but Trello doesn't?</h3><p>Jira runs on Atlassian's "Micros" platform built with data residency support. Trello runs on a separate "non-Micros" legacy platform. Atlassian has not yet extended data residency to Trello and has not announced a timeline.</p></div>
         <div class="faq-item-inline"><h3>Should I migrate from Trello to Jira for sovereignty?</h3><p>If sovereignty compliance matters, yes. Jira offers Canadian data residency on all paid plans and CMK encryption. Trello offers neither. Atlassian provides migration tools for Trello-to-Jira transitions.</p></div>
         <div class="faq-item-inline"><h3>Do I need a TIA for Trello under Law 25?</h3><p>Yes. Trello data is stored in the US with no data residency options. A TIA is required for any Quebec organization processing personal information through Trello boards and cards.</p></div>

@@ -1,0 +1,49 @@
+# Builds the approved public site and, only when asked, deploys it.
+# Nothing here runs by itself: start it by hand from the Actions tab.
+# Deploying requires the repository's Pages source to be set to "GitHub Actions".
+name: Public site
+
+on:
+  workflow_dispatch:
+    inputs:
+      deploy:
+        description: "Deploy the built site (leave unticked to build and inspect only)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build the public site
+        run: python3 scripts/build_site.py
+      - name: List what was left out
+        run: cat _site-not-published.txt
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    if: ${{ inputs.deploy }}
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
