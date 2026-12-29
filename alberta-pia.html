@@ -553,7 +553,7 @@ html{scroll-padding-top:100px}
 
   <div class="faq-item">
     <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">How long does it take to complete a PIA manually?</div>
-    <div class="faq-a">The jurisdictional research for Sections F, G, and H2 typically takes 20&ndash;40 hours per SaaS tool &mdash; identifying parent companies, mapping corporate jurisdiction, assessing CLOUD Act exposure, evaluating data residency. Our tool generates these answers instantly from a <a href="/sovereignty-index">790-tool database</a>, reducing weeks of research to minutes.</div>
+    <div class="faq-a">The jurisdictional research for Sections F, G, and H2 typically takes 20&ndash;40 hours per SaaS tool &mdash; identifying parent companies, mapping corporate jurisdiction, assessing CLOUD Act exposure, evaluating data residency. Our tool generates these answers instantly from a <a href="/tools">790-tool database</a>, reducing weeks of research to minutes.</div>
   </div>
 
   <div class="faq-item">
@@ -717,7 +717,7 @@ html{scroll-padding-top:100px}
         sm=document.getElementById('outputSummary');
     var ex=selected.filter(function(t){return t.cloudAct}),
         cn=selected.filter(function(t){return t.jurisdiction==='Canada'});
-    sm.innerHTML='<p><strong>'+selected.length+' tools assessed</strong> \u00b7 '+ex.length+' CLOUD Act \u00b7 '+cn.length+' Canadian \u00b7 '+new Date().toLocaleDateString('en-CA')+' \u00b7 <a href="/sovereignty-index">Sovereignty Index</a> (790 tools)</p>';
+    sm.innerHTML='<p><strong>'+selected.length+' tools assessed</strong> \u00b7 '+ex.length+' CLOUD Act \u00b7 '+cn.length+' Canadian \u00b7 '+new Date().toLocaleDateString('en-CA')+' \u00b7 <a href="/tools">Sovereignty Index</a> (790 tools)</p>';
 
     // Section G
     sG.innerHTML=selected.map(function(t){

@@ -20,7 +20,7 @@ var regulatoryMap = {
     authority: { name: "Office of the Information and Privacy Commissioner for British Columbia", abbr: "OIPC BC", url: "https://www.oipc.bc.ca" },
     crossBorderRule: "Public bodies: BC public bodies must comply with FIPPA's disclosure requirements and applicable ministerial directions. In specified programs, projects and systems involving sensitive personal information disclosed for storage outside Canada, additional assessment is required within the privacy impact assessment, subject to the regulation's exceptions. Restrictions may also arise from particular legislation, policies or contracts. Private sector: under PIPA an organization remains responsible for personal information under its control, including information held by a service provider.",
     piaRequired: "Recommended for private organizations. Public bodies conduct privacy impact assessments in accordance with ministerial directions under FIPPA.",
-    maxPenalty: "Up to $100,000 for individuals; $500,000 for organizations under PIPA BC."
+    maxPenalty: "For the offences specified in section 56 of PIPA BC, fines of up to $10,000 for an individual and up to $100,000 for an organization."
   },
   "MB": {
     province: "Manitoba",
@@ -125,7 +125,7 @@ var regulatoryMap = {
     authority: { name: "Commission d'accès à l'information du Québec", abbr: "CAI", url: "https://www.cai.gouv.qc.ca" },
     crossBorderRule: "PIA/TIA mandatory BEFORE any transfer outside Quebec. Must assess whether receiving jurisdiction provides adequate protection based on generally accepted privacy principles. Written agreement required with recipient. Must inform affected individuals.",
     piaRequired: "Mandatory for: (1) acquiring/developing/overhauling any information system handling PI, (2) any cross-border transfer, (3) communication for research without consent. CAI published official guide and template.",
-    maxPenalty: "Administrative penalties up to $10M or 2% worldwide turnover. Penal fines up to $25M or 4% worldwide turnover. Private right of action with minimum $1,000 damages."
+    maxPenalty: "Administrative penalties up to $10M or 2% worldwide turnover. Penal fines up to $25M or 4% worldwide turnover. Where an unlawful infringement causes injury and is intentional or results from gross fault, a court awards punitive damages of at least $1,000 (section 93.1)."
   },
   "SK": {
     province: "Saskatchewan",

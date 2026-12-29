@@ -336,6 +336,7 @@
       <div class="expand-content">
         <h3>The storage vs processing distinction</h3>
         <p>The Data Regions policy covers designated content at rest and, for certain editions and data types, processing in use. The policy does not cover every data type, service or access location. For example, the original Drive file is subject to the file creator&rsquo;s policy, and Meet coverage includes specified recordings and transcripts rather than a guarantee for all live meeting media. Examine the current coverage table against the customer&rsquo;s actual subscription and use.</p>
+        <p style="font-size:13px;color:var(--muted);">Source: <a href="https://knowledge.workspace.google.com/admin/compliance/data-covered-by-data-regions" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);" target="_blank" rel="noopener">Google&rsquo;s Data Regions coverage</a></p>
 
         <div class="jurisdiction-flow">
           <div class="jf-node jf-safe"><div class="jf-label">Your Workspace Data</div><div class="jf-sub">Gmail, Drive, Docs, Meet<br>Specified data may be restricted to US or Europe</div></div>
@@ -350,9 +351,11 @@
 
         <h3>Gemini and data regions</h3>
         <p>Prompts and responses in the Gemini app and in Google Workspace with Gemini are covered by the Data Regions policy on eligible editions. Gemini for business, the agent Google announced on December 16, 2026, is a separate additional service offered under the Google Cloud Platform terms. Data Regions, Vault and self-serve Takeout did not apply to it at launch. Confirm the current terms before relying on either.</p>
+        <p style="font-size:13px;color:var(--muted);">Source: <a href="https://knowledge.workspace.google.com/admin/compliance/data-covered-by-data-regions" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);" target="_blank" rel="noopener">Google&rsquo;s Data Regions coverage</a> &middot; <a href="https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);" target="_blank" rel="noopener">Google&rsquo;s December 16, 2026 announcement</a></p>
 
         <h3>Client-side encryption</h3>
         <p>Workspace client-side encryption can protect specified content using customer-managed keys before the content reaches Google&rsquo;s infrastructure. Coverage and availability depend on the service, edition and configuration. CSE does not cover all metadata or establish blanket protection from a demand for information. It is distinct from Google Cloud&rsquo;s customer-managed encryption key offering.</p>
+        <p style="font-size:13px;color:var(--muted);">Source: <a href="https://knowledge.workspace.google.com/admin/security/protect-your-organizations-data-with-cse" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);" target="_blank" rel="noopener">Google&rsquo;s client-side encryption documentation</a></p>
 
         <h3>Quebec Law 25</h3>
         <p>Quebec&rsquo;s private-sector privacy legislation requires an enterprise to conduct a privacy impact assessment in connection with certain information technology projects involving personal information. A separate assessment requirement applies before personal information is communicated outside Quebec or certain activities involving that information are entrusted to a person or organization outside Quebec.</p>
@@ -385,11 +388,11 @@
           <tbody>
             <tr class="current"><td><strong>Google Workspace</strong></td><td>US (Alphabet)</td><td class="ct-no">Exposed</td><td class="ct-no">None (US or Europe)</td><td class="ct-partial">CSE (supported services and editions)</td></tr>
             <tr><td><a href="/tools/microsoft-365">Microsoft 365</a></td><td>US (Microsoft)</td><td class="ct-no">Exposed</td><td class="ct-partial">CDN Central/East</td><td class="ct-partial">Customer Key</td></tr>
-            <tr><td>Nextcloud (self-hosted)</td><td class="ct-yes">Your org</td><td class="ct-yes">Not exposed</td><td class="ct-yes">Full control</td><td class="ct-yes">Full control</td></tr>
+            <tr><td>Nextcloud (self-hosted)</td><td class="ct-yes">Your org</td><td class="ct-partial">Depends on host and operator</td><td class="ct-yes">Where you host it</td><td class="ct-yes">You hold the keys</td></tr>
           </tbody>
         </table></div>
         <p style="font-size:13px;color:var(--muted);">Based on <a href="/tools" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Upper Harbour Sovereignty Index</a> data. March 2026.</p>
-        <p><strong>Key finding:</strong> Google Workspace and <a href="/tools/microsoft-365" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Microsoft 365</a> are both US-incorporated and CLOUD Act exposed. Microsoft 365 offers Canadian data regions. Google Workspace&rsquo;s standard Data Regions policy offers the United States or Europe only. Workspace offers client-side encryption for supported services and editions, and Microsoft offers Customer Key. For maximum control, self-hosted Nextcloud on Canadian infrastructure is the sovereign alternative.</p>
+        <p><strong>Key finding:</strong> Google Workspace and <a href="/tools/microsoft-365" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Microsoft 365</a> are both US-incorporated and CLOUD Act exposed. Microsoft 365 offers Canadian data regions. Google Workspace&rsquo;s standard Data Regions policy offers the United States or Europe only. Workspace offers client-side encryption for supported services and editions, and Microsoft offers Customer Key. For the most control over hosting and keys, self-hosted Nextcloud on Canadian infrastructure keeps hosting and keys with your organization. Self-hosting does not put the host or your organization beyond legal process.</p>
       </div>
     </div>
 

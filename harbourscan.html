@@ -1473,10 +1473,10 @@
     // ── Dashboard stats ──
     document.getElementById('dashStats').innerHTML = `
       <div class="dash-stat"><div class="dash-num">${tools.length}</div><div class="dash-label">Tools Assessed</div></div>
-      <div class="dash-stat"><div class="dash-num" style="color:var(--red);">${exposed}</div><div class="dash-label">CLOUD Act Exposed</div></div>
-      <div class="dash-stat"><div class="dash-num" style="color:var(--gold);">${review}</div><div class="dash-label">Require Review</div></div>
+      <div class="dash-stat"><div class="dash-num" style="color:var(--red);">${exposed}</div><div class="dash-label">Classified Exposed</div></div>
+      <div class="dash-stat"><div class="dash-num" style="color:var(--gold);">${review}</div><div class="dash-label">Classified Review</div></div>
       <div class="dash-stat"><div class="dash-num" style="color:var(--teal);">${canadian}</div><div class="dash-label">Canadian</div></div>
-      <div class="dash-stat"><div class="dash-num">${cloudActCount}</div><div class="dash-label">Under CLOUD Act</div></div>
+      <div class="dash-stat"><div class="dash-num">${cloudActCount}</div><div class="dash-label">Provider subject to US CLOUD Act</div></div>
       <div class="dash-stat"><div class="dash-num">${foreignCount}</div><div class="dash-label">Foreign Jurisdiction</div></div>
     `;
 
@@ -1510,7 +1510,7 @@
     let summaryHTML = `<div style="display:grid; grid-template-columns:1fr 1fr; gap:16px;">`;
     summaryHTML += `<div style="background:var(--surface); border:1px solid var(--border-md); border-radius:8px; padding:24px; text-align:center;">
       <div style="font-family:var(--mono); font-size:36px; font-weight:800; color:var(--red);">${critical}</div>
-      <div style="font-size:13px; color:var(--muted); margin-top:4px;">Critical Compliance Gaps</div>
+      <div style="font-size:13px; color:var(--muted); margin-top:4px;">Priority items</div>
       <div style="font-size:12px; color:var(--slate); margin-top:8px;">${gaps.length} total findings identified</div>
     </div>`;
     if (isQuebec) {
