@@ -15,11 +15,11 @@ var regulatoryMap = {
     province: "British Columbia",
     laws: [
       { name: "PIPA BC", fullName: "Personal Information Protection Act", scope: "private", notes: "Substantially similar to PIPEDA. Covers private-sector organizations in BC." },
-      { name: "FIPPA", fullName: "Freedom of Information and Protection of Privacy Act", scope: "public", notes: "Requires personal info held by public bodies to be stored and accessed only in Canada." }
+      { name: "FIPPA", fullName: "Freedom of Information and Protection of Privacy Act", scope: "public", notes: "BC public bodies must comply with FIPPA's disclosure requirements and applicable ministerial directions. In specified programs, projects and systems involving sensitive personal information disclosed for storage outside Canada, additional assessment is required within the privacy impact assessment, subject to the regulation's exceptions. Restrictions may also arise from particular legislation, policies or contracts." }
     ],
     authority: { name: "Office of the Information and Privacy Commissioner for British Columbia", abbr: "OIPC BC", url: "https://www.oipc.bc.ca" },
-    crossBorderRule: "FIPPA requires public body data to remain in Canada. PIPA requires comparable protection via contractual safeguards for private sector.",
-    piaRequired: "Recommended. Mandatory for public bodies under FIPPA for new programs or systems.",
+    crossBorderRule: "Public bodies: BC public bodies must comply with FIPPA's disclosure requirements and applicable ministerial directions. In specified programs, projects and systems involving sensitive personal information disclosed for storage outside Canada, additional assessment is required within the privacy impact assessment, subject to the regulation's exceptions. Restrictions may also arise from particular legislation, policies or contracts. Private sector: under PIPA an organization remains responsible for personal information under its control, including information held by a service provider.",
+    piaRequired: "Recommended for private organizations. Public bodies conduct privacy impact assessments in accordance with ministerial directions under FIPPA.",
     maxPenalty: "Up to $100,000 for individuals; $500,000 for organizations under PIPA BC."
   },
   "MB": {

@@ -92,7 +92,7 @@
       "hq": "Mountain View, CA",
       "jurisdiction": "United States",
       "cloudAct": true,
-      "dataResidency": "Canada region available",
+      "dataResidency": "US or Europe, for specified data on eligible editions",
       "risk": "review",
       "category": "productivity",
       "industries": [
@@ -109,7 +109,7 @@
       "hq": "Mountain View, CA",
       "jurisdiction": "United States",
       "cloudAct": true,
-      "dataResidency": "Canada region available",
+      "dataResidency": "US or Europe, for specified data on eligible editions",
       "risk": "review",
       "category": "communication",
       "industries": [
@@ -124,7 +124,7 @@
       "hq": "Mountain View, CA",
       "jurisdiction": "United States",
       "cloudAct": true,
-      "dataResidency": "Canada region available",
+      "dataResidency": "US or Europe, for specified data on eligible editions",
       "risk": "review",
       "category": "file_storage",
       "industries": [
@@ -140,7 +140,7 @@
       "hq": "Mountain View, CA",
       "jurisdiction": "United States",
       "cloudAct": true,
-      "dataResidency": "Canada region available",
+      "dataResidency": "US or Europe, for specified data on eligible editions",
       "risk": "review",
       "category": "communication",
       "industries": [
@@ -4357,7 +4357,7 @@
       "hq": "Mountain View, CA",
       "jurisdiction": "United States",
       "cloudAct": true,
-      "dataResidency": "Canada region available",
+      "dataResidency": "US or Europe, for specified data on eligible editions",
       "risk": "review",
       "category": "education",
       "industries": [
