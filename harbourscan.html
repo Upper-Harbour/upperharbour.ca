@@ -1487,7 +1487,6 @@
         <div style="font-size:13px; font-weight:700; color:var(--teal); margin-bottom:12px;">Applicable Regulatory Framework</div>
         ${reg.laws ? uhLawsFor(reg, o).map(l => `<p style="font-size:13px; color:var(--slate); line-height:1.7; margin-bottom:6px;"><strong style="color:var(--ice);">${l.name}</strong>${l.scope === 'public' ? ' (public bodies)' : ''} — ${l.notes}</p>`).join('') : ''}
         ${reg.authority ? `<p style="font-size:13px; color:var(--slate); margin-bottom:6px;"><strong style="color:var(--ice);">Regulator:</strong> ${reg.authority.name}</p>` : ''}
-        ${reg.maxPenalty ? `<p style="font-size:13px; color:var(--slate);"><strong style="color:var(--ice);">Max penalty:</strong> ${reg.maxPenalty}</p>` : ''}
       </div>`;
     }
     document.getElementById('regFramework').innerHTML = regHTML;
@@ -1972,7 +1971,6 @@
           ${reg.laws ? reg.laws.map(l => `<p class="r-text"><strong>${l.name}</strong> — ${l.fullName}. ${l.notes}</p>`).join('') : '<p class="r-text">Province not specified.</p>'}
           ${reg.authority ? `<p class="r-text"><strong>Regulator:</strong> ${reg.authority.name} (${reg.authority.abbr})</p>` : ''}
           ${reg.crossBorderRule ? `<p class="r-text"><strong>Cross-border transfer rule:</strong> ${reg.crossBorderRule}</p>` : ''}
-          ${reg.maxPenalty ? `<p class="r-text"><strong>Maximum penalty:</strong> ${reg.maxPenalty}</p>` : ''}
         </div>
 
         <div class="r-section">

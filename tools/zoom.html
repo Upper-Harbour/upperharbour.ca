@@ -11,7 +11,7 @@
   <link rel="canonical" href="https://www.upperharbour.ca/tools/zoom" />
   <link rel="icon" type="image/x-icon" href="/favicon.ico" /><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <meta property="og:title" content="Is Zoom Safe for Canadian Data? Sovereignty Analysis" />
-  <meta property="og:description" content="Zoom is CLOUD Act exposed. E2EE is real but limited (disables recording, AI, breakout rooms). Canadian storage covers specified content on paid accounts. Risk 8.0/10." />
+  <meta property="og:description" content="Zoom is CLOUD Act exposed. E2EE is real but limited (disables cloud recording, live transcription and AI features). Canadian storage covers specified content on paid accounts. Risk 8.0/10." />
   <meta property="og:url" content="https://www.upperharbour.ca/tools/zoom" /><meta property="og:type" content="article" /><meta property="og:site_name" content="Upper Harbour" /><meta property="article:published_time" content="2026-02-23" /><meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,700;0,6..72,900;1,6..72,400;1,6..72,700&family=DM+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -321,7 +321,7 @@
       <div class="bento-cell b-amber"><div class="bento-label">Canadian Data Residency</div><div class="bento-value">Specified content, paid accounts</div></div>
       <div class="bento-cell b-amber"><div class="bento-label">Encryption</div><div class="bento-value"><span class="badge amber">⚠ E2EE Optional (limited)</span></div></div>
       <div class="bento-cell b-grey"><div class="bento-label">Privacy assessment</div><div class="bento-value">Depends on the organization and intended use.</div></div>
-      <div class="bento-cell b-red"><div class="bento-label">AI Companion</div><div class="bento-value">Processes via US infra</div></div>
+      <div class="bento-cell b-amber"><div class="bento-label">AI Companion</div><div class="bento-value">Processing depends on deployment and features</div></div>
     </div>
 
     <h2 class="reveal">Is Zoom CLOUD Act exposed for Canadian organizations?</h2>
@@ -347,11 +347,12 @@
         </div>
 
         <h3>End-to-end encryption: what it actually protects</h3>
-        <p>Zoom offers optional E2EE for meetings. When enabled, meeting content is encrypted on each participant's device and Zoom's servers cannot access it. This is a genuine safeguard. But E2EE has significant limitations: it is not enabled by default, administrators must turn it on, and participants must opt in per meeting. When E2EE is active, cloud recording, live transcription, breakout rooms, polling, and meeting reactions are all disabled. If a meeting is cloud-recorded, E2EE cannot apply.</p>
+        <p>Zoom offers optional E2EE for meetings. When enabled, meeting content is encrypted on each participant's device and Zoom's servers cannot access it. This is a genuine safeguard. But E2EE has significant limitations: it is not enabled by default, administrators must turn it on, and participants must opt in per meeting. When E2EE is active, cloud recording, live transcription, polling and Zoom&rsquo;s AI features are disabled. Source: <a href="https://support.zoom.com/hc/en/article?id=zm_kb&amp;sysparm_article=KB0065408" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);" target="_blank" rel="noopener">Zoom&rsquo;s end-to-end encryption guide</a>. If a meeting is cloud-recorded, E2EE cannot apply.</p>
         <p>For compliance: E2EE protects live meeting content from a CLOUD Act order. But it does <strong>not</strong> protect meeting metadata (who joined, when, duration), chat messages, cloud recordings, transcriptions, or AI-processed data. The metadata alone — which reveals who your organization meets with and how often — may constitute personal information under PIPEDA and Law 25.</p>
 
         <h3>Zoom AI Companion</h3>
-        <p>Zoom AI Companion provides meeting summarization, smart recording highlights, and chat assistance. These features process meeting content through AI models on US infrastructure. <strong>AI Companion and E2EE are mutually exclusive</strong> — you cannot use both simultaneously. When AI Companion processes a meeting with Canadian participants, the content transits through US infrastructure regardless of any other settings.</p>
+        <p>Zoom AI Companion provides meeting summarization, smart recording highlights, and chat assistance. Zoom documents several deployment options for AI Companion. Zoom-hosted models run in the region where the account is provisioned, and Canada is among the regions Zoom lists for that option. Options that add third-party models are offered in the United States and the European Union and may involve processing elsewhere, including the United States. The default depends on the account, so confirm it with Zoom. <strong>AI Companion and E2EE are mutually exclusive</strong> — you cannot use both simultaneously.</p>
+        <p style="font-size:13px;color:var(--muted);">Source: <a href="https://www.zoom.com/en/blog/ai-companion-data-residency-options/" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);" target="_blank" rel="noopener">Zoom&rsquo;s AI Companion data residency options</a></p>
 
         <h3>Quebec Law 25</h3>
         <p>Quebec&rsquo;s private-sector privacy legislation requires an enterprise to conduct a privacy impact assessment in connection with certain information technology projects involving personal information. A separate assessment requirement applies before personal information is communicated outside Quebec or certain activities involving that information are entrusted to a person or organization outside Quebec.</p>
@@ -364,7 +365,7 @@
         <p>BC public bodies were temporarily permitted to use Zoom during COVID-19 under a ministerial order — under the permanent FIPPA framework, a PIA is required. The <a href="/alberta-pia" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">PIA Research Tool</a> generates these answers automatically.</p>
 
         <h3>Zoom Phone</h3>
-        <p>For organizations using Zoom Phone, Zoom also retains call records, voicemail content, and SMS messages — all stored on US infrastructure and subject to US legal process. This extends the exposure beyond meetings to telecommunications.</p>
+        <p>For organizations using Zoom Phone, Zoom also retains call records, voicemail content, and SMS messages. On paid accounts, call recordings, voicemail and SMS can be stored in the selected region, while call logs stay in the region where the account was provisioned. All of it remains within reach of US legal process. This extends the exposure beyond meetings to telecommunications.</p>
       </div>
     </div>
 
@@ -411,8 +412,8 @@
       </div>
       <div class="expand-content">
         <ul>
-          <li><strong>Enable E2EE for sensitive meetings:</strong> The strongest available safeguard. Accept the feature trade-offs (no cloud recording, no AI Companion, no breakout rooms) for meetings involving regulated personal information.</li>
-          <li><strong>Disable AI Companion for sensitive contexts:</strong> AI Companion processes meeting content through US infrastructure. Disable it for meetings involving health data, legal matters, or confidential client information.</li>
+          <li><strong>Enable E2EE for sensitive meetings:</strong> The strongest available safeguard. Accept the feature trade-offs (no cloud recording, no live transcription, no AI Companion) for meetings involving regulated personal information.</li>
+          <li><strong>Disable AI Companion for sensitive contexts:</strong> Where AI Companion processes content depends on the deployment option on your account. Disable it for meetings involving health data, legal matters, or confidential client information.</li>
           <li><strong>Use local recording only:</strong> Avoid cloud recording for meetings with sensitive content. Local recordings stay on your device and are not subject to Zoom's data handling.</li>
           <li><strong>Restrict Zoom Phone for sensitive calls:</strong> If using Zoom Phone, establish policies about what categories of calls should use alternative channels.</li>
           <li><strong>Document the dual posture:</strong> Your TIA should note both the genuine E2EE protection and the metadata/recording/AI exposure. This is a more nuanced assessment than most tools require.</li>
@@ -442,7 +443,7 @@
         <div class="faq-item-inline"><h3>Is Zoom subject to the US CLOUD Act?</h3><p>Yes. Zoom Video Communications is Delaware-incorporated (NASDAQ: ZM). All data — metadata, recordings, transcripts, chat — is subject to US legal process.</p></div>
         <div class="faq-item-inline"><h3>Does Zoom offer Canadian data residency?</h3><p>For specified content, on paid accounts. Paid accounts can choose Canada as the storage location for specified content, including cloud recordings, recording transcripts and Zoom Phone recordings. An administrator has to select it, and Zoom may need to enable the setting. Chat outside meetings, polls and call logs stay in the region where the account was provisioned, and account and operational data remain in the United States.</p></div>
         <div class="faq-item-inline"><h3>Does Zoom's E2EE protect against the CLOUD Act?</h3><p>Partially. E2EE protects live meeting content — Zoom cannot access it. But metadata (participants, timing, duration), chat messages, cloud recordings, and AI-processed data remain fully exposed. E2EE must be enabled per-meeting and disables many features.</p></div>
-        <div class="faq-item-inline"><h3>Can I use Zoom AI Companion with E2EE?</h3><p>No. AI Companion and E2EE are mutually exclusive. You cannot use both simultaneously. AI Companion processes content on US infrastructure.</p></div>
+        <div class="faq-item-inline"><h3>Can I use Zoom AI Companion with E2EE?</h3><p>No. AI Companion and E2EE are mutually exclusive. You cannot use both simultaneously.</p></div>
         <div class="faq-item-inline"><h3>Do I need a TIA for Zoom under Law 25?</h3><p>It depends on the organization and the project. Quebec&rsquo;s private-sector privacy legislation requires an assessment before personal information is communicated outside Quebec, or before certain activities involving that information are entrusted to a person or organization outside Quebec. Establish which Zoom content your account stores in Canada and which it does not.</p></div>
       </div>
     </div>

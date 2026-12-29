@@ -4,7 +4,7 @@ var regulatoryMap = {
     laws: [
       { name: "PIPA", fullName: "Personal Information Protection Act", scope: "private", notes: "Substantially similar to PIPEDA. Covers private-sector organizations in Alberta." },
       { name: "HIA", fullName: "Health Information Act", scope: "health", notes: "Governs health information held by custodians (hospitals, pharmacies, physicians)." },
-      { name: "FOIP", fullName: "Freedom of Information and Protection of Privacy Act", scope: "public", notes: "Applies to provincial government bodies." }
+      { name: "POPA", fullName: "Protection of Privacy Act", scope: "public", notes: "Applies to Alberta public bodies. In force since June 11, 2025, when the FOIP Act was repealed." }
     ],
     authority: { name: "Office of the Information and Privacy Commissioner of Alberta", abbr: "OIPC AB", url: "https://www.oipc.ab.ca" },
     crossBorderRule: "Adequate protection required. Organizations must use contractual or other means to ensure comparable level of protection.",
