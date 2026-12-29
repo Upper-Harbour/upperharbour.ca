@@ -1,15 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <!-- Main pages -->
-  <url><loc>https://www.upperharbour.ca/</loc><lastmod>2026-03-14</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://www.upperharbour.ca/sovereignty</loc><lastmod>2026-02-25</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/harbourscan</loc><lastmod>2026-02-25</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/harbourscan</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://www.upperharbour.ca/tools</loc><lastmod>2026-03-14</lastmod></url>
   <url><loc>https://www.upperharbour.ca/signals</loc><lastmod>2026-03-14</lastmod></url>
   <url><loc>https://www.upperharbour.ca/research</loc><lastmod>2026-03-14</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/resources</loc><lastmod>2026-02-25</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/resources</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://www.upperharbour.ca/methodology</loc><lastmod>2026-03-14</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/pricing</loc><lastmod>2026-02-25</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/vendors</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/pricing</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://www.upperharbour.ca/founder</loc><lastmod>2026-02-20</lastmod></url>
   <url><loc>https://www.upperharbour.ca/law25</loc><lastmod>2026-02-25</lastmod></url>
   <url><loc>https://www.upperharbour.ca/privacy</loc><lastmod>2026-02-23</lastmod></url>
@@ -18,10 +19,10 @@
   <!-- Research pages -->
   <url><loc>https://www.upperharbour.ca/research/canadian-technology-sovereignty-index</loc><lastmod>2026-03-14</lastmod></url>
   <url><loc>https://www.upperharbour.ca/research/sovereignty-stack</loc><lastmod>2026-03-14</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/research/government-saas-audit</loc><lastmod>2026-02-20</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/research/government-saas-audit</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://www.upperharbour.ca/research/provincial-exposure-index</loc><lastmod>2026-02-20</lastmod></url>
   <url><loc>https://www.upperharbour.ca/research/sovereignty-policy-scorecard</loc><lastmod>2026-02-20</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/research/sovereignty-acquisition-tracker</loc><lastmod>2026-03-14</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/research/sovereignty-acquisition-tracker</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://www.upperharbour.ca/research/cloud-infrastructure-sovereignty</loc><lastmod>2026-03-03</lastmod></url>
   <url><loc>https://www.upperharbour.ca/research/athena-collective-law-25-compliance</loc><lastmod>2026-02-20</lastmod></url>
 
@@ -30,7 +31,7 @@
   <url><loc>https://www.upperharbour.ca/resources/cloud-act-canadian-data</loc><lastmod>2026-02-20</lastmod></url>
   <url><loc>https://www.upperharbour.ca/resources/us-cloud-act-impact-data-sovereignty-canadian-organizations</loc><lastmod>2026-03-20</lastmod></url>
   <url><loc>https://www.upperharbour.ca/resources/transfer-impact-assessments-law-25</loc><lastmod>2026-02-20</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/resources/canadian-data-residency-saas</loc><lastmod>2026-02-20</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/resources/canadian-data-residency-saas</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://www.upperharbour.ca/resources/data-residency-vs-data-sovereignty-canada</loc><lastmod>2026-02-20</lastmod></url>
   <url><loc>https://www.upperharbour.ca/resources/pipeda-vs-law-25</loc><lastmod>2026-02-20</lastmod></url>
   <url><loc>https://www.upperharbour.ca/resources/data-sovereignty-government-procurement</loc><lastmod>2026-02-20</lastmod></url>
@@ -44,46 +45,46 @@
   <url><loc>https://www.upperharbour.ca/resources/fippa-pia-template</loc><lastmod>2026-02-25</lastmod></url>
 
   <!-- Tool profile pages -->
-  <url><loc>https://www.upperharbour.ca/tools/microsoft-365</loc><lastmod>2026-03-14</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/tools/google-workspace</loc><lastmod>2026-03-14</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/tools/slack</loc><lastmod>2026-03-14</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/tools/zoom</loc><lastmod>2026-03-14</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/tools/salesforce</loc><lastmod>2026-03-14</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/tools/aws</loc><lastmod>2026-03-14</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/tools/docusign</loc><lastmod>2026-03-14</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/tools/openai</loc><lastmod>2026-03-14</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/tools/dropbox</loc><lastmod>2026-03-14</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/tools/notion</loc><lastmod>2026-03-14</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/tools/micrologic</loc><lastmod>2026-03-14</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/tools/thinkon</loc><lastmod>2026-03-03</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/tools/estruxture</loc><lastmod>2026-03-03</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/tools/hypertec-cloud</loc><lastmod>2026-03-03</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/tools/bell-cloud</loc><lastmod>2026-03-03</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/tools/telus-cloud</loc><lastmod>2026-03-03</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/tools/opentext-sovereign-cloud</loc><lastmod>2026-03-03</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/tools/hubspot</loc><lastmod>2026-03-28</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/tools/quickbooks</loc><lastmod>2026-03-28</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/tools/shopify</loc><lastmod>2026-03-28</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/tools/jira</loc><lastmod>2026-03-30</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/tools/asana</loc><lastmod>2026-03-30</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/tools/monday</loc><lastmod>2026-03-30</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/tools/zendesk</loc><lastmod>2026-03-30</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/tools/canva</loc><lastmod>2026-03-30</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/tools/github</loc><lastmod>2026-03-30</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/tools/figma</loc><lastmod>2026-03-30</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/tools/trello</loc><lastmod>2026-03-30</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/tools/confluence</loc><lastmod>2026-03-30</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/tools/servicenow</loc><lastmod>2026-03-30</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/tools/1password</loc><lastmod>2026-03-30</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/tools/hootsuite</loc><lastmod>2026-03-30</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/tools/clio</loc><lastmod>2026-03-30</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/tools/freshbooks</loc><lastmod>2026-03-30</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/tools/workday</loc><lastmod>2026-03-30</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/tools/mailchimp</loc><lastmod>2026-03-30</lastmod></url>
-  <url><loc>https://www.upperharbour.ca/tools/genius-erp</loc><lastmod>2026-03-30</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/tools/microsoft-365</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/tools/google-workspace</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/tools/slack</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/tools/zoom</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/tools/salesforce</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/tools/aws</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/tools/docusign</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/tools/openai</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/tools/dropbox</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/tools/notion</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/tools/micrologic</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/tools/thinkon</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/tools/estruxture</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/tools/hypertec-cloud</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/tools/bell-cloud</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/tools/telus-cloud</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/tools/opentext-sovereign-cloud</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/tools/hubspot</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/tools/quickbooks</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/tools/shopify</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/tools/jira</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/tools/asana</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/tools/monday</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/tools/zendesk</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/tools/canva</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/tools/github</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/tools/figma</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/tools/trello</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/tools/confluence</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/tools/servicenow</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/tools/1password</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/tools/hootsuite</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/tools/clio</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/tools/freshbooks</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/tools/workday</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/tools/mailchimp</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/tools/genius-erp</loc><lastmod>2026-12-28</lastmod></url>
 
   <!-- Product pages -->
-  <url><loc>https://www.upperharbour.ca/comply</loc><lastmod>2026-03-28</lastmod></url>
+  <url><loc>https://www.upperharbour.ca/comply</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://www.upperharbour.ca/alberta-pia</loc><lastmod>2026-03-29</lastmod></url>
 
   <!-- Alberta POPA resource pages -->

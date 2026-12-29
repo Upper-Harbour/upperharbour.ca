@@ -8,7 +8,8 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-  gtag('config', 'G-3KSW0FVBL1');
+  /* Report the page address without its query, so an unlock link or a searched product name never reaches analytics. */
+  gtag('config', 'G-3KSW0FVBL1', { page_location: location.origin + location.pathname });
 </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Canadian Technology Sovereignty Index — 790 Tools Mapped by Jurisdiction | Upper Harbour</title>

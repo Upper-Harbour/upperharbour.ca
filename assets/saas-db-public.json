@@ -156,7 +156,7 @@
       "hq": "San Jose, CA",
       "jurisdiction": "United States",
       "cloudAct": true,
-      "dataResidency": "US primary",
+      "dataResidency": "Canada selectable for specified content on paid accounts; US by default",
       "risk": "exposed",
       "category": "communication",
       "industries": [

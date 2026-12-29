@@ -1,3 +1,6 @@
+// Clean addresses: the .html and /index.html forms go to the page without them.
+(function(){var h=location.hostname;if(h!=="www.upperharbour.ca"&&h!=="upperharbour.ca")return;var p=location.pathname,c=p;if(/\/index\.html$/.test(p))c=p.replace(/index\.html$/,"");else if(/\.html$/.test(p)&&p!=="/404.html")c=p.replace(/\.html$/,"");if(c!==p)location.replace(c+location.search+location.hash);})();
+
 // Conversion tracking - fires GA4 events on key CTA clicks
 document.addEventListener('click', function(e) {
   var link = e.target.closest('a');

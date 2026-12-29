@@ -17,7 +17,7 @@
   <link rel="icon" type="image/x-icon" href="/favicon.ico" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <meta property="og:title" content="Free CLOUD Act Exposure Scan for Canadian Organizations" />
-  <meta property="og:description" content="67% of SaaS tools used in Canada are CLOUD Act exposed. Map your stack to parent jurisdictions, flag compliance gaps, and see Canadian alternatives." />
+  <meta property="og:description" content="61% of SaaS tools used in Canada are CLOUD Act exposed. Map your stack to parent jurisdictions, flag compliance gaps, and see Canadian alternatives." />
   <meta property="og:image" content="https://www.upperharbour.ca/assets/og-image.png" />
   <meta property="og:url" content="https://www.upperharbour.ca/harbourscan" />
   <meta property="og:type" content="website" />
@@ -1201,9 +1201,9 @@
     // Track page load
     if (typeof gtag === 'function') gtag('event', 'harbourscan_page_view', {event_category: 'harbourscan'});
 
-    // Track Stripe purchase completion (redirect back with ?purchased=true)
+    // A visitor arrived on the payment provider's return address. This shows a redirect, not verified revenue.
     if (window.location.search.indexOf('purchased=true') > -1 && typeof gtag === 'function') {
-      gtag('event', 'snapshot_purchase_completed', {event_category: 'harbourscan', value: 350, currency: 'CAD'});
+      gtag('event', 'purchase_return_redirect', {event_category: 'harbourscan'});
     }
 
     // Populate industry dropdown
