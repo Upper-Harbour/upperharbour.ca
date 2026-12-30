@@ -221,25 +221,10 @@
         </div>
       </div>
       <div class="hero-form">
-        <div class="form-eyebrow">Free Pilot — Limited Spots</div>
         <div class="form-title">Get a documented picture of your exposure.</div>
-        <div class="form-sub">Join the free pilot. A structured sovereignty assessment, typically completed within a week.</div>
-        <div id="hfWrap">
-          <form onsubmit="handleSubmit(event,'hfWrap','hfSuccess','sovereignty-hero')">
-            <input class="f-field" type="text"  name="name"    placeholder="Your full name"    required />
-            <input class="f-field" type="email" name="email"   placeholder="Work email"         required />
-            <input class="f-field" type="text"  name="company" placeholder="Organization name"  required />
-            <input class="f-field" type="text"  name="role"    placeholder="Your role"          />
-            <button type="submit" class="f-btn">Join the Free Pilot →</button>
-          </form>
-          <p class="f-note">Free for qualifying Canadian organizations. No credit card.</p>
-          <p class="f-note">Pilot assessments are exploratory and designed to begin with minimal internal effort.</p>
-        </div>
-        <div id="hfSuccess" class="form-success">
-          <div class="success-icon">✓</div>
-          <div class="success-title">You're in.</div>
-          <div class="success-sub">Joshua will be in touch within 24 hours to kick off your pilot.</div>
-        </div>
+        <div class="form-sub">HarbourScan checks the software your organization uses. It is free.</div>
+        <a href="/harbourscan" class="f-btn" style="text-decoration:none;">Run a free HarbourScan →</a>
+        <p class="f-note"><a href="/pricing" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Services and pricing →</a></p>
       </div>
     </div>
   </section>
@@ -401,24 +386,10 @@
         </div>
       </div>
       <div class="pilot-form-card reveal">
-        <div class="pf-title">Apply for a free pilot</div>
-        <div class="pf-sub">Spots are limited. We'll confirm eligibility within 24 hours.</div>
-        <div id="pfWrap">
-          <form onsubmit="handleSubmit(event,'pfWrap','pfSuccess','sovereignty-pilot')">
-            <input class="f-field" type="text"  name="name"    placeholder="Full name"            required />
-            <input class="f-field" type="email" name="email"   placeholder="Work email"           required />
-            <input class="f-field" type="text"  name="org"     placeholder="Organization name"    required />
-            <input class="f-field" type="text"  name="role"    placeholder="Your role"            required />
-            <input class="f-field" type="text"  name="context" placeholder="Why does sovereignty matter to you? (optional)" />
-            <button type="submit" class="f-btn">Apply for Free Pilot →</button>
-          </form>
-          <p class="f-note">Free for qualifying Canadian organizations. No credit card required.</p>
-        </div>
-        <div id="pfSuccess" class="form-success">
-          <div class="success-icon">✓</div>
-          <div class="success-title">Application received.</div>
-          <div class="success-sub">Joshua will be in touch within 24 hours to confirm your spot and get started.</div>
-        </div>
+        <div class="pf-title">Start with a free HarbourScan</div>
+        <div class="pf-sub">For a scoped assessment, see services and pricing.</div>
+        <a href="/harbourscan" class="f-btn" style="text-decoration:none;">Run a free HarbourScan →</a>
+        <p class="f-note"><a href="/pricing" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Services and pricing →</a></p>
       </div>
     </div>
   </section>
@@ -452,15 +423,6 @@
   </footer>
 
   <script>
-    function handleSubmit(e, wrapId, successId, page) {
-      e.preventDefault();
-      const entries = Object.fromEntries(new FormData(e.target).entries());
-      const leads = JSON.parse(localStorage.getItem('harbourScanLeads') || '[]');
-      leads.push({ ...entries, page, ts: new Date().toISOString() });
-      localStorage.setItem('harbourScanLeads', JSON.stringify(leads));
-      document.getElementById(wrapId).style.display = 'none';
-      document.getElementById(successId).style.display = 'block';
-    }
     document.querySelectorAll('.reveal').forEach(el => {
       new IntersectionObserver((entries) => {
         entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
