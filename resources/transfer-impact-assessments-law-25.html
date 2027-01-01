@@ -4,21 +4,21 @@
   <script src="/assets/analytics.js"></script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Transfer Impact Assessments Under Law 25: How-To</title>
-  <meta name="description" content="Slack, Zoom, Microsoft 365 — every SaaS tool sending data outside Quebec needs a TIA. Most organizations haven't started. Here's exactly how to do one." />
+  <title>Transfer impact assessments under Quebec’s Law 25</title>
+  <meta name="description" content="Quebec’s private-sector privacy statute requires an enterprise to assess the protection of personal information before communicating it outside Quebec in specified circumstances." />
   <link rel="canonical" href="https://www.upperharbour.ca/resources/transfer-impact-assessments-law-25" />
   <link rel="icon" type="image/x-icon" href="/favicon.ico" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
-  <meta property="og:title" content="Transfer Impact Assessments Under Law 25: How-To" />
-  <meta property="og:description" content="Slack, Zoom, Microsoft 365 — every SaaS tool sending data outside Quebec needs a TIA. Most organizations haven't started. Here's exactly how to do one." />
+  <meta property="og:title" content="Transfer impact assessments under Quebec’s Law 25" />
+  <meta property="og:description" content="Quebec’s private-sector privacy statute requires an enterprise to assess the protection of personal information before communicating it outside Quebec in specified circumstances." />
   <meta property="og:image" content="https://www.upperharbour.ca/assets/og-image.png" />
   <meta property="og:url" content="https://www.upperharbour.ca/resources/transfer-impact-assessments-law-25" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="Upper Harbour" />
   <meta property="article:published_time" content="2026-02-20" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Transfer Impact Assessments Under Law 25" />
-  <meta name="twitter:description" content="What a TIA must include and a practical framework for completing them." />
+  <meta name="twitter:title" content="Transfer impact assessments under Quebec’s Law 25" />
+  <meta name="twitter:description" content="Quebec’s private-sector privacy statute requires an enterprise to assess the protection of personal information before communicating it outside Quebec in specified circumstances." />
   <meta name="twitter:image" content="https://www.upperharbour.ca/assets/og-image.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -26,27 +26,64 @@
   <link rel="stylesheet" href="/assets/site.css" />
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Transfer Impact Assessments Under Law 25: What's Required and How to Start",
-    "description": "Law 25 requires a Transfer Impact Assessment for every cross-border data transfer. Here's what a TIA must include and a practical framework.",
-    "author": { "@type": "Organization", "name": "Upper Harbour", "url": "https://www.upperharbour.ca" },
-    "publisher": { "@type": "Organization", "name": "Upper Harbour", "url": "https://www.upperharbour.ca" },
-    "datePublished": "2026-02-20",
-    "mainEntityOfPage": "https://www.upperharbour.ca/resources/transfer-impact-assessments-law-25"
-  }
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Transfer impact assessments under Quebec’s Law 25",
+  "description": "Quebec’s private-sector privacy statute requires an enterprise to assess the protection of personal information before communicating it outside Quebec in specified circumstances.",
+  "author": {
+    "@type": "Organization",
+    "name": "Upper Harbour",
+    "url": "https://www.upperharbour.ca"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Upper Harbour",
+    "url": "https://www.upperharbour.ca"
+  },
+  "datePublished": "2026-02-20",
+  "mainEntityOfPage": "https://www.upperharbour.ca/resources/transfer-impact-assessments-law-25",
+  "dateModified": "2026-12-31"
+}
   </script>
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      { "@type": "Question", "name": "Do I need a Transfer Impact Assessment for every US SaaS tool?", "acceptedAnswer": { "@type": "Answer", "text": "If your organization is subject to Law 25 and the tool processes personal information of Quebec residents, yes. Every cross-border transfer of personal information requires an assessment. Most Canadian organizations use 20-50 SaaS tools and the majority are US-operated, meaning most organizations need dozens of TIAs." } },
-      { "@type": "Question", "name": "How long does a Transfer Impact Assessment take?", "acceptedAnswer": { "@type": "Answer", "text": "A single TIA typically takes 2-8 hours depending on the complexity of the tool and the data it processes. The most time-consuming part is researching the vendor's jurisdictional profile, subprocessor chain, and data handling practices. Upper Harbour's database provides this jurisdictional research for 790 tools, significantly reducing the per-tool effort." } },
-      { "@type": "Question", "name": "Can I use a template for Law 25 Transfer Impact Assessments?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The CAI has not published an official template, but organizations can use a structured template. Upper Harbour provides a free bilingual model TIA template designed specifically for SaaS vendor assessments under Law 25." } },
-      { "@type": "Question", "name": "What happens if I don't complete TIAs for my SaaS tools?", "acceptedAnswer": { "@type": "Answer", "text": "Failure to conduct required privacy impact assessments is a violation of Law 25 that can result in administrative monetary penalties of up to $25 million or 4% of worldwide turnover. The absence of TIA documentation also leaves your organization unable to demonstrate compliance during a CAI investigation or audit." } }
-    ]
-  }
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is a TIA required if our provider is Canadian?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The relevant trigger is communication or entrusted handling outside Quebec. Canadian ownership alone does not establish whether the requirement applies."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does section 17 require a separate assessment for each SaaS product?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Assess the communication or entrusted handling and cover the information and the arrangements involved. The statute does not prescribe a fixed number of assessments based on the number of software products."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does a data processing agreement replace the assessment?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Section 17 requires the assessment and a written agreement reflecting its results."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What penalties can apply?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The Quebec statute distinguishes monetary administrative penalties and penal fines for specified contraventions. Do not confuse their maximum amounts; consult the enforcement provisions for the consequences relevant to a particular case."
+      }
+    }
+  ]
+}
   </script>
 
 
@@ -83,10 +120,10 @@
     <div class="article-meta">
       <span class="article-tag">Law 25</span>
       <span class="article-tag">TIA</span>
-      <span class="article-date">March 2026</span>
-      <span class="article-read">14 min read</span>
+      <span class="article-date">Updated December 2026</span>
+      <span class="article-read">2 min read</span>
     </div>
-    <h1 class="article-h1">Transfer Impact Assessments Under Law 25: <em>What's Required</em></h1>
+    <h1 class="article-h1">Transfer impact assessments under <em>Quebec’s Law 25</em></h1>
     <div class="author-card">
       <img src="/assets/joshua-van-es-headshot.jpg" alt="Joshua van Es" width="56" height="56">
       <div class="author-card-info">
@@ -95,142 +132,65 @@
         <div class="author-card-pubs">Published in The Globe and Mail, Maclean's, OpenCanada, and BetaKit</div>
       </div>
     </div>
-    <p class="article-intro">Every cross-border data transfer requires a documented Transfer Impact Assessment under Quebec's Law 25. Most organizations haven't completed a single one. Here's what a TIA must include, when one is triggered, and a practical framework for getting started.</p>
+    <p class="article-intro">Quebec&rsquo;s private-sector privacy statute requires an enterprise to assess the protection of personal information before communicating it outside Quebec in specified circumstances. In software procurement, this is often called a transfer impact assessment (TIA). The statute uses the term privacy impact assessment.</p>
   </header>
 
   <article class="article-body">
 
-    <h2>When is a TIA required?</h2>
-    <p>Under Law 25, a privacy impact assessment (which includes what's commonly called a Transfer Impact Assessment) is required before personal information is communicated outside Quebec. This applies whether the transfer is to another Canadian province or to a foreign country.</p>
-    <p>In the SaaS context, this is triggered every time personal information is processed by a vendor whose servers or parent company are outside Quebec. If your Montreal law firm uses Google Workspace, personal information in emails, documents, and calendar entries is being processed by a US-headquartered company on infrastructure that may be located anywhere globally. That triggers the TIA requirement.</p>
-    <p>The critical point: this requirement has been in effect since <strong>September 22, 2023</strong>. Organizations that have been using cross-border SaaS tools without completing TIAs have been technically non-compliant for over two years.</p>
+        <h2>When does section 17 apply?</h2>
+        <p>Subject to its statutory exception, section 17 requires a PIA before an enterprise subject to the Act communicates personal information outside Quebec. The same applies when the enterprise entrusts a person or body outside Quebec with collecting, using, communicating or keeping that information on its behalf.</p>
+        <p>Another Canadian province is outside Quebec for this purpose. The relevant question is what information is communicated or entrusted for handling outside Quebec. A supplier&rsquo;s ownership or headquarters does not settle that question. Support arrangements and the locations of actual processing, storage and access may be relevant. Confirm the facts of the particular arrangement.</p>
+        <h2>What the assessment considers</h2>
+        <p>Section 17 identifies four principal factors:</p>
+        <ol style="margin:0 0 20px 22px;padding:0;font-size:15px;color:var(--slate);line-height:1.8">
+          <li style="margin-bottom:6px">The sensitivity of the personal information.</li>
+          <li style="margin-bottom:6px">The purposes for which the information will be used.</li>
+          <li style="margin-bottom:6px">The protective measures, including contractual measures, that will apply.</li>
+          <li style="margin-bottom:6px">The legal framework in the place where the information will be communicated, including its personal-information protection principles.</li>
+        </ol>
+        <p>The information may be communicated if the assessment establishes adequate protection. The communication must be governed by a written agreement that takes account of the assessment and, where applicable, measures agreed to mitigate identified risks. The assessment is not a form that can be completed from a corporate ownership database alone.</p>
+        <h2>A practical approach</h2>
+        <p><strong>Identify the information and purposes.</strong> Record the personal-information categories and why the supplier needs them. Separate features that handle different information and purposes.</p>
+        <p><strong>Describe the arrangement.</strong> Identify the contracting provider, the entities involved in processing and support, the geographic locations used, and the data categories affected. Confirm backups, logs and optional features as necessary.</p>
+        <p><strong>Examine safeguards and the legal framework.</strong> Obtain the relevant contractual and operational evidence. Where a foreign access law is relevant, identify which entity it may reach and what data that entity controls. Assess the applicable legal framework in light of the statute rather than presume a nationality is adequate or inadequate.</p>
+        <p><strong>Record the conclusion and agreement.</strong> Decide whether the statutory standard is satisfied for the proposed communication. Address any remaining risks and ensure the required written agreement reflects the assessment. If the facts do not support a conclusion of adequate protection, revise the proposed arrangement or obtain advice before proceeding.</p>
+        <h2>Evidence checklist</h2>
+        <p>For each assessment record the relevant deployment, responsible person, date, reasons and supporting records. Keep current provider terms, data flow descriptions, location and access evidence, and details of any measures relied on. Identify unresolved questions. Review the analysis if the arrangement or information handling changes.</p>
+        <p>HarbourScan can help identify software providers and initial jurisdictional questions. It cannot determine whether section 17 applies to a particular organization or whether a proposed communication is adequately protected. Where a transfer assessment is needed, the organization must consider its actual circumstances.</p>
 
-    <div class="callout warning-callout">
-      <div class="callout-label">Common misconception</div>
-      <p>A TIA is not required only when you "send" data somewhere. It's required whenever personal information is <strong>accessible from</strong> outside Quebec. If your SaaS vendor's employees in the US can access your data for support purposes, that counts as a transfer — even if the data is stored on Canadian servers.</p>
-    </div>
-
-    <h2>What a TIA must evaluate</h2>
-    <p>Law 25 specifies that the assessment must consider several factors before personal information can be communicated outside Quebec. While the law doesn't prescribe an exact template, the Commission d'accès à l'information (CAI) has provided guidance on what the assessment should address.</p>
-
-    <h3>The sensitivity of the information</h3>
-    <p>Not all personal information carries the same risk. Employee social insurance numbers, client medical records, and financial account data are significantly more sensitive than business email addresses or job titles. Your TIA should classify the types of personal information being transferred and assess the potential harm if that information were disclosed, altered, or accessed without authorization.</p>
-
-    <h3>The purposes of the transfer</h3>
-    <p>Why is the information being communicated outside Quebec? The TIA should document whether the transfer is necessary for the purposes for which the information was collected, and whether those purposes could be achieved without the cross-border transfer.</p>
-
-    <h3>The legal framework of the receiving jurisdiction</h3>
-    <p>This is the most complex and consequential element. The assessment must evaluate whether the jurisdiction where the data will be processed provides an <strong>adequate level of protection</strong> — this is a <a href="/resources/data-residency-vs-data-sovereignty-canada" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">sovereignty question, not a residency one</a> — meaning privacy protections that are substantially equivalent to what Quebec law provides.</p>
-    <p>For US-bound transfers, this evaluation must account for the CLOUD Act, FISA Section 702, Executive Order 12333, and other US government surveillance authorities. It must also consider whether the US vendor is subject to sector-specific regulations (like HIPAA for health data) that may provide additional protections.</p>
-
-    <h3>The protection measures and contractual safeguards</h3>
-    <p>Even if the receiving jurisdiction doesn't provide fully adequate protections, the transfer may proceed if supplementary measures are in place. These include contractual clauses (DPAs) that bind the vendor to specific obligations, technical measures like encryption where the keys remain with the Canadian organization, organizational measures like access controls and audit rights, and legal measures like binding commitments to contest government access requests.</p>
-
-    <h2>A practical TIA framework</h2>
-    <p>Here's a step-by-step approach to completing a TIA for a SaaS vendor:</p>
-
-    <div class="step-card">
-      <div class="step-num">1</div>
-      <h4>Identify the data flows</h4>
-      <p>Document exactly what personal information flows to the vendor, including data types (names, emails, financial records, health data), data volume, data subjects (employees, clients, patients, students), and whether the data includes sensitive categories.</p>
-    </div>
-
-    <div class="step-card">
-      <div class="step-num">2</div>
-      <h4>Map the jurisdictional chain</h4>
-      <p>Identify the vendor's parent company and incorporation jurisdiction, the physical location of servers processing your data, any sub-processors the vendor uses and their jurisdictions, and whether the vendor's personnel in foreign jurisdictions can access your data.</p>
-    </div>
-
-    <div class="step-card">
-      <div class="step-num">3</div>
-      <h4>Assess the legal framework</h4>
-      <p>Evaluate the privacy laws of each jurisdiction in the chain. For US-bound data, document the CLOUD Act exposure, any applicable sector-specific protections, the vendor's published policies on government access requests, and whether transparency reports are available.</p>
-    </div>
-
-    <div class="step-card">
-      <div class="step-num">4</div>
-      <h4>Document safeguards</h4>
-      <p>Record what contractual, technical, and organizational measures are in place: the status of your DPA with the vendor, encryption standards (in transit and at rest), access controls and audit capabilities, breach notification commitments, and data deletion and portability provisions.</p>
-    </div>
-
-    <div class="step-card">
-      <div class="step-num">5</div>
-      <h4>Assess residual risk and make a determination</h4>
-      <p>Based on the above, determine whether the transfer provides adequate protection. If gaps exist, document what supplementary measures you'll implement — or, if the risk is unacceptable, consider alternative vendors or data handling arrangements.</p>
-    </div>
-
-    <h2>TIA checklist for SaaS vendors</h2>
-    <p>Use this as a starting checklist for each vendor assessment:</p>
-
-    <div class="checklist">
-      <div class="checklist-item"><span class="checklist-check">☐</span> Vendor parent company and incorporation jurisdiction identified</div>
-      <div class="checklist-item"><span class="checklist-check">☐</span> Physical data storage location(s) documented</div>
-      <div class="checklist-item"><span class="checklist-check">☐</span> Sub-processors and their jurisdictions identified</div>
-      <div class="checklist-item"><span class="checklist-check">☐</span> Types of personal information transferred are classified</div>
-      <div class="checklist-item"><span class="checklist-check">☐</span> Sensitivity level of data assessed</div>
-      <div class="checklist-item"><span class="checklist-check">☐</span> Purpose and necessity of transfer documented</div>
-      <div class="checklist-item"><span class="checklist-check">☐</span> Legal framework of receiving jurisdiction evaluated</div>
-      <div class="checklist-item"><span class="checklist-check">☐</span> CLOUD Act / government access risk assessed (if US)</div>
-      <div class="checklist-item"><span class="checklist-check">☐</span> DPA executed with vendor</div>
-      <div class="checklist-item"><span class="checklist-check">☐</span> Encryption standards documented</div>
-      <div class="checklist-item"><span class="checklist-check">☐</span> Breach notification provisions confirmed</div>
-      <div class="checklist-item"><span class="checklist-check">☐</span> Adequacy determination made and documented</div>
-      <div class="checklist-item"><span class="checklist-check">☐</span> Supplementary measures identified (if needed)</div>
-      <div class="checklist-item"><span class="checklist-check">☐</span> Assessment signed and dated</div>
-    </div>
-
-    <h2>How HarbourScan helps</h2>
-    <p>Completing TIAs requires knowing, for each tool in your stack, who the parent company is, where they're incorporated, whether they're CLOUD Act exposed, and whether Canadian data residency is available. Gathering this information manually across 10–20 SaaS tools is time-consuming.</p>
-    <p><a href="/harbourscan">HarbourScan</a> automates the first two steps of the TIA process: it maps your SaaS tools to their parent jurisdictions and flags CLOUD Act exposure, giving you the foundational data you need to complete the legal assessment and documentation.</p>
-
-    <div class="callout">
-      <div class="callout-label">Get started</div>
-      <p>Run a free HarbourScan assessment to map your stack's jurisdictional exposure in about 10 minutes. The output gives you the vendor-by-vendor jurisdictional data you need to begin your TIA documentation. <a href="/harbourscan">Start your assessment →</a></p>
-    </div>
-
-    <h2>Ongoing maintenance</h2>
-    <p>A TIA is not a one-time exercise. Your assessments should be reviewed whenever you adopt a new SaaS tool that processes personal information, when a vendor changes its corporate structure (acquisitions, mergers), when the legal framework of the receiving jurisdiction changes, when you change what data you process through a vendor, or at minimum annually as part of your privacy program review.</p>
-    <p>Maintaining a current register of your TIAs, alongside your SaaS inventory and DPA records, is the foundation of demonstrable compliance under Law 25.</p>
-
-    <div class="callout" style="margin-top:40px;">
-      <div class="callout-label">Related guides</div>
-      <p><a href="/resources/saas-inventory-compliance">How to build the SaaS inventory your TIAs depend on →</a> · <a href="/resources/minimum-compliance-documentation">Software vendor privacy due diligence: what to document →</a></p>
-    </div>
-
-
-    <div class="callout reveal">
-      <div class="callout-label">For Canadian SaaS vendors</div>
-      <p>Your Quebec customers need TIAs for every foreign-jurisdiction vendor. Canadian-incorporated vendors with Canadian hosting make that TIA unnecessary. That's a sales advantage.</p>
-      <p><a href="/vendors/pipeda-law25-vendor-checklist">Vendor compliance checklist →</a> &nbsp; <a href="/vendors#submit">Get listed in the Sovereignty Index →</a></p>
-    </div>
-
+        <p style="font-size:14px;color:var(--muted);">Related: <a href="/comply" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Privacy assessment and documentation</a> &middot; <a href="/harbourscan" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">HarbourScan</a></p>
+        <h2>Sources</h2>
+        <ul style="margin:0 0 20px 22px;padding:0;font-size:15px;color:var(--slate);line-height:1.8">
+          <li style="margin-bottom:6px"><a href="https://www.legisquebec.gouv.qc.ca/en/pdf/cs/P-39.1.pdf#page=10" target="_blank" rel="noopener" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Quebec, Act respecting the protection of personal information in the private sector, section 17</a></li>
+          <li style="margin-bottom:6px"><a href="https://www.legisquebec.gouv.qc.ca/en/pdf/cs/P-39.1.pdf" target="_blank" rel="noopener" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Quebec, Act respecting the protection of personal information in the private sector</a></li>
+        </ul>
   </article>
 
   <section class="faq-section">
-    <h2>Frequently asked questions</h2>
-    <div class="faq-item">
-      <div class="faq-q">Do I need a Transfer Impact Assessment for every US SaaS tool?</div>
-      <div class="faq-a">If your organization is subject to Law 25 and the tool processes personal information of Quebec residents, yes. Every cross-border transfer of personal information requires an assessment of the privacy risks in the receiving jurisdiction. Most Canadian organizations use 20–50 SaaS tools, and the majority are US-operated — which means most organizations need dozens of TIAs. <a href="/harbourscan" style="color:var(--teal);">HarbourScan</a> identifies which tools in your stack require assessment.</div>
-    </div>
-    <div class="faq-item">
-      <div class="faq-q">How long does a Transfer Impact Assessment take?</div>
-      <div class="faq-a">A single TIA typically takes 2–8 hours depending on the complexity of the tool and the data it processes. The most time-consuming part is researching the vendor's jurisdictional profile, subprocessor chain, and data handling practices. Upper Harbour's database provides this jurisdictional research for 790 tools, significantly reducing the per-tool effort.</div>
-    </div>
-    <div class="faq-item">
-      <div class="faq-q">Can I use a template for Law 25 Transfer Impact Assessments?</div>
-      <div class="faq-a">Yes. The CAI has not published an official template, but organizations can use a structured template that covers the required elements. Upper Harbour provides a free <a href="/resources/model-tia-template" style="color:var(--teal);">bilingual model TIA template</a> designed specifically for SaaS vendor assessments under Law 25.</div>
-    </div>
-    <div class="faq-item">
-      <div class="faq-q">What happens if I don't complete TIAs for my SaaS tools?</div>
-      <div class="faq-a">Failure to conduct required privacy impact assessments is a violation of Law 25 that can result in administrative monetary penalties of up to $25 million or 4% of worldwide turnover. Beyond penalties, the absence of TIA documentation leaves your organization unable to demonstrate compliance during a CAI investigation or audit.</div>
-    </div>
+      <h2>Frequently asked questions</h2>
+      <div class="faq-item">
+        <div class="faq-q">Is a TIA required if our provider is Canadian?</div>
+        <div class="faq-a">The relevant trigger is communication or entrusted handling outside Quebec. Canadian ownership alone does not establish whether the requirement applies.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Does section 17 require a separate assessment for each SaaS product?</div>
+        <div class="faq-a">Assess the communication or entrusted handling and cover the information and the arrangements involved. The statute does not prescribe a fixed number of assessments based on the number of software products.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Does a data processing agreement replace the assessment?</div>
+        <div class="faq-a">No. Section 17 requires the assessment and a written agreement reflecting its results.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">What penalties can apply?</div>
+        <div class="faq-a">The Quebec statute distinguishes monetary administrative penalties and penal fines for specified contraventions. Do not confuse their maximum amounts; consult the enforcement provisions for the consequences relevant to a particular case.</div>
+      </div>
   </section>
 
   <section class="cta-section">
-    <h2>Get your TIA documentation</h2>
-    <p>Upper Harbour prepares privacy assessment documentation for the software your organization uses. Scope and fees are confirmed before work begins.</p>
-    <a href="/comply" class="cta-btn">Privacy assessment and documentation →</a>
-    <p style="font-size:13px;color:var(--muted);margin-top:16px;">Want to map your stack first? <a href="/harbourscan" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Run a free HarbourScan →</a></p>
+    <h2>Start with a software inventory</h2>
+    <p>HarbourScan helps establish an initial software inventory and identify questions requiring further investigation. Free, browser-based, about 10 minutes.</p>
+    <a href="/harbourscan" class="cta-btn">Run a Free Scan →</a>
+    <p style="font-size:13px;color:var(--muted);margin-top:16px;">Need documentation? <a href="/comply" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Privacy assessment and documentation →</a></p>
   </section>
 
     <footer><div class="footer-inner"><div><div class="footer-logo"><svg width="22" height="22" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="hg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#1C4F5E"/><stop offset="100%" stop-color="#32A8A4"/></linearGradient></defs><path d="M 0,0 L 80,0 L 80,54 Q 80,80 54,80 L 26,80 Q 0,80 0,54 Z M 20,0 L 60,0 L 60,48 Q 60,64 40,64 Q 20,64 20,48 Z" fill="#EAF0F4" fill-rule="evenodd"/><path d="M 20,17 L 33,28 L 60,10 L 60,48 Q 60,64 40,64 Q 20,64 20,48 Z" fill="url(#hg2)"/></svg><span style="display:inline-flex;align-items:baseline;gap:0"><span style="font-size:14px;font-weight:400;color:var(--slate);font-family:var(--body)">Upper</span><span style="font-size:14px;font-weight:800;color:var(--ice);letter-spacing:-0.5px;margin-left:4px;font-family:var(--body)">Harbour</span></span></div><p class="footer-desc">Technology risk and data sovereignty intelligence. Upper Harbour researches who owns the software Canadian organizations use, where their customers&rsquo; information is stored and which countries&rsquo; laws may apply.</p></div><div><div class="footer-col-title">Platform</div><ul class="footer-links"><li><a href="/harbourscan">HarbourScan</a></li><li><a href="/tools">Sovereignty Index</a></li><li><a href="/signals">Signals</a></li><li><a href="/research">Research</a></li><li><a href="/methodology">Methodology</a></li><li><a href="/resources">Compliance Guides</a></li>
