@@ -40,77 +40,7 @@
   }
   </script>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "What is data sovereignty in Canada?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Data sovereignty in Canada refers to the principle that Canadian data should be subject exclusively to Canadian law. It is determined not by where data is physically stored (data residency), but by the legal jurisdiction of the entity that controls the platform. If a SaaS tool is operated by a US-incorporated parent company, Canadian data processed through that tool may be subject to US legal process under the CLOUD Act, regardless of where the data is physically stored. Upper Harbour's analysis of 790 commonly-used tools found that 58% are parented in the United States, making them subject to the CLOUD Act." }
-      },
-      {
-        "@type": "Question",
-        "name": "What is the CLOUD Act and how does it affect Canadian organizations?",
-        "acceptedAnswer": { "@type": "Answer", "text": "The Clarifying Lawful Overseas Use of Data Act (CLOUD Act) is a US federal law enacted in 2018 that allows US law enforcement to compel US-incorporated technology companies to produce data in their possession, regardless of where that data is physically stored. For Canadian organizations, this means data processed through US-parented SaaS tools — even with Canadian data residency configured — can be accessed by US authorities under legal process. According to Upper Harbour's Canadian Technology Sovereignty Index, a typical Canadian organization using 15-20 SaaS tools will find that 60-80% of their stack falls under US jurisdiction through the CLOUD Act." }
-      },
-      {
-        "@type": "Question",
-        "name": "What is Law 25 in Quebec?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Law 25, formally the Act to modernize legislative provisions as regards the protection of personal information, is Quebec's provincial privacy law. It is the strictest privacy law in Canada, comparable to the EU's GDPR. Law 25 requires organizations to conduct Transfer Impact Assessments (TIAs) before communicating personal information outside Quebec, designate and publish a Privacy Officer, maintain an incident register for at least 5 years, and obtain express opt-in consent for data collection. Maximum penalties under Law 25 are $25 million or 4% of global turnover. Law 25 also provides a private right of action with minimum damages of $1,000 per violation." }
-      },
-      {
-        "@type": "Question",
-        "name": "What is the difference between data residency and data sovereignty?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Data residency refers to the physical location where data is stored. Data sovereignty refers to which country's laws govern the data. A SaaS tool can offer Canadian data residency (servers in Canada) while the parent company remains subject to US jurisdiction through the CLOUD Act. A tool that offers Canadian data residency can still be within reach of the CLOUD Act where its provider is US-controlled. Data residency is a geographic configuration; data sovereignty is a legal and corporate structure question." }
-      },
-      {
-        "@type": "Question",
-        "name": "What is a Transfer Impact Assessment under Law 25?",
-        "acceptedAnswer": { "@type": "Answer", "text": "A Transfer Impact Assessment (TIA) is a documented evaluation required under Quebec's Law 25 before personal information can be communicated outside Quebec. The TIA must evaluate the sensitivity of the information being transferred, the purposes of the transfer, the legal framework of the receiving jurisdiction (including CLOUD Act exposure for US-bound transfers), and the contractual and technical safeguards in place. This requirement has been in effect since September 22, 2023. Upper Harbour's HarbourScan assessment tool automates the jurisdictional mapping needed to begin TIA documentation." }
-      },
-      {
-        "@type": "Question",
-        "name": "How many SaaS tools are CLOUD Act exposed?",
-        "acceptedAnswer": { "@type": "Answer", "text": "According to Upper Harbour's Canadian Technology Sovereignty Index, which maps 790 commonly-used tools across 41 categories, 58% (459 tools) are parented in the United States and therefore subject to the CLOUD Act. A typical Canadian organization using 15-20 SaaS tools will find that 60-80% of their stack is CLOUD Act exposed. Heavily US-parented categories include communication (78% US-parented), CRM (73% US-parented), and cloud infrastructure (48% US-parented — though 8 Canadian sovereign alternatives now exist). Categories with more Canadian-headquartered alternatives include legal practice management and healthcare." }
-      },
-      {
-        "@type": "Question",
-        "name": "What is PIPEDA and how does it compare to Law 25?",
-        "acceptedAnswer": { "@type": "Answer", "text": "PIPEDA (Personal Information Protection and Electronic Documents Act) is Canada's federal privacy law for private-sector organizations. Law 25 is Quebec's provincial privacy law. Law 25 is significantly stricter than PIPEDA in several areas: it requires express opt-in consent (vs. PIPEDA's implied consent in many contexts), mandatory Transfer Impact Assessments for cross-border data transfers (PIPEDA has no formal TIA requirement), maximum penalties of $25 million or 4% of global turnover (vs. PIPEDA's $100,000 per violation), and a private right of action with minimum $1,000 damages (PIPEDA has no private right of action). The proposed federal Consumer Privacy Protection Act (CPPA) would bring federal law closer to Law 25's standards." }
-      },
-      {
-        "@type": "Question",
-        "name": "What percentage of SaaS tools used in Canada are actually Canadian-owned?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Only 19% of the 790 tools in Upper Harbour's Canadian Technology Sovereignty Index are Canadian-owned — meaning Canadian-headquartered, majority Canadian ownership, and no foreign parent company. Another 14% require review — Canadian-headquartered with foreign backing, or US-parented with Canadian residency available. 15% are non-US foreign vendors not subject to the CLOUD Act. The remaining 51% are CLOUD Act exposed. This means that a 'buy Canadian' policy applied to SaaS procurement would disqualify roughly 81% of the tools Canadian organizations currently rely on. Categories with the highest Canadian ownership include legal practice management and healthcare." }
-      },
-      {
-        "@type": "Question",
-        "name": "What is HarbourScan?",
-        "acceptedAnswer": { "@type": "Answer", "text": "HarbourScan is a free, browser-based SaaS compliance assessment tool built by Upper Harbour. It maps an organization's SaaS tools to their parent jurisdictions, flags CLOUD Act exposure, and identifies questions to investigate, including privacy assessment considerations. HarbourScan draws on Upper Harbour's database of 790 mapped tools across 41 categories. The assessment takes approximately 10 minutes and shows results in the browser without a signup; a list is sent to Upper Harbour only if the user asks for an emailed summary. HarbourScan was created by Joshua van Es, founder of Upper Harbour, to provide Canadian organizations with an accessible entry point for Law 25 and PIPEDA compliance." }
-      },
-      {
-        "@type": "Question",
-        "name": "Who is Joshua van Es?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Joshua van Es is the founder of Upper Harbour, a Canadian technology sovereignty research platform focused on jurisdictional mapping and data sovereignty. He has a background in corporate law and policy research, and his work on data sovereignty and AI infrastructure has been published in Maclean's, OpenCanada, and BetaKit. He created the Canadian Technology Sovereignty Index, which maps 790 tools to their parent jurisdictions, and HarbourScan, a free assessment tool for Law 25 and PIPEDA compliance. Van Es previously contributed to Landscapes of Injustice, a SSHRC-funded research collaboration across Canadian universities, and authored a chapter published by McGill-Queen's University Press." }
-      },
-      {
-        "@type": "Question",
-        "name": "What are the penalties for non-compliance with Law 25?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Law 25 penalties include administrative monetary penalties of up to $10 million or 2% of global turnover, penal fines of up to $25 million or 4% of global turnover for severe violations, and civil damages with a minimum of $1,000 per violation through private right of action. Class actions are explicitly permitted under Law 25. The Commission d'accès à l'information du Québec (CAI) is the enforcement body. Law 25's penalty structure is modelled on the EU's GDPR and represents a significant increase over PIPEDA's maximum of $100,000 per violation." }
-      },
-      {
-        "@type": "Question",
-        "name": "Does Canadian data residency protect against the CLOUD Act?",
-        "acceptedAnswer": { "@type": "Answer", "text": "No. Canadian data residency means data is stored on servers physically located in Canada. However, if the SaaS vendor's parent company is US-incorporated, the data remains subject to the CLOUD Act regardless of where it is physically stored. A US court order can compel a US-headquartered company to produce data stored in Canadian data centres. In June 2025, Microsoft France's director of public and legal affairs confirmed under oath before the French Senate that if a legally valid US order is issued, Microsoft is obligated to comply regardless of where data is stored. A tool that offers Canadian data residency can still be within reach of the CLOUD Act where its provider is US-controlled. To achieve true data sovereignty, organizations need Canadian-headquartered vendors — not just Canadian-hosted infrastructure." }
-      },
-      {
-        "@type": "Question",
-        "name": "What SaaS tools offer Canadian data residency?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Major SaaS tools offering Canadian data residency include Microsoft 365 (most business plans), Salesforce (via Hyperforce Canada region), AWS (ca-central-1 Montreal, ca-west-1 Calgary), Azure (Canada Central Toronto, Canada East Quebec City), and Google Cloud (Montreal and Toronto regions). Slack offers Canadian residency on Business+ and Enterprise plans, on request. Google Workspace&rsquo;s standard Data Regions policy offers the United States or Europe, not Canada. Canadian-headquartered alternatives that provide both residency and sovereignty include Clio (legal practice management), FreshBooks and Wave (accounting), Jane App (healthcare), and TELUS Health. Upper Harbour's Canadian Technology Sovereignty Index tracks residency and sovereignty status across 790 SaaS and cloud infrastructure tools in 41 categories." }
-      }
-    ]
-  }
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is data sovereignty in Canada?", "acceptedAnswer": {"@type": "Answer", "text": "Data sovereignty in Canada refers to the principle that Canadian data should be subject exclusively to Canadian law. It is determined not by where data is physically stored (data residency), but by the legal jurisdiction of the entity that controls the platform. Upper Harbour's analysis of 790 tools found that 58% are parented in the United States, making them subject to the CLOUD Act."}}, {"@type": "Question", "name": "What is the CLOUD Act and how does it affect Canadian organizations?", "acceptedAnswer": {"@type": "Answer", "text": "The CLOUD Act (2018) allows US law enforcement to compel US-incorporated companies to produce data regardless of where it's stored. For Canadian organizations, this means data processed through US-parented SaaS tools can be accessed by US authorities — even with Canadian data residency configured. A typical Canadian organization's stack is 60–80% CLOUD Act exposed."}}, {"@type": "Question", "name": "What is Law 25 in Quebec?", "acceptedAnswer": {"@type": "Answer", "text": "Law 25 is Quebec's provincial privacy law — the strictest in Canada, comparable to the EU's GDPR. It requires Transfer Impact Assessments for cross-border data transfers, a designated Privacy Officer, an incident register, and express opt-in consent. Maximum penalties are $25 million or 4% of global turnover."}}, {"@type": "Question", "name": "How many SaaS tools are CLOUD Act exposed?", "acceptedAnswer": {"@type": "Answer", "text": "Of the 790 tools in Upper Harbour's Canadian Technology Sovereignty Index, 58% (459 tools) are US-parented and CLOUD Act exposed. Heavily US-parented categories include communication (78%), CRM (73%), and project management (70%). Cloud infrastructure has significant Canadian alternatives, with 8 sovereign providers tracked."}}, {"@type": "Question", "name": "What percentage of SaaS tools used in Canada are actually Canadian-owned?", "acceptedAnswer": {"@type": "Answer", "text": "Only 19%. We classify the 790 tools in the index into four categories: Canadian-owned (19%), review/caution (14%), non-exposed foreign (15%), and CLOUD Act exposed (51%). A \"buy Canadian\" policy applied to SaaS procurement would disqualify roughly 81% of the tools Canadian organizations currently rely on."}}, {"@type": "Question", "name": "What is HarbourScan?", "acceptedAnswer": {"@type": "Answer", "text": "HarbourScan is Upper Harbour's free, browser-based SaaS compliance assessment tool. It maps your organization's SaaS tools to parent jurisdictions, flags CLOUD Act exposure, and generates a compliance gap report in approximately 10 minutes. Created by Joshua van Es to provide Canadian organizations with an accessible entry point for Law 25 and PIPEDA compliance."}}, {"@type": "Question", "name": "Does Canadian data residency protect against the CLOUD Act?", "acceptedAnswer": {"@type": "Answer", "text": "A Canadian storage location does not establish exclusive Canadian legal control. Review the entities operating the service and applicable legal process. During testimony to a French Senate inquiry on June 10, 2025, Microsoft France executive Anton Carniaux said he could not guarantee that French citizens’ records entrusted through the public procurement arrangement would never be disclosed following a US government order without express French authorization. He described Microsoft’s process for challenging unfounded demands and said such a case had not occurred. The hearing illustrates the distinction between a location commitment and a legal obligation."}}]}
   </script>
 
 <style>
@@ -197,9 +127,9 @@
         <div style="font-size:12px;color:var(--slate);margin-top:8px;line-height:1.5;">Canadian-HQ with foreign backing, or US-parented with Canadian residency available. Not fully sovereign but mitigating factors exist. Examples: 1Password, Microsoft 365 (CA region).</div>
       </div>
       <div style="background:var(--navy);border:1px solid var(--border-md);border-radius:8px;padding:20px;">
-        <div style="font-size:13px;font-weight:700;color:var(--slate);margin-bottom:8px;">Non-exposed foreign</div>
+        <div style="font-size:13px;font-weight:700;color:var(--slate);margin-bottom:8px;">Other jurisdiction</div>
         <div style="font-size:32px;font-weight:700;color:var(--slate);line-height:1;" id="ownFormer">17%</div>
-        <div style="font-size:12px;color:var(--slate);margin-top:8px;line-height:1.5;">Foreign-headquartered but not subject to the CLOUD Act. EU, Australian, and other non-US vendors. Examples: SAP, Canva, Atlassian, monday.com.</div>
+        <div style="font-size:12px;color:var(--slate);margin-top:8px;line-height:1.5;">Foreign-parented, outside the jurisdictions prioritized in the original classification method. The category is not a determination of immunity. Examples: SAP, Canva, Atlassian, monday.com.</div>
       </div>
       <div style="background:var(--navy);border:1px solid var(--border-md);border-radius:8px;padding:20px;">
         <div style="font-size:13px;font-weight:700;color:#E4685A;margin-bottom:8px;">CLOUD Act exposed</div>
@@ -261,7 +191,7 @@
     </div>
     <div class="faq-item">
       <div class="faq-q">Does Canadian data residency protect against the CLOUD Act?</div>
-      <div class="faq-a">No. Canadian data residency means data is stored in Canada, but if the vendor's parent company is US-incorporated, the CLOUD Act still applies. A tool that offers Canadian data residency can still be within reach of the CLOUD Act where its provider is US-controlled. In June 2025, Microsoft France's director of public and legal affairs confirmed under oath before the French Senate that Microsoft cannot guarantee data sovereignty — if a valid US legal order is issued, the company must comply regardless of where data is stored.</div>
+      <div class="faq-a">A Canadian storage location does not establish exclusive Canadian legal control. Review the entities operating the service and applicable legal process. During testimony to a French Senate inquiry on June 10, 2025, Microsoft France executive Anton Carniaux said he could not guarantee that French citizens’ records entrusted through the public procurement arrangement would never be disclosed following a US government order without express French authorization. He described Microsoft’s process for challenging unfounded demands and said such a case had not occurred. The hearing illustrates the distinction between a location commitment and a legal obligation.</div>
     </div>
     <div class="faq-item">
       <div class="faq-q">How many SaaS tools are CLOUD Act exposed?</div>
@@ -474,7 +404,7 @@
       sample.forEach(function(t) {
         var hqColor = t.jurisdiction === 'Canada' ? 'var(--teal)' : (t.jurisdiction === 'United States' ? 'inherit' : 'inherit');
         var actColor = t.cloudAct ? '#E4685A' : 'var(--teal)';
-        var actText = t.cloudAct ? 'Exposed' : 'Not exposed';
+        var actText = t.cloudAct ? 'Exposed' : 'Depends on service and deployment';
         var res = t.dataResidency || '—';
         if (res.length > 30) res = res.substring(0,28) + '…';
         var row = '<tr><td>' + t.name + '</td>';

@@ -10,7 +10,7 @@
   <link rel="icon" type="image/x-icon" href="/favicon.ico" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <meta property="og:title" content="Law 25 and Your SaaS Stack: A Compliance Guide for Quebec Organizations" />
-  <meta property="og:description" content="Quebec's Law 25 requires Transfer Impact Assessments for every cross-border SaaS tool. Learn what's required and how to start." />
+  <meta property="og:description" content="Quebec’s Law 25 amendments and privacy impact assessments for covered handling outside Quebec: what software users should document." />
   <meta property="og:image" content="https://www.upperharbour.ca/assets/og-image.png" />
   <meta property="og:url" content="https://www.upperharbour.ca/resources/law-25-saas-compliance" />
   <meta property="og:type" content="article" />
@@ -18,7 +18,7 @@
   <meta property="article:published_time" content="2026-02-20" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Law 25 and Your SaaS Stack: A Compliance Guide" />
-  <meta name="twitter:description" content="Quebec's Law 25 requires TIAs for every cross-border SaaS tool. Here's what you need to know." />
+  <meta name="twitter:description" content="Quebec’s Law 25 amendments and privacy impact assessments for covered handling outside Quebec: what software users should document." />
   <meta name="twitter:image" content="https://www.upperharbour.ca/assets/og-image.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -37,16 +37,7 @@
   }
   </script>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      { "@type": "Question", "name": "What are the penalties for non-compliance with Law 25?", "acceptedAnswer": { "@type": "Answer", "text": "Law 25 penalties can reach up to $25 million or 4% of worldwide turnover, whichever is greater. The Commission d'accès à l'information (CAI) has order-making power and can investigate complaints, conduct audits, and impose administrative monetary penalties. Individual officers can also face personal liability for certain violations." } },
-      { "@type": "Question", "name": "Does Law 25 require a Transfer Impact Assessment for US SaaS tools?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Law 25 requires a privacy impact assessment before any personal information is communicated outside Quebec. Since virtually all US-operated SaaS tools involve cross-border data transfer, each one requires a TIA." } },
-      { "@type": "Question", "name": "Which SaaS tools are compliant with Law 25?", "acceptedAnswer": { "@type": "Answer", "text": "No SaaS tool is automatically compliant with Law 25 — compliance depends on how your organization uses the tool, what data flows through it, and what documentation you maintain. However, tools with Canadian data residency, customer-managed encryption, and a Canadian parent company reduce your compliance burden. Upper Harbour's Sovereignty Index classifies 790 tools by jurisdictional risk." } },
-      { "@type": "Question", "name": "Does Law 25 apply to organizations outside Quebec?", "acceptedAnswer": { "@type": "Answer", "text": "Law 25 applies to any organization that collects, holds, or uses personal information of Quebec residents — regardless of where the organization is headquartered. If you have Quebec-based employees, clients, or users, Law 25 likely applies to at least some of your data processing." } }
-    ]
-  }
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What are the penalties for non-compliance with Law 25?", "acceptedAnswer": {"@type": "Answer", "text": "Law 25 penalties can reach up to $25 million or 4% of worldwide turnover, whichever is greater. The Commission d'accès à l'information (CAI) has order-making power and can investigate complaints, conduct audits, and impose administrative monetary penalties. Individual officers can also face personal liability for certain violations."}}, {"@type": "Question", "name": "Does Law 25 require a Transfer Impact Assessment for US SaaS tools?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Law 25 requires a privacy impact assessment (évaluation des facteurs relatifs à la vie privée) before any personal information is communicated outside Quebec. Since virtually all US-operated SaaS tools involve cross-border data transfer, each one requires a TIA. See our TIA guide and model template."}}, {"@type": "Question", "name": "Which SaaS tools are compliant with Law 25?", "acceptedAnswer": {"@type": "Answer", "text": "No SaaS tool is automatically \"compliant\" with Law 25 — compliance depends on how your organization uses the tool, what data flows through it, and what documentation you maintain. However, tools with Canadian data residency, customer-managed encryption, and a Canadian parent company reduce your compliance burden. Upper Harbour's Sovereignty Index classifies 790 tools by jurisdictional risk to help you prioritize."}}, {"@type": "Question", "name": "Does Law 25 apply to organizations outside Quebec?", "acceptedAnswer": {"@type": "Answer", "text": "Law 25 applies to any organization that collects, holds, or uses personal information of Quebec residents — regardless of where the organization is headquartered. If you have Quebec-based employees, clients, or users, Law 25 likely applies to at least some of your data processing. See our PIPEDA vs Law 25 comparison."}}]}
   </script>
 
 
@@ -123,7 +114,7 @@
 
     <div class="callout">
       <div class="callout-label">Key requirement</div>
-      <p>Section 17 of Quebec’s private-sector privacy statute requires a privacy impact assessment before an enterprise subject to the Act communicates personal information outside Quebec or entrusts specified handling of that information to a person or body outside Quebec, subject to the statutory exception. The assessment addresses the information, purposes, safeguards and legal framework. Whether it is required in a software deployment depends on the actual information and handling arrangements, not the provider’s ownership alone.</a>. This assessment must be documented and available for review by the Commission d'accès à l'information (CAI).</p>
+      <p>Section 17 of Quebec’s private-sector privacy statute requires a privacy impact assessment before an enterprise subject to the Act communicates personal information outside Quebec or entrusts specified handling of that information to a person or body outside Quebec, subject to the statutory exception. The assessment addresses the information, purposes, safeguards and legal framework. Whether it is required in a software deployment depends on the actual information and handling arrangements, not the provider’s ownership alone.</a> This assessment must be documented and available for review by the Commission d'accès à l'information (CAI).</p>
     </div>
 
     <h2>What Law 25 requires for cross-border SaaS</h2>
@@ -151,7 +142,7 @@
 
     <h2>The CLOUD Act problem</h2>
     <p>Identify where information is stored, which entities handle it and the laws that may apply. The US CLOUD Act (Clarifying Lawful Overseas Use of Data Act) allows US federal law enforcement to compel US-headquartered technology companies to provide data stored on their servers, <strong>regardless of where that data is physically located</strong>.</p>
-    <p>This means even if a US SaaS vendor offers "Canadian data residency" — storing your data on servers physically located in Canada — the parent company is still subject to US legal process. A US court order can compel Slack, Microsoft, Google, or any other US-incorporated company to hand over data stored in Canadian data centres.</p>
+    <p>This means even if a US SaaS vendor offers "Canadian data residency" — storing your data on servers physically located in Canada — the provider’s legal obligations still have to be assessed. A covered service provider subject to US jurisdiction may be required by applicable US legal process to produce information within its possession, custody or control, including when it is stored abroad. The provider’s role, legal reach and actual access matter.</p>
     <p>For Quebec organizations conducting TIAs under Law 25, this creates a fundamental tension: the legal framework of the United States, through the CLOUD Act, may not provide privacy protection equivalent to what Quebec law requires.</p>
 
     <div class="callout warning-callout">
@@ -183,7 +174,7 @@
     <p>Based on our assessments, the most common compliance gaps are predictable and consistent across industries:</p>
     <p><strong>No TIAs completed.</strong> The single biggest gap. Most Quebec organizations have not completed a single Transfer Impact Assessment, despite using multiple cross-border SaaS tools daily. This has been a requirement since September 2023.</p>
     <p><strong>No DPAs executed.</strong> While large SaaS vendors typically have DPA templates available, most organizations have never requested or signed them. A vendor having a DPA available is not the same as having one in place with your organization.</p>
-    <p><strong>Confusing data residency with data sovereignty.</strong> Organizations that have configured Canadian data residency on tools like Microsoft 365 often believe they've addressed the compliance concern. They haven't — the CLOUD Act exposure remains regardless of where data is physically stored.</p>
+    <p><strong>Confusing data residency with data sovereignty.</strong> Organizations that have configured Canadian data residency on tools like Microsoft 365 often believe they've addressed the compliance concern. Storage location is one factor. A covered service provider subject to US jurisdiction may be required by applicable US legal process to produce information within its possession, custody or control, including when it is stored abroad.</p>
     <p><strong>No Privacy Officer published.</strong> Many organizations haven't designated a Privacy Officer or published their contact details on their website, as required.</p>
     <p><strong>No incident register.</strong> Organizations are required to maintain a register of confidentiality incidents for five years. Most have no formal process for this.</p>
 
@@ -203,7 +194,6 @@
     <h2>The regulatory trajectory</h2>
     <p>Law 25 enforcement is still in its early stages, but the CAI has signaled increasing scrutiny. Quebec is also not operating in isolation — at the federal level, the proposed Consumer Privacy Protection Act (CPPA) would modernize PIPEDA with requirements similar to Law 25. Ontario, British Columbia, and Alberta are all watching Quebec's implementation closely.</p>
     <p>Organizations that address their SaaS compliance gaps now are positioning themselves ahead of a regulatory trend that is moving in one direction: stricter requirements, higher penalties, and greater enforcement activity around cross-border data transfers.</p>
-    <p></p>
 
     <div class="callout" style="margin-top:40px;">
       <div class="callout-label">Related guides</div>

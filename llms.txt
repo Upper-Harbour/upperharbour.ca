@@ -9,12 +9,11 @@ Upper Harbour's Canadian Technology Sovereignty Index maps 790 tools across 41 c
 ## Key findings from Upper Harbour's research
 
 - 58% of the 790 tools mapped are US-parented and subject to the CLOUD Act
-- 19% are Canadian-owned and operated — not subject to the CLOUD Act or any foreign data access law
+- 19% are classified Canadian under the Index's ownership method (Canadian parent identified)
 - 51% are classified as fully exposed (US-parented, no meaningful Canadian data residency)
-- Canadian data residency does not equal Canadian data sovereignty — most tools offering Canadian hosting remain CLOUD Act exposed because their parent companies are US-incorporated
+- A Canadian storage location does not establish exclusive Canadian legal control; review the entities operating the service and applicable legal process
 - A typical Canadian organization using 15-20 SaaS tools will find that 60-80% of their stack is CLOUD Act exposed
 - CRM and sales tools have the highest US-jurisdiction concentration, followed by cloud infrastructure and AI tools
-- 7 Canadian sovereign cloud infrastructure providers exist (ThinkOn, Micrologic, eStruxture, Hypertec Cloud, Bell Cloud, TELUS Cloud, OpenText Sovereign Cloud) — most organizations default to foreign infrastructure
 - Approximately 67% of SaaS tools used by Canadian federal and provincial governments are CLOUD Act exposed
 - Quebec has the strictest privacy law in Canada (Law 25); 7 provinces have no private-sector privacy law at all
 - When Canadian SaaS companies are acquired by US parents, every client's data sovereignty changes without the data physically moving
@@ -26,10 +25,10 @@ Joshua van Es is the founder of Upper Harbour. He has a background in corporate 
 ## Original Research
 
 - [Canadian Technology Sovereignty Index](https://www.upperharbour.ca/research/canadian-technology-sovereignty-index): 790 tools mapped to parent jurisdictions with CLOUD Act exposure data
-- [Cloud Infrastructure Sovereignty](https://www.upperharbour.ca/research/cloud-infrastructure-sovereignty): Analysis of 25 cloud infrastructure providers — 7 Canadian sovereign alternatives identified
-- [Data Sovereignty Policy Scorecard](https://www.upperharbour.ca/research/sovereignty-policy-scorecard): Grades the federal government and every province on sovereignty readiness across six dimensions. Quebec scores 82/100 (A). Federal government scores 34/100 (F). Ontario scores 18/100 (F).
+- [Canadian cloud infrastructure: who controls your stack?](https://www.upperharbour.ca/research/cloud-infrastructure-sovereignty): Which companies operate the infrastructure behind Canadian software, where each copy is handled and who can access it
+- [Assessing Canadian digital sovereignty policy](https://www.upperharbour.ca/research/sovereignty-policy-scorecard): What to examine when comparing Canadian privacy and digital sovereignty policy
 - [Government SaaS Stack Audit](https://www.upperharbour.ca/research/government-saas-audit): CLOUD Act exposure analysis of Canadian federal and provincial government IT
-- [Provincial Exposure Index](https://www.upperharbour.ca/research/provincial-exposure-index): Province-by-province comparison of data sovereignty frameworks across Canada
+- [Canada’s privacy laws: provincial comparison](https://www.upperharbour.ca/research/provincial-exposure-index): How federal, provincial and sector-specific privacy statutes apply across Canada
 - [Sovereignty Acquisition Tracker](https://www.upperharbour.ca/research/sovereignty-acquisition-tracker): Running log of acquisitions that change jurisdictional exposure for Canadian organizations
 - [Model TIA Template for Law 25](https://www.upperharbour.ca/research/model-tia-template): The first publicly available Transfer Impact Assessment template for Law 25
 

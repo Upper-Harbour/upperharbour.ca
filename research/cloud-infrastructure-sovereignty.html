@@ -4,13 +4,13 @@
   <meta charset="UTF-8" />
 <script src="/assets/analytics.js"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Who Actually Controls Your Cloud Infrastructure?</title>
-  <meta name="description" content="Who owns the cloud infrastructure Canadian software runs on, and what a Canadian region does and does not change. Cloud providers mapped by owner and jurisdiction." />
+  <title>Canadian cloud infrastructure: who controls your stack?</title>
+  <meta name="description" content="Which companies operate the infrastructure behind Canadian software, where each copy is handled and who can access it, with what to confirm for a deployment." />
   <link rel="canonical" href="https://www.upperharbour.ca/research/cloud-infrastructure-sovereignty" />
   <link rel="icon" type="image/x-icon" href="/favicon.ico" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
-  <meta property="og:title" content="Who Actually Controls Your Cloud Infrastructure?" />
-  <meta property="og:description" content="Who owns the cloud infrastructure Canadian software runs on, and what a Canadian region does and does not change. Cloud providers mapped by owner and jurisdiction." />
+  <meta property="og:title" content="Canadian cloud infrastructure: who controls your stack?" />
+  <meta property="og:description" content="Which companies operate the infrastructure behind Canadian software, where each copy is handled and who can access it, with what to confirm for a deployment." />
   <meta property="og:image" content="https://www.upperharbour.ca/assets/og-image.png" />
   <meta property="og:url" content="https://www.upperharbour.ca/research/cloud-infrastructure-sovereignty" />
   <meta property="og:type" content="article" />
@@ -18,8 +18,8 @@
   <meta property="article:published_time" content="2026-03-03" />
   <meta property="article:author" content="Joshua van Es" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Canadian Cloud Infrastructure Sovereignty" />
-  <meta name="twitter:description" content="7 Canadian sovereign cloud providers exist. Most organizations default to foreign infrastructure." />
+  <meta name="twitter:title" content="Canadian cloud infrastructure: who controls your stack?" />
+  <meta name="twitter:description" content="Which companies operate the infrastructure behind Canadian software, where each copy is handled and who can access it, with what to confirm for a deployment." />
   <meta name="twitter:image" content="https://www.upperharbour.ca/assets/og-image.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -27,26 +27,69 @@
   <link rel="stylesheet" href="/assets/site.css" />
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "Canadian Cloud Infrastructure Sovereignty: Who Actually Controls Your Stack?",
-    "description": "Analysis of 25 cloud infrastructure providers used by Canadian organizations, mapped to parent jurisdictions and CLOUD Act exposure. 7 Canadian sovereign alternatives identified.",
-    "author": { "@type": "Person", "name": "Joshua van Es", "url": "https://joshuavanes.ca", "jobTitle": "Founder", "worksFor": { "@type": "Organization", "name": "Upper Harbour" } },
-    "publisher": { "@type": "Organization", "name": "Upper Harbour", "url": "https://www.upperharbour.ca" },
-    "datePublished": "2026-03-03",
-    "mainEntityOfPage": "https://www.upperharbour.ca/research/cloud-infrastructure-sovereignty"
-  }
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Canadian cloud infrastructure: who controls your stack?",
+  "description": "Which companies operate the infrastructure behind Canadian software, where each copy is handled and who can access it, with what to confirm for a deployment.",
+  "author": {
+    "@type": "Person",
+    "name": "Joshua van Es",
+    "url": "https://joshuavanes.ca",
+    "jobTitle": "Founder",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Upper Harbour"
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Upper Harbour",
+    "url": "https://www.upperharbour.ca"
+  },
+  "datePublished": "2026-03-03",
+  "mainEntityOfPage": "https://www.upperharbour.ca/research/cloud-infrastructure-sovereignty",
+  "dateModified": "2027-01-01"
+}
   </script>
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      { "@type": "Question", "name": "What is a sovereign cloud in Canada?", "acceptedAnswer": { "@type": "Answer", "text": "A sovereign cloud is cloud infrastructure that is owned, operated, and governed entirely within Canadian jurisdiction — meaning no foreign parent company, no exposure to the US CLOUD Act or other foreign data access laws, and all operations run by Canadian personnel on Canadian soil. Upper Harbour's analysis identified 7 providers that meet this standard, including ThinkOn, Micrologic, eStruxture, Hypertec Cloud, Bell Cloud, TELUS Cloud, and OpenText Sovereign Cloud." } },
-      { "@type": "Question", "name": "Are AWS and Azure sovereign if they have Canadian data centres?", "acceptedAnswer": { "@type": "Answer", "text": "No. AWS, Azure, and Google Cloud all offer Canadian data centre regions, but their US-incorporated parent companies remain subject to the CLOUD Act. A US legal order can compel these companies to produce data stored in Canada. Canadian data residency reduces some risk — particularly when combined with customer-managed encryption — but does not eliminate the jurisdictional exposure that defines sovereignty." } },
-      { "@type": "Question", "name": "What Canadian cloud providers exist?", "acceptedAnswer": { "@type": "Answer", "text": "Upper Harbour's Technology Sovereignty Index tracks 7 Canadian-owned cloud infrastructure providers: ThinkOn (Etobicoke, ON — first Canadian VMware Sovereign Cloud partner, Protected-B authorized), Micrologic (Quebec City — only Canadian cloud recognized by Gartner for Operational Sovereignty), eStruxture (Montreal — largest Canadian-owned data centre provider), Hypertec Cloud (Montreal — NVIDIA Canadian Partner of the Year), Bell Cloud/AI Fabric (Montreal — $500M AI data centre investment), TELUS Cloud (Vancouver — sovereign cloud with OpenText), and OpenText Sovereign Cloud (Waterloo — enterprise cloud serving 1,600 Canadian institutions)." } }
-    ]
-  }
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is a sovereign cloud?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The term generally describes cloud services designed to give customers stronger control over their information, operations and legal exposure. Its meaning varies among providers and procurement requirements. Establish the services, operating arrangements, access controls and contractual commitments covered by the term."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does an AWS Canadian region make a service sovereign?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A Canadian AWS region provides a location for the workload using that region. It does not establish the location of every copy, the scope of support access or which legal obligations apply to the companies involved. Check the chosen services and configuration."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can Canadian cloud services replace AWS or Azure?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "That depends on the workload. Compare the required capacity, database and application services, integrations, recovery requirements, support and migration costs. An arrangement suitable for one application may be unsuitable for another."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does a Canadian backup resolve foreign legal access risk?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It may improve recovery and change the handling of the backup copy. It does not establish that the production service is beyond foreign legal process. Assess the two arrangements separately."
+      }
+    }
+  ]
+}
   </script>
 
 <style>
@@ -142,192 +185,56 @@
     <div class="breadcrumb"><a href="/">Home</a> → <a href="/research">Research</a> → Cloud Infrastructure Sovereignty</div>
     <div class="meta">
       <span class="tag">Infrastructure</span>
-      <span class="tag">New</span>
-      <span class="date">May 2026</span>
+      <span class="date">May 2026 · Updated January 2027</span>
     </div>
-    <h1 class="h1">Canadian Cloud Infrastructure: <em>Who Actually Controls Your Stack?</em></h1>
+    <h1 class="h1">Canadian cloud infrastructure: <em>who controls your stack?</em></h1>
     <div class="author">By <a href="/founder">Joshua van Es</a>, Upper Harbour</div>
-    <p class="intro">Your SaaS tools run on infrastructure. Your infrastructure determines your baseline jurisdiction. If the foundation is foreign-controlled, everything built on top of it inherits that exposure — regardless of what the SaaS vendor tells you about data residency.</p>
+    <p class="intro">A Canadian software supplier may outsource hosting, support or backups. Ask which companies operate those services, where each copy is handled, and who can access it. The data-centre address answers only part of the question.</p>
   </header>
 
   <article class="body">
 
-    <div class="stat-strip">
-      <div class="ss"><div class="ss-num teal">25</div><div class="ss-label">Cloud providers<br>mapped</div></div>
-      <div class="ss"><div class="ss-num teal">7</div><div class="ss-label">Canadian<br>sovereign</div></div>
-      <div class="ss"><div class="ss-num red">5</div><div class="ss-label">CLOUD Act<br>exposed</div></div>
-      <div class="ss"><div class="ss-num gold">9</div><div class="ss-label">Canadian region<br>review required</div></div>
-    </div>
-
-    <h2>The layer most organizations never assess</h2>
-    <p>When organizations audit their SaaS exposure, they typically ask: who is the vendor, where is the vendor incorporated, does the vendor offer Canadian data residency? These are the right questions for the application layer. But they miss the layer underneath.</p>
-    <p>Every SaaS tool runs on cloud infrastructure. When a vendor tells you "your data is stored in Canada," what they usually mean is that it's hosted on AWS Montréal, Azure Canada Central, or Google Cloud's Montréal region. All three are operated by US-incorporated companies subject to the CLOUD Act. The Canadian data centre is a geographic configuration. The legal jurisdiction is still American.</p>
-    <p>This creates <strong>layered exposure</strong>. Even a Canadian-owned SaaS tool hosted on US infrastructure carries a residual jurisdictional risk at the infrastructure level. To understand your organization's full sovereignty posture, you need to assess both layers.</p>
-
-    <h2>How a technology stack creates layered jurisdiction</h2>
-    <p>Consider a typical Canadian organization using a Canadian SaaS tool that runs on AWS. The jurisdictional layers look like this:</p>
-
-    <div class="layer-diagram">
-      <div class="layer">
-        <div><div class="layer-name">Your organization</div><div class="layer-example">Data owner — Canadian jurisdiction</div></div>
-        <span class="layer-jurisdiction jur-ca">CANADIAN</span>
-      </div>
-      <div class="layer">
-        <div><div class="layer-name">SaaS application</div><div class="layer-example">e.g. a Canadian-owned HR platform</div></div>
-        <span class="layer-jurisdiction jur-ca">CANADIAN</span>
-      </div>
-      <div class="layer">
-        <div><div class="layer-name">Cloud infrastructure</div><div class="layer-example">e.g. AWS ca-central-1 (Montréal)</div></div>
-        <span class="layer-jurisdiction jur-us">US — CLOUD ACT</span>
-      </div>
-    </div>
-
-    <p>The SaaS vendor is Canadian. The data is physically in Canada. But the infrastructure provider is a US company that can be compelled to provide access to data under its control. The practical risk depends on encryption architecture and the shared responsibility model — but the jurisdictional exposure exists at the infrastructure layer regardless.</p>
-    <p>Now compare the same organization using a Canadian SaaS tool hosted on a Canadian sovereign cloud provider like ThinkOn or Micrologic:</p>
-
-    <div class="layer-diagram">
-      <div class="layer">
-        <div><div class="layer-name">Your organization</div><div class="layer-example">Data owner — Canadian jurisdiction</div></div>
-        <span class="layer-jurisdiction jur-ca">CANADIAN</span>
-      </div>
-      <div class="layer">
-        <div><div class="layer-name">SaaS application</div><div class="layer-example">e.g. a Canadian-owned HR platform</div></div>
-        <span class="layer-jurisdiction jur-ca">CANADIAN</span>
-      </div>
-      <div class="layer">
-        <div><div class="layer-name">Cloud infrastructure</div><div class="layer-example">e.g. ThinkOn or Micrologic sovereign cloud</div></div>
-        <span class="layer-jurisdiction jur-ca">CANADIAN</span>
-      </div>
-    </div>
-
-    <p>Every layer is under Canadian jurisdiction. No foreign government can compel access to any layer of the stack. This is what full-stack sovereignty looks like — and it's now achievable for Canadian organizations that choose their infrastructure deliberately.</p>
-
-    <div class="callout warning">
-      <div class="callout-label">The "Canadian data centre" gap</div>
-      <p>AWS, Azure, and Google Cloud all market Canadian data centres prominently. But data residency is a geographic configuration. Data sovereignty is a legal and corporate structure question. A Canadian data centre operated by a US company is still a US-jurisdictioned service. <a href="/resources/data-residency-vs-data-sovereignty-canada">Read more: Data residency vs. data sovereignty →</a></p>
-    </div>
-
-    <h2>The 25 providers: what the data shows</h2>
-    <p>Upper Harbour mapped 25 cloud infrastructure providers commonly used or available to Canadian organizations. We classified each using the same methodology applied across the full <a href="/research/canadian-technology-sovereignty-index">Technology Sovereignty Index</a>: parent company, country of incorporation, CLOUD Act exposure, and Canadian data residency.</p>
-
-    <table class="data-table">
-      <thead><tr><th>Provider</th><th>Parent</th><th>Jurisdiction</th><th>CLOUD Act</th><th>Classification</th></tr></thead>
-      <tbody>
-        <tr><td>ThinkOn</td><td>Think On Inc.</td><td>Canada</td><td><span class="exposure-low">No</span></td><td><span class="exposure-low">Canadian ✓</span></td></tr>
-        <tr><td>Micrologic</td><td>Micrologic Inc.</td><td>Canada</td><td><span class="exposure-low">No</span></td><td><span class="exposure-low">Canadian ✓</span></td></tr>
-        <tr><td>eStruxture</td><td>eStruxture Data Centers</td><td>Canada</td><td><span class="exposure-low">No</span></td><td><span class="exposure-low">Canadian ✓</span></td></tr>
-        <tr><td>Hypertec Cloud</td><td>Hypertec Group</td><td>Canada</td><td><span class="exposure-low">No</span></td><td><span class="exposure-low">Canadian ✓</span></td></tr>
-        <tr><td>Bell Cloud / AI Fabric</td><td>BCE Inc.</td><td>Canada</td><td><span class="exposure-low">No</span></td><td><span class="exposure-low">Canadian ✓</span></td></tr>
-        <tr><td>TELUS Cloud</td><td>TELUS Corporation</td><td>Canada</td><td><span class="exposure-low">No</span></td><td><span class="exposure-low">Canadian ✓</span></td></tr>
-        <tr><td>OpenText Sovereign Cloud</td><td>Open Text Corporation</td><td>Canada</td><td><span class="exposure-low">No</span></td><td><span class="exposure-low">Canadian ✓</span></td></tr>
-        <tr><td>AWS</td><td>Amazon.com Inc.</td><td>United States</td><td><span class="exposure-high">Yes</span></td><td><span class="exposure-med">Review</span></td></tr>
-        <tr><td>Azure</td><td>Microsoft Corporation</td><td>United States</td><td><span class="exposure-high">Yes</span></td><td><span class="exposure-med">Review</span></td></tr>
-        <tr><td>Google Cloud</td><td>Alphabet Inc.</td><td>United States</td><td><span class="exposure-high">Yes</span></td><td><span class="exposure-med">Review</span></td></tr>
-        <tr><td>Oracle Cloud</td><td>Oracle Corporation</td><td>United States</td><td><span class="exposure-high">Yes</span></td><td><span class="exposure-med">Review</span></td></tr>
-        <tr><td>IBM Cloud</td><td>IBM Corporation</td><td>United States</td><td><span class="exposure-high">Yes</span></td><td><span class="exposure-med">Review</span></td></tr>
-        <tr><td>DigitalOcean</td><td>DigitalOcean Holdings</td><td>United States</td><td><span class="exposure-high">Yes</span></td><td><span class="exposure-med">Review</span></td></tr>
-        <tr><td>Vultr</td><td>The Constant Company</td><td>United States</td><td><span class="exposure-high">Yes</span></td><td><span class="exposure-med">Review</span></td></tr>
-        <tr><td>Linode</td><td>Akamai Technologies</td><td>United States</td><td><span class="exposure-high">Yes</span></td><td><span class="exposure-med">Review</span></td></tr>
-        <tr><td>Aptum</td><td>Aptum Technologies</td><td>Canada (US PE)</td><td><span class="exposure-med">Indirect</span></td><td><span class="exposure-med">Review</span></td></tr>
-        <tr><td>OVHcloud</td><td>OVH Groupe S.A.</td><td>France</td><td><span class="exposure-low">No</span></td><td><span class="exposure-low">Non-exposed</span></td></tr>
-        <tr><td>Hetzner</td><td>Hetzner Online GmbH</td><td>Germany</td><td><span class="exposure-low">No</span></td><td><span class="exposure-low">Non-exposed</span></td></tr>
-        <tr><td>Scaleway</td><td>Iliad SA</td><td>France</td><td><span class="exposure-low">No</span></td><td><span class="exposure-low">Non-exposed</span></td></tr>
-        <tr><td>Civo</td><td>Civo Ltd.</td><td>United Kingdom</td><td><span class="exposure-low">No</span></td><td><span class="exposure-low">Non-exposed</span></td></tr>
-        <tr><td>Vercel</td><td>Vercel Inc.</td><td>United States</td><td><span class="exposure-high">Yes</span></td><td><span class="exposure-high">Exposed</span></td></tr>
-        <tr><td>Cloudflare</td><td>Cloudflare Inc.</td><td>United States</td><td><span class="exposure-high">Yes</span></td><td><span class="exposure-high">Exposed</span></td></tr>
-        <tr><td>Netlify</td><td>Netlify Inc.</td><td>United States</td><td><span class="exposure-high">Yes</span></td><td><span class="exposure-high">Exposed</span></td></tr>
-        <tr><td>Heroku</td><td>Salesforce Inc.</td><td>United States</td><td><span class="exposure-high">Yes</span></td><td><span class="exposure-high">Exposed</span></td></tr>
-        <tr><td>Render</td><td>Render Services Inc.</td><td>United States</td><td><span class="exposure-high">Yes</span></td><td><span class="exposure-high">Exposed</span></td></tr>
-      </tbody>
-    </table>
-    <p style="font-size:12px;color:var(--muted);">Source: Upper Harbour Canadian Technology Sovereignty Index. Classification based on parent company jurisdiction and CLOUD Act exposure. <a href="/tools">Browse all 790 tools →</a></p>
-
-    <h2>Canadian cloud infrastructure providers</h2>
-    <p>Canada now has a credible and growing domestic cloud infrastructure ecosystem. These are the providers that meet the full sovereignty standard: Canadian-owned, Canadian-operated, not subject to any foreign data access law.</p>
-
-    <div class="provider-card">
-      <h3><a href="/tools/thinkon">ThinkOn</a></h3>
-      <div class="provider-meta">
-        <div class="provider-meta-item"><strong>HQ:</strong> Etobicoke, ON</div>
-        <div class="provider-meta-item"><strong>Founded:</strong> 2014</div>
-        <div class="provider-meta-item"><strong>CEO:</strong> Craig McLellan</div>
-      </div>
-      <p>First Canadian VMware Sovereign Cloud partner. The only Canadian cloud service provider authorized for Protected-B government workloads under the GC Cloud Framework Agreement. Channel-only model. Part of the four-company consortium (with Hypertec, Aptum, eStruxture) building Canada's first end-to-end sovereign AI-ready government cloud.</p>
-    </div>
-
-    <div class="provider-card">
-      <h3><a href="/tools/micrologic">Micrologic</a></h3>
-      <div class="provider-meta">
-        <div class="provider-meta-item"><strong>HQ:</strong> Quebec City, QC</div>
-        <div class="provider-meta-item"><strong>Founded:</strong> 1983</div>
-        <div class="provider-meta-item"><strong>CEO:</strong> Stéphane Garneau</div>
-      </div>
-      <p>The only Canadian sovereign cloud recognized by Gartner in the Operational Sovereignty category. Cirrus cloud platform powered by VMware. ISO 27001/27017/27018 certified. Qualified for PSPC SaaS catalogue. $150M pan-Canadian expansion underway. Over a decade of sovereign cloud operations — well before sovereignty became a mainstream topic.</p>
-    </div>
-
-    <div class="provider-card">
-      <h3><a href="/tools/estruxture">eStruxture</a></h3>
-      <div class="provider-meta">
-        <div class="provider-meta-item"><strong>HQ:</strong> Montreal, QC</div>
-        <div class="provider-meta-item"><strong>Founded:</strong> 2017</div>
-        <div class="provider-meta-item"><strong>CEO:</strong> Todd Coleman</div>
-      </div>
-      <p>Largest Canadian-owned data centre provider. 16 facilities across Montreal, Toronto, Vancouver, and Calgary — over 760,000 square feet. Majority-owned by Fengate Asset Management (Canadian). Provides the physical data centre layer for the sovereign government cloud consortium. Carrier and cloud-neutral, serving nearly 1,200 customers.</p>
-    </div>
-
-    <div class="provider-card">
-      <h3><a href="/tools/hypertec-cloud">Hypertec Cloud</a></h3>
-      <div class="provider-meta">
-        <div class="provider-meta-item"><strong>HQ:</strong> Montreal, QC</div>
-        <div class="provider-meta-item"><strong>Founded:</strong> 1984</div>
-        <div class="provider-meta-item"><strong>CEO:</strong> Robert Ahdoot</div>
-      </div>
-      <p>100% Canadian-owned. NVIDIA Canadian Partner of the Year 2025. Cloud infrastructure division formed via acquisition of cloud.ca in 2021. Capacity for 100,000 GPUs. Hardware designed and assembled in Montreal. Provides the hardware layer for the sovereign government cloud consortium. Sovereign AI Research Hub partnership with Mila. Strategic partnership with Bell for sovereign AI infrastructure.</p>
-    </div>
-
-    <div class="provider-card">
-      <h3><a href="/tools/bell-cloud">Bell Cloud / AI Fabric</a></h3>
-      <div class="provider-meta">
-        <div class="provider-meta-item"><strong>HQ:</strong> Montreal, QC</div>
-        <div class="provider-meta-item"><strong>Parent:</strong> BCE Inc. (TSX/NYSE)</div>
-      </div>
-      <p>Bell's sovereign cloud and AI infrastructure platform. $500M investment in hydro-powered AI data centres in British Columbia. Partnered with SAP Canada for sovereign cloud (February 2026) and Hypertec for sovereign AI compute. Canadian-owned, subject exclusively to Canadian law. Targeting government and regulated industries.</p>
-    </div>
-
-    <div class="provider-card">
-      <h3><a href="/tools/telus-cloud">TELUS Cloud</a></h3>
-      <div class="provider-meta">
-        <div class="provider-meta-item"><strong>HQ:</strong> Vancouver, BC</div>
-        <div class="provider-meta-item"><strong>Parent:</strong> TELUS Corp. (TSX/NYSE)</div>
-      </div>
-      <p>Sovereign cloud data centres in Rimouski, QC and Kamloops, BC. Partnered with OpenText to launch the Canadian Sovereign Cloud in July 2025 — enterprise-grade cloud and AI operating entirely within Canadian borders. Early signatory of the Government of Canada's voluntary AI code of conduct. Not subject to any foreign data access law.</p>
-    </div>
-
-    <div class="provider-card">
-      <h3><a href="/tools/opentext-sovereign-cloud">OpenText Sovereign Cloud</a></h3>
-      <div class="provider-meta">
-        <div class="provider-meta-item"><strong>HQ:</strong> Waterloo, ON</div>
-        <div class="provider-meta-item"><strong>Parent:</strong> Open Text Corp. (NASDAQ/TSX)</div>
-      </div>
-      <p>Canadian-incorporated. Serves 1,600 Canadian institutions with nearly 1,000 actively using AI-powered cloud applications. Private cloud solutions available through existing PSPC procurement channels. Aviator AI platform hosted entirely in Canada. Partnered with TELUS for sovereign cloud delivery.</p>
-    </div>
-
-    <h2>The policy context: why now</h2>
-    <p>This research arrives at a moment when Canadian sovereign cloud infrastructure is moving from aspiration to operational reality. In 2025, Prime Minister Carney directed the Major Projects Office to prioritize the development of a Canadian sovereign cloud. The federal government issued a Request for Information on sovereign public cloud capability. Budget 2024 earmarked roughly $2 billion for sovereign AI compute infrastructure.</p>
-    <p>The private sector has responded. The ThinkOn-Hypertec-Aptum-eStruxture consortium launched Canada's first end-to-end sovereign government cloud in October 2025. OpenText and TELUS launched their joint sovereign cloud in July 2025. Bell partnered with SAP for sovereign cloud in February 2026 and with Hypertec for sovereign AI compute days later.</p>
-    <p>For Canadian organizations, the practical implication is straightforward: sovereign infrastructure alternatives now exist. Compare Canadian cloud providers against the requirements of the proposed enterprise workload. It's whether organizations will assess the infrastructure layer at all — or continue to assume that a Canadian data centre address is the same as Canadian sovereignty.</p>
-
-    <div class="callout">
-      <div class="callout-label">What this means for your compliance posture</div>
-      <p>If your organization uses US hyperscaler infrastructure, you should document the layered jurisdiction in your <a href="/resources/transfer-impact-assessments-law-25">Transfer Impact Assessments</a>. If your SaaS vendor runs on AWS or Azure, your TIA should note the infrastructure-layer CLOUD Act exposure even if the SaaS vendor is Canadian. <strong>HarbourScan</strong> identifies which tools in your stack run on which infrastructure. <a href="/harbourscan">Run a free assessment →</a></p>
-    </div>
-
-
-    <div class="callout reveal">
-      <div class="callout-label">For Canadian SaaS vendors</div>
-      <p>Running on Canadian-owned infrastructure? That's a deeper sovereignty story than most vendors can tell. Document it.</p>
-      <p><a href="/vendors/prove-canadian-data-sovereignty">How to prove sovereignty to buyers →</a> &nbsp; <a href="/vendors">Vendor services →</a></p>
-    </div>
+    <h2>Where the application ends and the infrastructure begins</h2>
+    <p>A software vendor can operate an application on infrastructure it rents from another company. That company may supply the servers, database, storage, identity services or other components on which the application depends. Other suppliers may support the application or maintain its backups.</p>
+    <p>Take an HR platform offered by a Canadian company. Its production database might be in Montréal, its disaster recovery service in another region, and its technical support provided by staff in several countries. A Canadian office address tells the buyer little about that arrangement.</p>
+    <p>The distinction has legal consequences. Under the US CLOUD Act, covered communications and remote computing service providers must comply with applicable statutory obligations concerning records within their possession, custody or control, even when those records are outside the United States. The rule does not make all information on a particular server automatically disclosable. The provider’s role, access to the requested information, jurisdiction and applicable legal process matter. Canadian laws and contracts may also apply. See <a href="https://uscode.house.gov/us/usc/119-149/t18/s2713/" rel="noopener">18 U.S.C. § 2713</a> and our <a href="/resources/data-residency-vs-data-sovereignty-canada">guide to data residency and sovereignty</a>.</p>
+    <p>A Canadian infrastructure supplier may reduce some dependencies on foreign operators. It may also rely on imported software, a remote support service or a separate management platform. Establish what each party actually does before drawing a legal conclusion.</p>
+    <h2>Canadian cloud providers and the services they offer</h2>
+    <p>These are examples of different infrastructure roles available to Canadian buyers. Service descriptions come from providers’ published documentation and announcements, reviewed January 2027. A published offering is evidence of what the supplier describes, not independent verification of an individual customer deployment.</p>
+    <div style="overflow-x:auto;-webkit-overflow-scrolling:touch"><table style="width:100%;border-collapse:collapse;margin:24px 0;font-size:13px;min-width:560px"><thead><tr><th style="font-family:DM Sans,system-ui,sans-serif;font-size:13px;font-weight:600;color:var(--muted);text-align:left;padding:10px 12px;border-bottom:2px solid var(--border-md);vertical-align:bottom">Provider</th><th style="font-family:DM Sans,system-ui,sans-serif;font-size:13px;font-weight:600;color:var(--muted);text-align:left;padding:10px 12px;border-bottom:2px solid var(--border-md);vertical-align:bottom">Offering and role</th><th style="font-family:DM Sans,system-ui,sans-serif;font-size:13px;font-weight:600;color:var(--muted);text-align:left;padding:10px 12px;border-bottom:2px solid var(--border-md);vertical-align:bottom">Published evidence</th><th style="font-family:DM Sans,system-ui,sans-serif;font-size:13px;font-weight:600;color:var(--muted);text-align:left;padding:10px 12px;border-bottom:2px solid var(--border-md);vertical-align:bottom">What to confirm</th></tr></thead><tbody>
+      <tr><td style="padding:10px 12px;border-bottom:1px solid var(--border);color:var(--slate);vertical-align:top;line-height:1.55;font-weight:600;color:var(--ice)">AWS</td><td style="padding:10px 12px;border-bottom:1px solid var(--border);color:var(--slate);vertical-align:top;line-height:1.55">Public cloud compute and storage</td><td style="padding:10px 12px;border-bottom:1px solid var(--border);color:var(--slate);vertical-align:top;line-height:1.55">Canadian regions near Montréal and Calgary (<a href="https://aws.amazon.com/compliance/canada-data-privacy/" rel="noopener">AWS Canada privacy documentation</a>)</td><td style="padding:10px 12px;border-bottom:1px solid var(--border);color:var(--slate);vertical-align:top;line-height:1.55">Services and regions selected, replication, contracting entity and support access</td></tr>
+      <tr><td style="padding:10px 12px;border-bottom:1px solid var(--border);color:var(--slate);vertical-align:top;line-height:1.55;font-weight:600;color:var(--ice)">ThinkOn</td><td style="padding:10px 12px;border-bottom:1px solid var(--border);color:var(--slate);vertical-align:top;line-height:1.55">Backup for Microsoft 365 and hyperscaler data</td><td style="padding:10px 12px;border-bottom:1px solid var(--border);color:var(--slate);vertical-align:top;line-height:1.55">October 2026 announcement describes storing a separate Canadian copy of federal cloud data (<a href="https://thinkon.com/resources/sovereign-backup-to-government-of-canadas-microsoft-365-and-hyperscaler-data/" rel="noopener">announcement</a>)</td><td style="padding:10px 12px;border-bottom:1px solid var(--border);color:var(--slate);vertical-align:top;line-height:1.55">Protected records, region, operator, recovery permissions and retention</td></tr>
+      <tr><td style="padding:10px 12px;border-bottom:1px solid var(--border);color:var(--slate);vertical-align:top;line-height:1.55;font-weight:600;color:var(--ice)">Micrologic</td><td style="padding:10px 12px;border-bottom:1px solid var(--border);color:var(--slate);vertical-align:top;line-height:1.55">Cirrus cloud platform</td><td style="padding:10px 12px;border-bottom:1px solid var(--border);color:var(--slate);vertical-align:top;line-height:1.55">Describes Canadian hosting through its Cirrus offering (<a href="https://micrologic.ca/en/sovereign-cloud/" rel="noopener">product documentation</a>)</td><td style="padding:10px 12px;border-bottom:1px solid var(--border);color:var(--slate);vertical-align:top;line-height:1.55">Operations and support terms for the selected environment, access and subcontractors</td></tr>
+      <tr><td style="padding:10px 12px;border-bottom:1px solid var(--border);color:var(--slate);vertical-align:top;line-height:1.55;font-weight:600;color:var(--ice)">eStruxture</td><td style="padding:10px 12px;border-bottom:1px solid var(--border);color:var(--slate);vertical-align:top;line-height:1.55">Colocation and connectivity</td><td style="padding:10px 12px;border-bottom:1px solid var(--border);color:var(--slate);vertical-align:top;line-height:1.55">Canadian facilities accommodating equipment and networks of multiple operators (<a href="https://www.estruxture.com/company" rel="noopener">company and facilities</a>)</td><td style="padding:10px 12px;border-bottom:1px solid var(--border);color:var(--slate);vertical-align:top;line-height:1.55">Who owns, administers and supports the customer’s equipment and workloads</td></tr>
+      <tr><td style="padding:10px 12px;border-bottom:1px solid var(--border);color:var(--slate);vertical-align:top;line-height:1.55;font-weight:600;color:var(--ice)">TELUS / OpenText</td><td style="padding:10px 12px;border-bottom:1px solid var(--border);color:var(--slate);vertical-align:top;line-height:1.55">AI infrastructure and Aviator application delivery</td><td style="padding:10px 12px;border-bottom:1px solid var(--border);color:var(--slate);vertical-align:top;line-height:1.55">TELUS announced an operational facility at Rimouski in September 2025, with OpenText identified among customers and partners (<a href="https://www.telus.com/en/about/news-and-events/media-releases/telus-opens-canadas-first-fully-sovereign-ai-factory" rel="noopener">announcement</a>)</td><td style="padding:10px 12px;border-bottom:1px solid var(--border);color:var(--slate);vertical-align:top;line-height:1.55">Which applications, inference jobs and information are covered, including logs and support</td></tr>
+      <tr><td style="padding:10px 12px;border-bottom:1px solid var(--border);color:var(--slate);vertical-align:top;line-height:1.55;font-weight:600;color:var(--ice)">Bell AI Fabric</td><td style="padding:10px 12px;border-bottom:1px solid var(--border);color:var(--slate);vertical-align:top;line-height:1.55">Data-centre capacity and partner AI services</td><td style="padding:10px 12px;border-bottom:1px solid var(--border);color:var(--slate);vertical-align:top;line-height:1.55">Bell describes Canadian facilities and integration with partner technology and model providers (<a href="https://business.bell.ca/shop/medium-large/ai-fabric" rel="noopener">AI Fabric service description</a>)</td><td style="padding:10px 12px;border-bottom:1px solid var(--border);color:var(--slate);vertical-align:top;line-height:1.55">The particular operator and services for the workload, as distinct from the facility owner</td></tr>
+    </tbody></table></div>
+    <p>Colocation, application hosting and backup are not interchangeable. In a colocation arrangement, for example, a facility provider may supply space, power and connectivity while another party controls the servers and applications. The facility’s ownership alone does not establish who can retrieve information from those applications.</p>
+    <p>The Index provides leads on other infrastructure suppliers. <a href="/tools">Browse the Technology Sovereignty Index</a>.</p>
+    <h2>What changes when only the backup moves?</h2>
+    <p>On October 13, 2026, ThinkOn announced a backup service for federal departments using Microsoft 365 and hyperscaler infrastructure. Its description involves keeping an additional copy on Canadian infrastructure without relocating the applications in use.</p>
+    <p>Consider the difference:</p>
+    <div style="overflow-x:auto;-webkit-overflow-scrolling:touch"><table style="width:100%;border-collapse:collapse;margin:24px 0;font-size:13px;min-width:560px"><thead><tr><th style="font-family:DM Sans,system-ui,sans-serif;font-size:13px;font-weight:600;color:var(--muted);text-align:left;padding:10px 12px;border-bottom:2px solid var(--border-md);vertical-align:bottom">Part of a deployment</th><th style="font-family:DM Sans,system-ui,sans-serif;font-size:13px;font-weight:600;color:var(--muted);text-align:left;padding:10px 12px;border-bottom:2px solid var(--border-md);vertical-align:bottom">SaaS application running in a Canadian AWS region</th><th style="font-family:DM Sans,system-ui,sans-serif;font-size:13px;font-weight:600;color:var(--muted);text-align:left;padding:10px 12px;border-bottom:2px solid var(--border-md);vertical-align:bottom">Microsoft 365 or hyperscaler workload with a separate ThinkOn backup</th></tr></thead><tbody>
+      <tr><td style="padding:10px 12px;border-bottom:1px solid var(--border);color:var(--slate);vertical-align:top;line-height:1.55;font-weight:600;color:var(--ice)">Production</td><td style="padding:10px 12px;border-bottom:1px solid var(--border);color:var(--slate);vertical-align:top;line-height:1.55">Runs on the selected AWS services and regions</td><td style="padding:10px 12px;border-bottom:1px solid var(--border);color:var(--slate);vertical-align:top;line-height:1.55">Remains in the originating service</td></tr>
+      <tr><td style="padding:10px 12px;border-bottom:1px solid var(--border);color:var(--slate);vertical-align:top;line-height:1.55;font-weight:600;color:var(--ice)">Backup</td><td style="padding:10px 12px;border-bottom:1px solid var(--border);color:var(--slate);vertical-align:top;line-height:1.55">Depends on the application vendor’s configuration</td><td style="padding:10px 12px;border-bottom:1px solid var(--border);color:var(--slate);vertical-align:top;line-height:1.55">ThinkOn describes a separate copy held in Canada</td></tr>
+      <tr><td style="padding:10px 12px;border-bottom:1px solid var(--border);color:var(--slate);vertical-align:top;line-height:1.55;font-weight:600;color:var(--ice)">Access and recovery</td><td style="padding:10px 12px;border-bottom:1px solid var(--border);color:var(--slate);vertical-align:top;line-height:1.55">Verify AWS and application-provider permissions and recovery arrangements</td><td style="padding:10px 12px;border-bottom:1px solid var(--border);color:var(--slate);vertical-align:top;line-height:1.55">Verify the source service’s permissions and the backup provider’s independent access and restoration arrangements</td></tr>
+    </tbody></table></div>
+    <p>These are illustrative architectures, not findings about a named customer’s configuration.</p>
+    <p>A separate Canadian copy may improve an organization’s ability to recover records. It does not by itself change the operator or access arrangements of the live application. Ask whether all necessary records are copied, how long they are retained, whether the organization can restore them if its production account is unavailable, and when the restoration procedure was last tested.</p>
+    <h2>The government procurement context</h2>
+    <p>Shared Services Canada’s 2026 Info Source identifies eight cloud framework providers, including ThinkOn, and describes supply contracts supporting data up to Protected B. The list does not establish the authorized scope of every supplier or deployment. A bidder should confirm the actual procurement vehicle, security requirements, approved service and customer configuration. (<a href="https://www.canada.ca/en/shared-services/corporate/about-us/transparency/access-information-privacy/sources-federal-government-employee-information-2026-info-source.html" rel="noopener">SSC Info Source 2026, Cloud Services Class of Record</a>)</p>
+    <p>The Treasury Board’s <a href="https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/cloud-services/digital-sovereignty/digital-sovereignty-framework-improve-digital-readiness.html" rel="noopener">digital sovereignty framework</a> addresses government control over its systems, including continuity, supply arrangements and technical and contractual safeguards. It provides a framework for managing risk rather than introducing new procurement requirements. The procurement documents governing the particular purchase still matter.</p>
+    <h2>What to request from a software supplier</h2>
+    <p>Before completing a procurement or privacy assessment, identify the information and services covered by the buyer’s requirements. Request:</p>
+    <ul style="margin:0 0 20px 22px;color:var(--slate);font-size:15px;line-height:1.8">
+      <li style="margin-bottom:8px">A deployment description identifying the application provider, infrastructure operators and other relevant service providers.</li>
+      <li style="margin-bottom:8px">The regions for production, replicas, backups and relevant logs, identifying any exceptions.</li>
+      <li style="margin-bottom:8px">The parties permitted to access those records and the arrangements for support, administration and encryption keys.</li>
+      <li style="margin-bottom:8px">The agreement and any applicable service-specific commitments, including notice of changes and processes for disclosure requests.</li>
+      <li style="margin-bottom:8px">Recovery and exit arrangements, including the ability to retrieve information in a usable form.</li>
+    </ul>
+    <p>Record unsupported answers as matters to resolve. Where a contract or tender specifies where particular information must be stored or processed, compare the actual configuration with that requirement. For privacy assessments, document the relevant flows and safeguards under the law applicable to the organization.</p>
+    <p>Upper Harbour assists with the documentation of technology deployments, data handling and supporting supplier evidence. <a href="/pricing">Services and pricing</a>.</p>
 
   </article>
 
@@ -335,23 +242,26 @@
     <h2>Frequently asked questions</h2>
     <div class="faq-item">
       <div class="faq-q">What is a sovereign cloud?</div>
-      <div class="faq-a">A sovereign cloud is cloud infrastructure owned, operated, and governed entirely within a single national jurisdiction. In Canada, this means Canadian ownership, Canadian personnel, Canadian data centres, and no exposure to foreign data access laws like the US CLOUD Act. Seven Canadian providers currently meet this standard.</div>
+      <div class="faq-a">The term generally describes cloud services designed to give customers stronger control over their information, operations and legal exposure. Its meaning varies among providers and procurement requirements. Establish the services, operating arrangements, access controls and contractual commitments covered by the term.</div>
     </div>
     <div class="faq-item">
-      <div class="faq-q">Is AWS with a Canadian data centre sovereign?</div>
-      <div class="faq-a">No. AWS ca-central-1 provides Canadian data residency — your data is physically in Canada. But Amazon is a US company subject to the CLOUD Act. A US legal order can compel AWS to provide access to data stored anywhere, including Canada. Canadian data residency on US infrastructure reduces some risk but does not achieve sovereignty.</div>
+      <div class="faq-q">Does an AWS Canadian region make a service sovereign?</div>
+      <div class="faq-a">A Canadian AWS region provides a location for the workload using that region. It does not establish the location of every copy, the scope of support access or which legal obligations apply to the companies involved. Check the chosen services and configuration.</div>
     </div>
     <div class="faq-item">
-      <div class="faq-q">Do Canadian cloud providers have the capacity and capability to replace AWS or Azure?</div>
-      <div class="faq-a">The US hyperscalers offer broader service catalogues, more mature tooling, and larger global footprints. But for regulated workloads, government data, and organizations where sovereignty is a hard requirement, Canadian providers like ThinkOn, Micrologic, and the Bell-Hypertec partnership offer enterprise-grade alternatives. The capacity is growing rapidly — multiple providers announced major expansions in 2025-2026.</div>
+      <div class="faq-q">Can Canadian cloud services replace AWS or Azure?</div>
+      <div class="faq-a">That depends on the workload. Compare the required capacity, database and application services, integrations, recovery requirements, support and migration costs. An arrangement suitable for one application may be unsuitable for another.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Does a Canadian backup resolve foreign legal access risk?</div>
+      <div class="faq-a">It may improve recovery and change the handling of the backup copy. It does not establish that the production service is beyond foreign legal process. Assess the two arrangements separately.</div>
     </div>
   </section>
 
   <section class="cta-section">
-    <h2>Assess your full-stack exposure</h2>
-    <p>HarbourScan maps your SaaS and infrastructure tools to parent jurisdictions — including the cloud layer underneath your applications.</p>
-    <a href="/harbourscan" class="cta-btn">Check your software →</a>
-    <p style="font-size:13px;color:var(--muted);margin-top:20px;">Look up any provider: <a href="/tools" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Search the Sovereignty Index →</a></p>
+    <h2>Research your providers</h2>
+    <p>Use the Index to identify providers to investigate and confirm the deployment with your supplier.</p>
+    <a href="/tools" class="cta-btn">Search the Sovereignty Index →</a>
   </section>
 
   <footer>

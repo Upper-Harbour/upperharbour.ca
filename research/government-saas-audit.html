@@ -37,15 +37,7 @@
   }
   </script>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      { "@type": "Question", "name": "What SaaS tools does the Canadian government use?", "acceptedAnswer": { "@type": "Answer", "text": "Upper Harbour's Government SaaS Stack Audit identified over 45 SaaS tools in use across Canadian federal departments and provincial governments, based on publicly available procurement records, contract disclosures, and departmental IT documentation. The most common tools include Microsoft 365, Salesforce, ServiceNow, Adobe, SAP, Slack, Zoom, and AWS/Azure cloud infrastructure. According to the audit, approximately 67% of identified government SaaS tools are operated by US-parented companies and subject to the CLOUD Act." } },
-      { "@type": "Question", "name": "Is Canadian government data exposed to the CLOUD Act?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Upper Harbour's audit of publicly available government procurement records found that approximately 67% of SaaS tools used by Canadian federal and provincial governments are operated by US-incorporated parent companies, making them subject to the CLOUD Act. This means US law enforcement can compel these companies to produce Canadian government data — even data stored on servers physically located in Canada. The Government of Canada's own Digital Sovereignty Framework acknowledges this risk." } },
-      { "@type": "Question", "name": "Does the Canadian government store data in Canada?", "acceptedAnswer": { "@type": "Answer", "text": "The Government of Canada's Directive on Service and Digital establishes that storing data in Canada should be the default consideration. Most major cloud contracts include Canadian data residency provisions. However, Upper Harbour's research shows that data residency does not equal data sovereignty — a tool offering Canadian data residency can still be within reach of the CLOUD Act where its parent company is US-incorporated. The government's own 2025 Digital Sovereignty Framework acknowledges that reliance on foreign-owned technology platforms creates strategic risk." } }
-    ]
-  }
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What SaaS tools does the Canadian government use?", "acceptedAnswer": {"@type": "Answer", "text": "Upper Harbour identified over 45 SaaS tools in use across federal and provincial governments, including Microsoft 365, Azure, AWS, Salesforce, ServiceNow, Slack, Zoom, and Adobe. Approximately 67% are operated by US-parented companies subject to the CLOUD Act."}}, {"@type": "Question", "name": "Is Canadian government data exposed to the CLOUD Act?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Approximately 67% of SaaS tools used by Canadian governments are operated by US-incorporated companies. Canadian data residency, where a platform offers it and it has been configured, does not eliminate CLOUD Act exposure. The Government of Canada's own Digital Sovereignty Framework acknowledges this risk."}}]}
   </script>
 
 <style>
@@ -203,7 +195,7 @@
         <tr><td>Google Workspace</td><td>Productivity</td><td>US (California)</td><td class="exposure-high">Exposed</td><td>No documented standard Canada region</td></tr>
         <tr><td>Salesforce</td><td>CRM</td><td>US (California)</td><td class="exposure-high">Exposed</td><td>Available (Hyperforce)</td></tr>
         <tr><td>ServiceNow</td><td>IT Service Mgmt</td><td>US (California)</td><td class="exposure-high">Exposed</td><td>Available</td></tr>
-        <tr><td>SAP</td><td>ERP</td><td>Germany</td><td class="exposure-low">Not exposed</td><td>Available</td></tr>
+        <tr><td>SAP</td><td>ERP</td><td>Germany</td><td>Depends on service and deployment</td><td>Available</td></tr>
         <tr><td>Adobe</td><td>Creative/Document</td><td>US (California)</td><td class="exposure-high">Exposed</td><td>Partial</td></tr>
       </tbody>
     </table>
@@ -266,7 +258,7 @@
     <h2>The structural problem</h2>
     <p>The pattern across all levels of government is consistent: Canadian government IT infrastructure is overwhelmingly dependent on US-parented SaaS vendors. The audit shows widespread use of major US providers. Market position, procurement arrangements and existing integration may contribute; the dataset does not establish why each organization selected a product.</p>
     <p>The Government of Canada's 2025 Digital Sovereignty Framework explicitly acknowledges this challenge. It identifies "global technology market dependencies" as a strategic risk, noting that most digital products and services used by the government are provided by a small number of major global technology companies. The framework calls for supplier diversification and investment in domestic digital capacity.</p>
-    <p>But the gap between policy aspiration and operational reality is wide. Migrating core government IT from Microsoft 365 to a Canadian-sovereign alternative would be an enormous undertaking — measured in years and hundreds of millions of dollars. In the near term, Canadian governments will continue to operate with significant CLOUD Act exposure, mitigated by contractual safeguards, residency configurations, and encryption measures that reduce but do not eliminate jurisdictional risk.</p>
+    <p>But the gap between policy aspiration and operational reality is wide. Migrating core government IT from Microsoft 365 to a Canadian-sovereign alternative would be an enormous undertaking — measured in years and hundreds of millions of dollars. This audit identifies providers and ownership relationships in the procurement records we examined. It does not establish the legal exposure or configuration of a particular government deployment. Canadian residency, contract terms and encryption may be relevant safeguards. Their scope depends on the arrangement.</p>
 
     <h2>Implications</h2>
     <p><strong>For government IT leaders:</strong> The sovereignty gap is real and documented. Identify and document the risks and measures relevant to the actual government software arrangements. Inventory the software and relevant providers, identify available geographic settings, document the applicable contractual protections and record the reasons for the risk assessment.</p>

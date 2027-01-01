@@ -120,37 +120,37 @@
 
     <div class="principle-box">
       <div class="label">Core Principle</div>
-      <p>Data residency &ne; data sovereignty. The physical location of the server is irrelevant if the company that operates it can be compelled by a foreign government to hand over data. Data residency is a server configuration. Data sovereignty is a legal and corporate structure question.</p>
+      <p>Upper Harbour’s Index provides an initial classification using documented corporate ownership and selected hosting and jurisdictional indicators. These categories describe the research method; they do not establish that a particular deployment satisfies privacy, security or procurement requirements. An assessment should identify the contracting entity, operators, locations of relevant information, persons who can access it and applicable laws.</p>
     </div>
 
     <p>Organizations increasingly need to document these classifications when responding to procurement reviews, regulatory inquiries, or data governance audits. This methodology exists so that those classifications are defensible, consistent, and citable.</p>
 
     <h2>The four classifications</h2>
-    <p>Every tool in the <a href="/tools">Canadian Technology Sovereignty Index</a> receives one of four classifications based on the jurisdictional exposure of its ultimate parent entity:</p>
+    <p>Every tool in the Canadian Technology Sovereignty Index receives one of four classifications:</p>
 
     <div class="tier-grid">
       <div class="tier-card exposed">
         <div class="tier-name exposed">Exposed</div>
-        <div class="tier-def"><strong>US-parented</strong>, CLOUD Act applies, no meaningful Canadian data residency.</div>
-        <div class="tier-desc">The parent entity is incorporated in the United States and subject to the CLOUD Act. Canadian data processed through this tool is subject to US legal process regardless of where it is stored. No Canadian data residency option exists that would warrant additional compliance nuance.</div>
+        <div class="tier-def">A US-parented provider for which a qualifying Canadian storage option was not identified under the Index’s method.</div>
+        <div class="tier-desc">Review actual services and legal reach.</div>
         <div class="tier-examples">Notion, Zoom, Dropbox, Figma, GitHub</div>
       </div>
       <div class="tier-card review">
         <div class="tier-name review">Review</div>
-        <div class="tier-def">Jurisdictional exposure exists but requires <strong>case-by-case assessment</strong>.</div>
-        <div class="tier-desc">US-parented tools with Canadian data residency available (CLOUD Act still applies but residency creates a compliance consideration), UK or Australian tools subject to equivalent compelled disclosure laws, dual-jurisdiction structures, or non-US tools with data hosted primarily on US infrastructure.</div>
+        <div class="tier-def">One or more documented factors require further investigation, such as regional storage options or multiple relevant jurisdictions.</div>
+        <div class="tier-desc"></div>
         <div class="tier-examples">Microsoft 365, AWS, Salesforce, HubSpot, Canva, Atlassian/Jira</div>
       </div>
       <div class="tier-card non-exposed">
-        <div class="tier-name non-exposed">Non-Exposed</div>
-        <div class="tier-def">Foreign-incorporated, <strong>no known compelled disclosure</strong> mechanism.</div>
-        <div class="tier-desc">The parent entity is incorporated outside the US, UK, and Australia in a jurisdiction without a known compelled disclosure law equivalent to the CLOUD Act. Not CLOUD Act exposed. May still be subject to home jurisdiction data protection laws (e.g., EU GDPR).</div>
+        <div class="tier-name non-exposed">Other jurisdiction</div>
+        <div class="tier-def">Provider classified outside the jurisdictions prioritized by the original screening method.</div>
+        <div class="tier-desc">The category does not establish absence of foreign legal process.</div>
         <div class="tier-examples">SAP (Germany), Xero (New Zealand), Zoho (India), Typeform (Spain)</div>
       </div>
       <div class="tier-card canadian">
         <div class="tier-name canadian">Canadian</div>
-        <div class="tier-def"><strong>Canadian-incorporated</strong>, no foreign compelled disclosure exposure.</div>
-        <div class="tier-desc">The parent entity is incorporated in Canada with no US parent company in the corporate chain. Subject to Canadian privacy law (PIPEDA, Law 25, provincial legislation) and Canadian courts. Strongest jurisdictional alignment for Canadian organizations.</div>
+        <div class="tier-def">Canadian parent identified under the Index’s ownership method.</div>
+        <div class="tier-desc">Confirm actual operations, access and subprocessors.</div>
         <div class="tier-examples">Clio, Shopify, 1Password, Hootsuite, Jane App, Cohere</div>
       </div>
     </div>
@@ -179,18 +179,18 @@
     <p>This distinction matters because jurisdictional exposure under the CLOUD Act and equivalent statutes hinges on legal control over the service provider, not the nationality of its capital sources.</p>
 
     <h2>Compelled disclosure jurisdictions</h2>
-    <p>We currently track three jurisdictions with statutory compelled disclosure powers that can reach data held on behalf of customers regardless of where it is stored:</p>
+    <p>The original Index methodology prioritized the United States, United Kingdom and Australia for further review because of selected legal powers relevant to service providers. The jurisdictions are screening indicators, not an exhaustive list of disclosure or surveillance laws. Assess the statute, relevant entity and activity, and actual scope of legal process.</p>
 
     <table class="juris-table">
       <thead><tr><th>Jurisdiction</th><th>Law</th><th>Effective</th><th>Implication</th></tr></thead>
       <tbody>
-        <tr><td class="country">United States</td><td>CLOUD Act (Clarifying Lawful Overseas Use of Data Act)</td><td>2018</td><td>Applies to all US-incorporated companies. Can compel disclosure regardless of data location.</td></tr>
-        <tr><td class="country">United Kingdom</td><td>Investigatory Powers Act 2016</td><td>2016</td><td>Broad surveillance powers. Technical capability notices can compel assistance from UK-incorporated entities.</td></tr>
-        <tr><td class="country">Australia</td><td>Assistance and Access Act 2018</td><td>2018</td><td>Technical assistance requests and notices can compel cooperation from AU-incorporated entities.</td></tr>
+        <tr><td class="country">United States</td><td>CLOUD Act (Clarifying Lawful Overseas Use of Data Act)</td><td>2018</td><td>Covered communications and remote computing service providers subject to US jurisdiction may have to produce responsive information they possess or control, including information stored outside the US.</td></tr>
+        <tr><td class="country">United Kingdom</td><td>Investigatory Powers Act 2016</td><td>2016</td><td>Review relevant statutory obligations and service-provider role.</td></tr>
+        <tr><td class="country">Australia</td><td>Assistance and Access Act 2018</td><td>2018</td><td>Review relevant statutory obligations and service-provider role.</td></tr>
       </tbody>
     </table>
 
-    <p>We focus specifically on jurisdictions with <strong>extraterritorial compelled disclosure powers</strong> &mdash; laws that can reach data held outside their borders by compelling the corporate entity to produce it. Many countries have domestic surveillance or data access frameworks, but only these three currently have statutory mechanisms that operate extraterritorially against corporate entities. Additional jurisdictions will be added as comparable legislation emerges.</p>
+
 
     <p>This list is reviewed quarterly and updated when new legislation is enacted. Five Eyes intelligence-sharing agreements create indirect exposure for New Zealand and Canadian entities, but we do not classify these as direct statutory compulsion equivalent to the CLOUD Act.</p>
 
@@ -214,7 +214,7 @@
     <h3>Step 6: Assign a Compelled Disclosure Exposure Score</h3>
     <p>Each tool receives a <strong>Compelled Disclosure Exposure (CDE) Score</strong> from 0 to 10, derived from nine factors. Each factor is scored 0 (lowest risk), 1 (medium risk), or 2 (highest risk). The nine raw scores are summed (maximum 18) and scaled to a 10-point scale. A higher score indicates greater jurisdictional risk for Canadian organizations.</p>
 
-    <p>The tier and the score answer different questions. The tier answers &ldquo;whose law governs the vendor corporation&rdquo;; the CDE Score answers &ldquo;where can the data actually be compelled from.&rdquo; Factors 7 to 9 (Hyperscaler Dependency, US Operational Footprint, Documented Challenge Posture) have been researched for every Canadian-tier entry; scoring of the Exposed, Review and Non-Exposed tiers on those three factors is scheduled for a later pass.</p>
+    <p>The tier and the score answer different questions. The tier answers “which parent jurisdiction and other screening indicators are documented for the provider”; the CDE Score answers &ldquo;where can the data actually be compelled from.&rdquo; Factors 7 to 9 (Hyperscaler Dependency, US Operational Footprint, Documented Challenge Posture) have been researched for every Canadian-tier entry; scoring of the Exposed, Review and Non-Exposed tiers on those three factors is scheduled for a later pass.</p>
 
     <div id="scoring-rubric"></div>
 
@@ -266,18 +266,18 @@
     <p><strong>A note on adjustments:</strong> The formula produces a raw score, but the final published CDE Score may be adjusted up or down by up to 1.5 points based on category-specific context. Factors that can trigger adjustment include: the availability of Canadian-owned alternatives in the same category, the sensitivity of data typically processed by tools in that category (e.g., legal or health data), the quality and transparency of the vendor&rsquo;s compliance documentation, and recent changes in the vendor&rsquo;s ownership or infrastructure. All adjustments are documented in the tool&rsquo;s individual analysis page.</p>
 
     <h2>What a Canadian classification does &mdash; and does not &mdash; guarantee</h2>
-    <p>The tier badge answers a single question: <strong>whose law governs the corporate entity that controls the service?</strong> The badge describes the provider’s documented jurisdictional profile. It does not assess the complete data-processing arrangement. Two distinct exposure surfaces live outside it.</p>
+    <p>The tier badge answers a single question: which parent jurisdiction and other screening indicators are documented for the provider?</strong> The badge describes the provider’s documented jurisdictional profile. It does not assess the complete data-processing arrangement. Two distinct exposure surfaces live outside it.</p>
     <div class="principle-box">
       <div class="label">What Canadian guarantees</div>
       <p>The vendor&rsquo;s ultimate parent entity is incorporated in Canada, no US parent sits in the corporate chain, and the vendor&rsquo;s decisions &mdash; including how to respond to foreign disclosure requests &mdash; are made by an entity that is itself subject to Canadian law (PIPEDA, provincial privacy statutes, Canadian courts). Foreign compelled-disclosure statutes do not reach the vendor corporation directly.</p>
     </div>
     <div class="principle-box" style="border-left-color:var(--gold)">
       <div class="label" style="color:var(--gold)">What Canadian does not guarantee</div>
-      <p><strong>Hyperscaler independence.</strong> A Canadian-parented vendor may still run on Microsoft Azure, Amazon Web Services, or Google Cloud. Those providers are US-incorporated and can be compelled under the CLOUD Act to produce data they host &mdash; regardless of whether the data sits in a Canadian region. The hosting provider and any other entities that handle the information must be assessed separately. A green Canadian badge does not automatically mean the hosting stack is Canadian.</p>
+      <p><strong>Hyperscaler independence.</strong> A Canadian-parented vendor may still run on Microsoft Azure, Amazon Web Services, or Google Cloud. Those providers are US-incorporated. A covered service provider subject to US jurisdiction may be required by applicable US legal process to produce information within its possession, custody or control, including when it is stored abroad. The hosting provider and any other entities that handle the information must be assessed separately. A green Canadian badge does not automatically mean the hosting stack is Canadian.</p>
       <p><strong>US operational footprint.</strong> A Canadian-parented vendor may operate US subsidiaries, employ US-based engineers or support staff with database access, or contract with US-domiciled entities for certain customer segments. Each creates a reachable entity or person independent of the parent.</p>
       <p><strong>Sub-processor exposure.</strong> Most SaaS tools depend on sub-processors (Twilio, SendGrid, Stripe, Segment, etc.) that are themselves US-incorporated. Data flowing through those sub-processors is compellable at the sub-processor, not at the vendor.</p>
     </div>
-    <p>The CDE Score attempts to capture these secondary exposure vectors on a per-tool basis, but the score and the tier answer different questions. <strong>Treat the tier as &ldquo;whose law governs the vendor.&rdquo; Treat the CDE Score and the per-tool note as the honest picture of where customer data can actually be compelled from.</strong></p>
+    <p>The CDE Score attempts to capture these secondary exposure vectors on a per-tool basis, but the score and the tier answer different questions. <strong>Treat the tier as a record of the documented parent jurisdiction and other screening indicators. Treat the CDE Score and the per-tool note as the honest picture of where customer data can actually be compelled from.</strong></p>
     <p>Where hosting or operational footprint is known from a vendor&rsquo;s trust center, DPA, or security documentation, it is documented in the per-tool note. Where it is not publicly documented, the note says so. For a transfer assessment, consult the documented per-tool findings and the actual deployment. The tier badge alone is insufficient.</p>
 
     <h2>Edge cases and precedents</h2>

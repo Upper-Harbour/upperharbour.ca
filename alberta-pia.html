@@ -26,60 +26,7 @@
 
 <!-- FAQPage Schema -->
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What is an Alberta PIA?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "A Privacy Impact Assessment (PIA) is a mandatory document required under Alberta's Personal Information Protection Act (PIPA) and the Public Sector Privacy Act (POPA). Public bodies must submit PIAs to the Office of the Information and Privacy Commissioner (OIPC) before collecting, using, or disclosing personal information through new technology systems, including SaaS tools."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Who is required to complete a PIA under POPA?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "All Alberta public bodies — including government ministries, municipalities, school boards, post-secondary institutions, health authorities, and agencies — must complete and submit a PIA to the OIPC when implementing new systems that collect, use, or disclose personal information. This includes adopting new SaaS tools like Slack, Microsoft 365, Zoom, or Salesforce."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What sections does the OIPC PIA template include?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The OIPC mandatory PIA template includes Sections A through H. Sections A-E cover organizational details specific to your public body. Section F covers Protection of Information (security classification). Section G covers Service Providers (jurisdictional analysis, CLOUD Act status, custody and control). Section H2 covers Cloud Computing Risks. Upper Harbour's tool auto-generates research-ready answers for Sections F, G, and H2."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How long does it take to complete a PIA?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Completing the jurisdictional research for Sections F, G, and H2 typically takes 20-40 hours of manual research per SaaS tool — identifying parent companies, mapping corporate jurisdiction, assessing CLOUD Act exposure, and evaluating data residency options. Upper Harbour's PIA Research Tool generates these answers instantly from a 790-tool database, reducing weeks of research to minutes."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Does this tool complete the entire PIA template?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. This tool generates pre-written answers for Sections F (Protection of Information), G (Service Providers), and H2 (Cloud Computing Risks) — the sections that require jurisdictional and technical research about your SaaS vendors. Sections A-E and H1 require information specific to your organization (purpose, authority, data flows) that only your team can provide."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How much does a privacy consultant charge for PIA work?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Privacy consultants typically charge $5,000-$15,000+ per PIA engagement, depending on the number of systems being assessed. Upper Harbour's PIA Research Package provides jurisdictional research for all your SaaS tools at $199 — a fraction of the cost of consultant-led research for Sections F, G, and H2."
-      }
-    }
-  ]
-}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is an Alberta PIA?", "acceptedAnswer": {"@type": "Answer", "text": "Section 26 of POPA requires public bodies to prepare a PIA in prescribed circumstances and submit it to the Commissioner where the regulation requires submission. Consult the OIPC’s free assessment tool and template. Public bodies must submit PIAs to the OIPC before collecting, using, or disclosing personal information through new technology systems — including SaaS tools like Slack, Microsoft 365, Zoom, or Salesforce."}}, {"@type": "Question", "name": "Who is required to complete a PIA under POPA?", "acceptedAnswer": {"@type": "Answer", "text": "All Alberta public bodies: government ministries, municipalities, school boards, post-secondary institutions, health authorities, police services, and agencies. If your organization is subject to POPA and uses SaaS tools that process personal information, you need a PIA."}}, {"@type": "Question", "name": "What sections does the OIPC PIA template include?", "acceptedAnswer": {"@type": "Answer", "text": "The template has Sections A through H. Sections A–E cover your organization's details (purpose, authority, data flows). Section F covers security classification. Section G covers service providers and jurisdictional analysis. Section H2 covers cloud computing risks. Our tool auto-generates Sections F, G, and H2 — the research-intensive sections that require jurisdictional knowledge about your SaaS vendors. View the official OIPC template →"}}, {"@type": "Question", "name": "How long does it take to complete a PIA?", "acceptedAnswer": {"@type": "Answer", "text": "The jurisdictional research for Sections F, G, and H2 typically takes 20–40 hours per SaaS tool — identifying parent companies, mapping corporate jurisdiction, assessing CLOUD Act exposure, evaluating data residency. Our tool generates these answers instantly from a 790-tool database, reducing weeks of research to minutes."}}, {"@type": "Question", "name": "Does this tool complete the entire PIA template?", "acceptedAnswer": {"@type": "Answer", "text": "No. We generate Sections F, G, and H2 — the sections that require jurisdictional and technical research about your SaaS vendors. Sections A–E and H1 require organization-specific information that only your team can provide. If you need help with those sections, contact us about our consulting services."}}]}
 </script>
 
 <!-- SoftwareApplication Schema -->
@@ -387,7 +334,7 @@ html{scroll-padding-top:100px}
         </div>
         <div class="example-field">
           <div class="example-field-label">Q42–43: CLOUD Act Status</div>
-          <div class="example-field-value">Yes. Salesforce Inc. is incorporated in the United States and is subject to the US CLOUD Act. US authorities can compel Salesforce Inc. to produce data regardless of where it is stored…</div>
+          <div class="example-field-value">A covered service provider subject to US jurisdiction may be required by applicable US legal process to produce records in its possession, custody or control, even when stored abroad.</div>
         </div>
         <div class="example-field">
           <div class="example-field-label">Q45: Custody & Control</div>
@@ -537,7 +484,7 @@ html{scroll-padding-top:100px}
 
   <div class="faq-item">
     <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">What is an Alberta PIA?</div>
-    <div class="faq-a">A Privacy Impact Assessment is a mandatory document required under Alberta's POPA. Public bodies must submit PIAs to the OIPC before collecting, using, or disclosing personal information through new technology systems &mdash; including SaaS tools like Slack, Microsoft 365, Zoom, or Salesforce.</div>
+    <div class="faq-a">Section 26 of POPA requires public bodies to prepare a PIA in prescribed circumstances and submit it to the Commissioner where the regulation requires submission. Consult the OIPC’s free assessment tool and template. Public bodies must submit PIAs to the OIPC before collecting, using, or disclosing personal information through new technology systems &mdash; including SaaS tools like Slack, Microsoft 365, Zoom, or Salesforce.</div>
   </div>
 
   <div class="faq-item">
