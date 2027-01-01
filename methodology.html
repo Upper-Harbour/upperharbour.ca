@@ -214,7 +214,7 @@
     <h3>Step 6: Assign a Compelled Disclosure Exposure Score</h3>
     <p>Each tool receives a <strong>Compelled Disclosure Exposure (CDE) Score</strong> from 0 to 10, derived from nine factors. Each factor is scored 0 (lowest risk), 1 (medium risk), or 2 (highest risk). The nine raw scores are summed (maximum 18) and scaled to a 10-point scale. A higher score indicates greater jurisdictional risk for Canadian organizations.</p>
 
-    <p>The tier and the score answer different questions. The tier answers “which parent jurisdiction and other screening indicators are documented for the provider”; the CDE Score answers &ldquo;where can the data actually be compelled from.&rdquo; Factors 7 to 9 (Hyperscaler Dependency, US Operational Footprint, Documented Challenge Posture) have been researched for every Canadian-tier entry; scoring of the Exposed, Review and Non-Exposed tiers on those three factors is scheduled for a later pass.</p>
+    <p>The tier describes the documented parent jurisdiction and other screening indicators. The CDE Score combines the factors below to help prioritize further investigation; it cannot establish where data can legally be compelled from. Factors 7 to 9 (Hyperscaler Dependency, US Operational Footprint, Documented Challenge Posture) have been researched for every Canadian-tier entry; scoring of the Exposed, Review and Non-Exposed tiers on those three factors is scheduled for a later pass.</p>
 
     <div id="scoring-rubric"></div>
 
@@ -222,7 +222,7 @@
       <thead><tr><th>Factor</th><th style="color:#3DB5A3">0 &mdash; Low Risk</th><th style="color:#C8A24B">1 &mdash; Medium Risk</th><th style="color:#E4685A">2 &mdash; High Risk</th></tr></thead>
       <tbody>
         <tr><td class="country">Vendor Jurisdiction</td><td>Canadian-incorporated</td><td>Non-US, non-Five Eyes</td><td>US / UK / AU incorporated</td></tr>
-        <tr><td class="country">CLOUD Act direct exposure</td><td>Not exposed</td><td>Indirect (US subsidiary in chain)</td><td>Directly exposed</td></tr>
+        <tr><td class="country">CLOUD Act screening factor</td><td>Lower indicator under rubric</td><td>US subsidiary in chain</td><td>Higher indicator under rubric</td></tr>
         <tr><td class="country">Data Residency</td><td>Canadian default or only option</td><td>Canadian available (opt-in)</td><td>No Canadian option, or residency claim unverified</td></tr>
         <tr><td class="country">Encryption</td><td>Customer-managed keys on standard plans; provider cannot decrypt content</td><td>Customer-managed keys on premium tiers only, or documented HSM separation</td><td>Vendor-managed keys only</td></tr>
         <tr><td class="country">Ownership Chain</td><td>Canadian-owned, no foreign PE</td><td>Non-US-owned (EU PE, minority US VC)</td><td>US-owned, US PE majority, or US strategic acquirer</td></tr>
@@ -265,19 +265,19 @@
 
     <p><strong>A note on adjustments:</strong> The formula produces a raw score, but the final published CDE Score may be adjusted up or down by up to 1.5 points based on category-specific context. Factors that can trigger adjustment include: the availability of Canadian-owned alternatives in the same category, the sensitivity of data typically processed by tools in that category (e.g., legal or health data), the quality and transparency of the vendor&rsquo;s compliance documentation, and recent changes in the vendor&rsquo;s ownership or infrastructure. All adjustments are documented in the tool&rsquo;s individual analysis page.</p>
 
-    <h2>What a Canadian classification does &mdash; and does not &mdash; guarantee</h2>
-    <p>The tier badge answers a single question: which parent jurisdiction and other screening indicators are documented for the provider?</strong> The badge describes the provider’s documented jurisdictional profile. It does not assess the complete data-processing arrangement. Two distinct exposure surfaces live outside it.</p>
+    <h2>What a Canadian classification means</h2>
+    <p>The classification describes the documented parent jurisdiction and other screening indicators. It does not assess the complete data-processing arrangement.</p>
     <div class="principle-box">
-      <div class="label">What Canadian guarantees</div>
-      <p>The vendor&rsquo;s ultimate parent entity is incorporated in Canada, no US parent sits in the corporate chain, and the vendor&rsquo;s decisions &mdash; including how to respond to foreign disclosure requests &mdash; are made by an entity that is itself subject to Canadian law (PIPEDA, provincial privacy statutes, Canadian courts). Foreign compelled-disclosure statutes do not reach the vendor corporation directly.</p>
+      <div class="label">Canadian classification</div>
+      <p>The Index identifies a Canadian parent under its ownership methodology. The contracting entity, service operators, control of customer records and relevant legal obligations must still be established for each deployment.</p>
     </div>
     <div class="principle-box" style="border-left-color:var(--gold)">
-      <div class="label" style="color:var(--gold)">What Canadian does not guarantee</div>
+      <div class="label" style="color:var(--gold)">Other factors to consider</div>
       <p><strong>Hyperscaler independence.</strong> A Canadian-parented vendor may still run on Microsoft Azure, Amazon Web Services, or Google Cloud. Those providers are US-incorporated. A covered service provider subject to US jurisdiction may be required by applicable US legal process to produce information within its possession, custody or control, including when it is stored abroad. The hosting provider and any other entities that handle the information must be assessed separately. A green Canadian badge does not automatically mean the hosting stack is Canadian.</p>
-      <p><strong>US operational footprint.</strong> A Canadian-parented vendor may operate US subsidiaries, employ US-based engineers or support staff with database access, or contract with US-domiciled entities for certain customer segments. Each creates a reachable entity or person independent of the parent.</p>
-      <p><strong>Sub-processor exposure.</strong> Most SaaS tools depend on sub-processors (Twilio, SendGrid, Stripe, Segment, etc.) that are themselves US-incorporated. Data flowing through those sub-processors is compellable at the sub-processor, not at the vendor.</p>
+      <p><strong>US operational footprint.</strong> A Canadian-parented vendor may operate US subsidiaries, employ US-based engineers or support staff with database access, or contract with US-domiciled entities for certain customer segments. Consider the role of each entity or person and which information it can access or control.</p>
+      <p><strong>Sub-processor exposure.</strong> Most SaaS tools depend on sub-processors (Twilio, SendGrid, Stripe, Segment, etc.) that are themselves US-incorporated. A legal demand may involve a subprocessor if the relevant law applies and the information falls within its possession, custody or control.</p>
     </div>
-    <p>The CDE Score attempts to capture these secondary exposure vectors on a per-tool basis, but the score and the tier answer different questions. <strong>Treat the tier as a record of the documented parent jurisdiction and other screening indicators. Treat the CDE Score and the per-tool note as the honest picture of where customer data can actually be compelled from.</strong></p>
+    <p>The CDE Score attempts to capture these secondary exposure vectors on a per-tool basis, but the score and the tier answer different questions. <strong>Treat the tier as a record of the documented parent jurisdiction and other screening indicators. Use the score and per-tool note to identify issues to investigate in the actual deployment.</strong></p>
     <p>Where hosting or operational footprint is known from a vendor&rsquo;s trust center, DPA, or security documentation, it is documented in the per-tool note. Where it is not publicly documented, the note says so. For a transfer assessment, consult the documented per-tool findings and the actual deployment. The tier badge alone is insufficient.</p>
 
     <h2>Edge cases and precedents</h2>
