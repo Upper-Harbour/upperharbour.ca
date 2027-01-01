@@ -45,7 +45,7 @@
     "mainEntity": [
       { "@type": "Question", "name": "What is a Transfer Impact Assessment under Law 25?", "acceptedAnswer": { "@type": "Answer", "text": "A Transfer Impact Assessment (TIA) is a documented evaluation required under Quebec's Law 25 before personal information can be communicated outside Quebec. It must evaluate the sensitivity of the information, the legal framework of the receiving jurisdiction, and the safeguards in place. Upper Harbour's Model TIA Template is the first publicly available structured framework for completing this assessment for SaaS tools." } },
       { "@type": "Question", "name": "Has the CAI published a TIA template?", "acceptedAnswer": { "@type": "Answer", "text": "No. As of February 2026, the Commission d'accès à l'information du Québec (CAI) has not published a standard Transfer Impact Assessment template. Upper Harbour's Model TIA Template was created to fill this gap, providing organizations with a structured framework based on Law 25's statutory requirements and the CAI's published guidance." } },
-      { "@type": "Question", "name": "When is a TIA required under Law 25?", "acceptedAnswer": { "@type": "Answer", "text": "A TIA is required under Law 25 before personal information is communicated outside Quebec. This is triggered every time personal information is processed by a vendor whose servers, parent company, or sub-processors are outside Quebec. For SaaS tools, this means a TIA is required for every US-parented tool that processes personal information of Quebec residents. This requirement has been in effect since September 22, 2023." } },
+      { "@type": "Question", "name": "When is a TIA required under Law 25?", "acceptedAnswer": { "@type": "Answer", "text": "Section 17 of Quebec’s private-sector privacy statute requires a privacy impact assessment before an enterprise subject to the Act communicates personal information outside Quebec or entrusts specified handling of that information to a person or body outside Quebec, subject to the statutory exception. Whether it is required in a software deployment depends on the actual information and handling arrangements, not the provider’s ownership alone. This requirement has been in effect since September 22, 2023." } },
       { "@type": "Question", "name": "How do you complete a TIA for a SaaS tool?", "acceptedAnswer": { "@type": "Answer", "text": "Upper Harbour's Model TIA Template provides a seven-section framework: (1) identify the transfer scope and data types, (2) map the vendor's jurisdictional chain including parent company and sub-processors, (3) assess the receiving jurisdiction's legal framework including CLOUD Act exposure, (4) evaluate contractual safeguards including DPAs and encryption, (5) assess supplementary technical measures, (6) determine residual risk level, and (7) document your transfer determination with rationale. HarbourScan automates sections 1-3 for your entire SaaS stack." } }
     ]
   }
@@ -165,7 +165,7 @@
 
     <h2>Why this template exists</h2>
     <p>Law 25 requires a Privacy Impact Assessment (commonly called a Transfer Impact Assessment or TIA) before personal information is communicated outside Quebec. This requirement has been in effect since September 22, 2023. The statute specifies what the assessment must evaluate, but provides no standard format or template for documenting the assessment.</p>
-    <p>The result: most organizations subject to Law 25 have no clear starting point for their TIA documentation. Many have not completed a single assessment, despite using dozens of cross-border SaaS tools. According to Upper Harbour's Canadian Technology Sovereignty Index, a typical organization using 15–20 SaaS tools will need 10–16 TIAs — each covering a different vendor's jurisdictional chain.</p>
+    <p>The result: most organizations subject to Law 25 have no clear starting point for their TIA documentation. Many have not completed a single assessment, despite using dozens of cross-border SaaS tools. </p>
     <p>This template provides a structured, seven-section framework based on Law 25's statutory requirements, the CAI's published guidance, and Upper Harbour's research into SaaS jurisdictional exposure. It is designed to be completed once per vendor and updated annually or when material changes occur.</p>
 
     <div class="callout">
@@ -434,11 +434,11 @@
     </div>
     <div class="faq-item">
       <div class="faq-q">When is a TIA required under Law 25?</div>
-      <div class="faq-a">A TIA is required before personal information is communicated outside Quebec. This is triggered every time personal information is processed by a vendor whose servers, parent company, or sub-processors are outside Quebec. The requirement has been in effect since September 22, 2023.</div>
+      <div class="faq-a">Section 17 of Quebec’s private-sector privacy statute requires a privacy impact assessment before an enterprise subject to the Act communicates personal information outside Quebec or entrusts specified handling of that information to a person or body outside Quebec, subject to the statutory exception. Whether it is required in a software deployment depends on the actual information and handling arrangements, not the provider’s ownership alone. The requirement has been in effect since September 22, 2023.</div>
     </div>
     <div class="faq-item">
       <div class="faq-q">Do I need a separate TIA for each SaaS tool?</div>
-      <div class="faq-a">Yes. Each vendor represents a separate data transfer with its own jurisdictional chain, safeguards, and risk profile. A typical organization will need 10–16 TIAs based on Upper Harbour's research showing that 60–80% of a typical SaaS stack is cross-border.</div>
+      <div class="faq-a">Assess the communication or entrusted handling and cover the information and the arrangements involved. The statute does not prescribe a fixed number of assessments based on the number of software products.</div>
     </div>
   </section>
 
