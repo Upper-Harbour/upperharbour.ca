@@ -629,7 +629,7 @@ function renderBreakdown(v) {
   riskEl.textContent = riskLabel(v);
   $('rv-parent').textContent = v.parent || '—';
   $('rv-parent-extra').innerHTML = v.parent && v.parent !== 'Unknown / not yet indexed'
-    ? `<span class="flag ${v.cloudAct === false ? 'ok' : ''}"><span class="dot"></span>${v.cloudAct === false ? 'No US legal exposure' : v.cloudAct ? 'CLOUD Act exposed' : 'Exposure under review'}</span>HQ: ${escapeHtml(v.hq || '—')}`
+    ? `<span class="flag ${v.cloudAct === false ? 'ok' : ''}"><span class="dot"></span>${v.cloudAct === false ? 'Depends on service and deployment' : v.cloudAct ? 'CLOUD Act exposed' : 'Not recorded'}</span>HQ: ${escapeHtml(v.hq || '—')}`
     : 'Not in the public Sovereignty Index yet. Upper Harbour will classify this vendor as part of your customer onboarding.';
   $('rv-residency').textContent = v.dataResidency || '—';
   $('rv-residency-extra').innerHTML = v.inIndex
