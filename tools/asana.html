@@ -342,7 +342,7 @@
       <div class="expand-content">
         <h3>CLOUD Act exposure</h3>
         <p>The <a href="/resources/cloud-act-canadian-data" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Clarifying Lawful Overseas Use of Data Act</a> (2018) requires US companies to produce data in response to valid US legal process, regardless of where that data is physically stored. Asana Inc., as a Delaware-incorporated company, is fully within scope. With default vendor-managed encryption, Asana can produce all data in readable form.</p>
-        <p>For Enterprise+ customers with EKM enabled, Asana would need to use the customer's encryption keys to decrypt data. However, under a valid court order, Asana can require the customer to maintain key access — EKM provides operational control and audit visibility, not legal immunity.</p>
+        <p>For Enterprise+ customers with EKM enabled, Asana would need to use the customer's encryption keys to decrypt data. A customer-managed key arrangement can affect the information the provider can decrypt and the controls visible to the customer. Verify the product’s actual access and key-management capabilities before making a legal claim.</p>
 
         <!-- Jurisdiction flow -->
         <div class="jurisdiction-flow">
@@ -408,7 +408,7 @@
         <span class="expand-arrow">▾</span>
       </div>
       <div class="expand-content">
-        <p>For organizations evaluating project management tools through a sovereignty lens, the landscape varies significantly. Here's how the major options compare:</p>
+        <p>Project management platforms offer different geographic and data-handling arrangements. Here's how the major options compare:</p>
 
         <div class="compare-wrap"><table class="compare-table">
           <thead><tr><th>Tool</th><th>Ownership</th><th>CLOUD Act</th><th>CDN Residency</th><th>Customer Keys</th></tr></thead>
@@ -422,7 +422,7 @@
         </table></div>
         <p style="font-size:13px;color:var(--muted);">Based on <a href="/tools" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Upper Harbour Sovereignty Index</a> data. March 2026.</p>
 
-        <p><strong>Key finding:</strong> Among major project management platforms, <a href="/tools/jira" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Jira</a> offers the strongest Canadian sovereignty controls (Canadian data residency + CMK encryption available on all paid plans). <a href="/tools/monday" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Monday.com</a> has the best jurisdictional positioning (Israeli-incorporated, not directly CLOUD Act exposed). Asana falls behind both on sovereignty — no Canadian data residency, EKM locked to Enterprise+.</p>
+        <p><strong>Key finding:</strong> Among major project management platforms, <a href="/tools/jira" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Jira</a> offers the strongest Canadian sovereignty controls (Canadian data residency + CMK encryption available on all paid plans). <a href="/tools/monday" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Monday.com’s documented corporate structure is one factor in evaluating its deployment, alongside hosting and subprocessors. Asana falls behind both on sovereignty — no Canadian data residency, EKM locked to Enterprise+.</p>
       </div>
     </div>
 
@@ -485,7 +485,7 @@
           <li><strong>Evaluate migration to Jira or Monday.com:</strong> For organizations where sovereignty is a hard requirement, <a href="/tools/jira" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Jira offers Canadian data residency</a> on all paid plans with CMK encryption as an add-on. <a href="/tools/monday" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Monday.com</a> is Israeli-incorporated (not directly CLOUD Act exposed). Both represent meaningfully better sovereignty positions than Asana.</li>
           <li><strong>Document the gap:</strong> If you continue using Asana, your TIA or PIA must document: no Canadian data residency available, US-incorporated parent company, CLOUD Act exposed, EKM available only on Enterprise+, and your organization's determination that the exposure is acceptable given your specific use case and data sensitivity.</li>
         </ul>
-        <p><strong>Bottom line:</strong> Asana is a high-quality project management tool with a weak sovereignty posture. If sovereignty compliance is a requirement — not just a preference — Asana's lack of Canadian data residency and Enterprise+-only EKM make it difficult to justify for workloads involving Canadian personal information. Consider Jira (Canadian residency) or Monday.com (non-US incorporation) as alternatives with meaningfully better positioning.</p>
+        <p><strong>Bottom line:</strong> Asana is a high-quality project management tool with a weak sovereignty posture. If a proposed deployment must satisfy a Canadian residency requirement or specific key-management condition, check whether the available Asana plan and configuration meet it. Consider Jira (Canadian residency) or Monday.com (non-US incorporation) as alternatives with meaningfully better positioning.</p>
       </div>
     </div>
 
@@ -511,7 +511,7 @@
       <div class="expand-content">
         <div class="faq-item-inline"><h3>Does Asana offer Canadian data residency?</h3><p>No. Asana offers data residency in the EU, Australia, Japan, UAE, and US — but not Canada. Data residency is also limited to Enterprise+ plans (custom pricing, highest tier). Organizations on Starter, Advanced, or standard Enterprise plans have no control over data location — it defaults to the US.</p></div>
         <div class="faq-item-inline"><h3>Is Asana CLOUD Act exposed for Canadian organizations?</h3><p>Yes. Asana Inc. is incorporated in Delaware (since 2008) and is subject to the CLOUD Act. A lawful US order can require Asana to produce data in its possession, custody or control. Even with EKM enabled, the CLOUD Act applies based on corporate jurisdiction.</p></div>
-        <div class="faq-item-inline"><h3>What is Asana's Enterprise Key Management (EKM)?</h3><p>EKM allows Enterprise+ customers to use their own encryption keys (via AWS KMS) on Asana data. This provides audit visibility and the ability to revoke Asana's key access. It does not prevent CLOUD Act legal compulsion — it gives you control and visibility, not legal immunity.</p></div>
+        <div class="faq-item-inline"><h3>What is Asana's Enterprise Key Management (EKM)?</h3><p>EKM allows Enterprise+ customers to use their own encryption keys (via AWS KMS) on Asana data. This provides audit visibility and the ability to revoke Asana's key access. EKM provides customer key-management controls and audit information. It does not establish an exemption from applicable legal process.</p></div>
         <div class="faq-item-inline"><h3>Do I need a TIA for Asana under Law 25?</h3><p>For an enterprise subject to Quebec’s private-sector privacy law, section 17 may require an assessment before personal information is communicated or its handling is entrusted outside Quebec. Confirm the applicable storage, processing and access arrangements for this deployment. The TIA should note whether EKM is enabled as a partial mitigation.</p></div>
         <div class="faq-item-inline"><h3>How does Asana compare to Jira and Monday.com for sovereignty?</h3><p>Asana has the weakest sovereignty positioning of the three. Jira (Atlassian) offers Canadian data residency and CMK encryption on all paid plans. Monday.com is Israeli-incorporated and not directly CLOUD Act exposed. Asana offers no Canadian data residency and limits EKM to its highest pricing tier.</p></div>
         <div class="faq-item-inline"><h3>Does Asana's EU data residency help Canadian organizations?</h3><p>Minimally. EU data residency moves your data out of the US, but it doesn't move it to Canada — and Asana Inc. remains a US company subject to the CLOUD Act regardless. EU residency helps with GDPR compliance but does not address Canadian sovereignty requirements under PIPEDA, Law 25, or POPA.</p></div>
