@@ -309,7 +309,7 @@
     </div>
 
         <!-- Verdict text -->
-    <p class="verdict-reveal" style="font-size:17px;line-height:1.65;margin-top:20px;margin-bottom:0;color:var(--slate);opacity:0;transform:translateY(8px);transition:opacity 0.6s ease,transform 0.6s ease;"><span style="color:#C8A24B;font-weight:700;font-size:19px;">⚠ Medium-High Risk</span> — GitHub is owned by Microsoft Corporation and subject to the CLOUD Act. Source code — your organization's most valuable intellectual property — is stored under US jurisdiction. Data residency is available on Enterprise Cloud only, with no Canadian option.</p>
+    <p class="verdict-reveal" style="font-size:17px;line-height:1.65;margin-top:20px;margin-bottom:0;color:var(--slate);opacity:0;transform:translateY(8px);transition:opacity 0.6s ease,transform 0.6s ease;"><span style="color:#C8A24B;font-weight:700;font-size:19px;">⚠ Medium-High Risk</span> — GitHub Enterprise Cloud with data residency is a separate regional deployment option. GitHub documents the storage region and also categories of data that may be stored or transferred outside it. Review the specific enterprise configuration and enabled features, including Copilot, rather than generalize across GitHub.com, Enterprise Cloud with data residency and self-hosted Enterprise Server.</p>
   </header>
 
   <article class="article-body">
@@ -326,7 +326,7 @@
 
 
     <h2 class="reveal">Is GitHub CLOUD Act exposed for Canadian organizations?</h2>
-    <p>Yes. GitHub was acquired by Microsoft Corporation in October 2018 for $7.5 billion. Microsoft is incorporated in Washington State and is one of the world's largest US technology companies. GitHub is subject to the CLOUD Act — a lawful US order can require Microsoft to produce data in its possession, custody or control stored in GitHub regardless of where it is hosted.</p>
+    <p>Yes. GitHub was acquired by Microsoft Corporation in October 2018 for $7.5 billion. Microsoft is incorporated in Washington State and is one of the world's largest US technology companies. GitHub is subject to the CLOUD Act — a lawful US order can require the relevant provider to produce data in its possession, custody or control regardless of where it is hosted.</p>
     <p>What makes GitHub unique in sovereignty analysis is <strong>what it stores: source code</strong>. Your organization's codebase is its core intellectual property — proprietary algorithms, business logic, infrastructure configurations, API keys (if accidentally committed), and the full history of how your products were built. This isn't personal information in the PIPEDA sense; it's <strong>trade secrets and competitive intelligence</strong>. The sovereignty concern here is less about privacy compliance and more about protecting your organization's most valuable digital assets from foreign government access.</p>
     <p>GitHub now offers data residency through <strong>Enterprise Cloud with data residency</strong> — available in the EU, Australia, US, and Japan. <strong>Canada is not among the available regions.</strong> Data residency requires the Enterprise Cloud plan on a dedicated GHE.com subdomain, separate from the standard github.com experience. Free, Team, and standard Enterprise plans have no data residency controls — all data defaults to the US.</p>
     <p>There's an additional complexity: <strong>GitHub Copilot</strong>. GitHub explicitly warns that certain Copilot data may not be stored in-region even with data residency enabled. AI-powered code suggestions process your code through Microsoft's AI models, creating a data processing pathway that operates independently of your repository data residency settings.</p>
@@ -340,7 +340,7 @@
       </div>
       <div class="expand-content">
         <h3>CLOUD Act exposure</h3>
-        <p>Microsoft Corporation is subject to the <a href="/resources/cloud-act-canadian-data" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">CLOUD Act</a>. As GitHub's parent company, Microsoft can be compelled to produce any data stored in GitHub — including source code, issues, pull requests, actions logs, packages, and organizational metadata — in response to valid US legal process. Since Microsoft manages all encryption keys for GitHub's cloud service, data can be produced in readable form.</p>
+        <p>Microsoft Corporation is subject to the <a href="/resources/cloud-act-canadian-data" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">CLOUD Act</a>. Applicable US legal process can reach information the relevant covered provider subject to US jurisdiction possesses, has custody of or controls, irrespective of location. The information that could be produced depends on the specific data, access and encryption architecture. Since Microsoft manages all encryption keys for GitHub's cloud service, data can be produced in readable form.</p>
 
         <!-- Jurisdiction flow -->
         <div class="jurisdiction-flow">
@@ -360,7 +360,7 @@
           </div>
           <div class="jf-node jf-danger">
             <div class="jf-label">US Legal Process</div>
-            <div class="jf-sub">CLOUD Act · Subpoena<br><strong style="color:#E4685A;">Access to source code</strong></div>
+            <div class="jf-sub">US legal process; information in the provider’s possession, custody or control</div>
           </div>
         </div>
 
@@ -489,7 +489,7 @@
         <span class="expand-arrow">▾</span>
       </div>
       <div class="expand-content">
-        <div class="faq-item-inline"><h3>Is GitHub subject to the US CLOUD Act?</h3><p>Yes. GitHub is owned by Microsoft Corporation, a US company. GitHub data the provider possesses, has custody of or controls — source code, issues, pull requests, Actions logs, organizational data — can be reached by a lawful US order under the CLOUD Act. A lawful US order can require Microsoft to produce data in its possession, custody or control regardless of where it is stored.</p></div>
+        <div class="faq-item-inline"><h3>Is GitHub subject to the US CLOUD Act?</h3><p>Yes. GitHub is owned by Microsoft Corporation, a US company. GitHub data the provider possesses, has custody of or controls — source code, issues, pull requests, Actions logs, organizational data — can be reached by a lawful US order under the CLOUD Act. A lawful US order can require the relevant provider to produce data in its possession, custody or control regardless of where it is stored.</p></div>
         <div class="faq-item-inline"><h3>Does GitHub offer Canadian data residency?</h3><p>No. GitHub Enterprise Cloud with data residency is available in the EU, Australia, US, and Japan. Canadian data residency is not available. Default storage for all GitHub.com accounts is the United States. Data residency requires the Enterprise Cloud plan on a dedicated GHE.com subdomain.</p></div>
         <div class="faq-item-inline"><h3>Is source code personal information under Canadian law?</h3><p>Source code itself is typically not personal information. However, GitHub repositories contain commit metadata (developer names and emails), issue discussions (potentially with personal details), and configuration files. The sovereignty concern for source code is primarily about intellectual property and trade secrets rather than privacy law — but evaluate your specific usage for personal information triggers.</p></div>
         <div class="faq-item-inline"><h3>Does GitHub Copilot affect data sovereignty?</h3><p>Yes. GitHub warns that certain Copilot data may not be stored in-region even with data residency enabled. Copilot processes your code through Microsoft's AI models on US infrastructure. Organizations should evaluate Copilot's sovereignty implications separately from core GitHub repository hosting.</p></div>

@@ -18,7 +18,7 @@
 
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Is FreshBooks Safe for Canadian Data? Sovereignty Analysis","author":{"@type":"Person","@id":"https://www.upperharbour.ca/founder#joshua-van-es","name":"Joshua van Es","url":"https://www.upperharbour.ca/founder","sameAs":["https://joshuavanes.ca","https://www.emberlegal.ca/team/josh"],"jobTitle":"Lawyer","worksFor":[{"@type":"Organization","@id":"https://www.upperharbour.ca/#organization","name":"Upper Harbour","url":"https://www.upperharbour.ca"},{"@type":"LegalService","name":"Ember Legal","url":"https://www.emberlegal.ca"}]},"publisher":{"@type":"Organization","@id":"https://www.upperharbour.ca/#organization","name":"Upper Harbour","url":"https://www.upperharbour.ca"},"datePublished":"2026-03-30","dateModified":"2026-03-30","mainEntityOfPage":"https://www.upperharbour.ca/tools/freshbooks"}</script>
 
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is FreshBooks a Canadian company?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Operated by 2ndSite Inc., incorporated in Canada, headquartered in Toronto. Not directly subject to the CLOUD Act."}}, {"@type": "Question", "name": "Is FreshBooks subject to the CLOUD Act?", "acceptedAnswer": {"@type": "Answer", "text": "Not directly. But data is hosted on Google Cloud Platform (US company), creating an indirect exposure pathway."}}, {"@type": "Question", "name": "Does FreshBooks store data in Canada?", "acceptedAnswer": {"@type": "Answer", "text": "Unclear. Privacy policy notes data may be transferred to US servers. No explicit Canadian-only hosting option available."}}, {"@type": "Question", "name": "Do I need a TIA for FreshBooks under Law 25?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. US data transfers trigger TIA requirements. Document Canadian incorporation as a mitigation."}}, {"@type": "Question", "name": "How does FreshBooks compare to QuickBooks?", "acceptedAnswer": {"@type": "Answer", "text": "FreshBooks has better jurisdiction (Canadian). QuickBooks is US-incorporated but its Canadian edition uses Canadian servers."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is FreshBooks a Canadian company?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Operated by 2ndSite Inc., incorporated in Canada, headquartered in Toronto. Not directly subject to the CLOUD Act."}}, {"@type": "Question", "name": "Is FreshBooks subject to the CLOUD Act?", "acceptedAnswer": {"@type": "Answer", "text": "Not directly. But data is hosted on Google Cloud Platform (US company), creating an indirect exposure pathway."}}, {"@type": "Question", "name": "Does FreshBooks store data in Canada?", "acceptedAnswer": {"@type": "Answer", "text": "Unclear. Privacy policy notes data may be transferred to US servers. No explicit Canadian-only hosting option available."}}, {"@type": "Question", "name": "Do I need a TIA for FreshBooks under Law 25?", "acceptedAnswer": {"@type": "Answer", "text": "For an enterprise subject to Quebec’s private-sector privacy law, section 17 may require an assessment before personal information is communicated or its handling is entrusted outside Quebec. Confirm the applicable storage, processing and access arrangements for this deployment."}}, {"@type": "Question", "name": "How does FreshBooks compare to QuickBooks?", "acceptedAnswer": {"@type": "Answer", "text": "FreshBooks has better jurisdiction (Canadian). QuickBooks is US-incorporated but its Canadian edition uses Canadian servers."}}]}</script>
 
   <style>
     /* ── Verdict styles removed — verdict is now plain text, no box ── */
@@ -309,7 +309,7 @@
     </div>
 
         <!-- Verdict text -->
-    <p class="verdict-reveal" style="font-size:17px;line-height:1.65;margin-top:20px;margin-bottom:0;color:var(--slate);opacity:0;transform:translateY(8px);transition:opacity 0.6s ease,transform 0.6s ease;"><span style="color:#C8A24B;font-weight:700;font-size:19px;">⚠ Low-Medium Risk</span> — FreshBooks is Canadian-incorporated (Toronto) and <strong>not directly CLOUD Act exposed</strong>. However, data is hosted on Google Cloud Platform and the privacy policy notes data may be transferred to US servers. Like <a href="/tools/hootsuite" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Hootsuite</a>, this is a sovereignty paradox: Canadian jurisdiction, US hosting.</p>
+    <p class="verdict-reveal" style="font-size:17px;line-height:1.65;margin-top:20px;margin-bottom:0;color:var(--slate);opacity:0;transform:translateY(8px);transition:opacity 0.6s ease,transform 0.6s ease;"><span style="color:#C8A24B;font-weight:700;font-size:19px;">⚠ Low-Medium Risk</span> — FreshBooks’ current privacy policy describes potential transfers, processing and storage of personal information through servers, partners or vendors in the United States and elsewhere. The policy does not establish an exclusively Canadian deployment. Review the actual parties, terms and locations for the service used; Canadian corporate origins do not determine whether relevant entities are subject to foreign legal process.</p>
   </header>
 
   <article class="article-body">
@@ -317,7 +317,7 @@
     <!-- Data Cards -->
     <div class="bento">
       <div class="bento-cell b-green"><div class="bento-label">Parent Company</div><div class="bento-value">2ndSite Inc. (Toronto, CA)</div></div>
-      <div class="bento-cell b-green"><div class="bento-label">CLOUD Act Status</div><div class="bento-value"><span class="badge green">✓ Not Directly Exposed</span></div></div>
+      <div class="bento-cell b-green"><div class="bento-label">CLOUD Act Status</div><div class="bento-value">Canadian ownership documented; review legal exposure for the deployment</div></div>
       <div class="bento-cell b-amber"><div class="bento-label">Canadian Data Residency</div><div class="bento-value"><span class="badge amber">⚠ Unclear (US hosting)</span></div></div>
       <div class="bento-cell b-amber"><div class="bento-label">Encryption</div><div class="bento-value"><span class="badge amber">⚠ Vendor-Managed (AES-256)</span></div></div>
       <div class="bento-cell b-grey"><div class="bento-label">Privacy assessment</div><div class="bento-value">Depends on the organization and intended use.</div></div>
@@ -326,7 +326,7 @@
 
 
     <h2 class="reveal">Is FreshBooks CLOUD Act exposed for Canadian organizations?</h2>
-    <p>Not directly. 2ndSite Inc. (doing business as FreshBooks) is incorporated in Canada and headquartered in Toronto, Ontario. As a Canadian company, FreshBooks is not directly subject to the US CLOUD Act. US authorities cannot compel FreshBooks to produce customer data.</p>
+    <p>2ndSite Inc. (doing business as FreshBooks) is incorporated in Canada and headquartered in Toronto, Ontario. Canadian incorporation alone does not establish that the provider or its service providers are beyond the reach of foreign legal process.</p>
     <p>However, <strong>FreshBooks hosts its infrastructure on Google Cloud Platform (GCP)</strong>, and its privacy policy states that personal information may be "transferred, processed, and stored outside of the jurisdiction in which it was collected to our servers, partners, or vendors located in the United States." This creates the same <strong>sovereignty paradox</strong> we identified for <a href="/tools/hootsuite" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Hootsuite</a>: Canadian corporate jurisdiction protects against direct CLOUD Act compulsion, but US hosting creates an indirect exposure pathway through the infrastructure provider (Google/GCP).</p>
     <p>For financial data — invoices, expense records, client billing information, tax records, trust accounting — this distinction matters. Accounting data is sensitive by nature and often subject to professional obligations. Contrast FreshBooks with <a href="/tools/clio" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Clio</a>, which explicitly offers Canadian data hosting on all plans, or <a href="/tools/1password" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">1Password</a>, which uses zero-knowledge encryption making hosting location irrelevant.</p>
 
@@ -338,8 +338,8 @@
         <span class="expand-arrow">▾</span>
       </div>
       <div class="expand-content">
-        <h3>CLOUD Act — indirect exposure only</h3>
-        <p>FreshBooks is Canadian-incorporated and not directly subject to the <a href="/resources/cloud-act-canadian-data" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">CLOUD Act</a>. However, Google Cloud Platform (where FreshBooks hosts its data) is a US company and is subject to the CLOUD Act. This creates an indirect exposure pathway — the same "two pathways" problem seen with <a href="/tools/hootsuite" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Hootsuite</a> and <a href="/tools/monday" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Monday.com</a>.</p>
+        <h3>Corporate structure and legal exposure</h3>
+        <p>The provider’s documented ownership is one factor in the jurisdictional assessment. A conclusion about exposure to US legal process also depends on the entities involved, their US activities and their possession, custody or control of the information, including the role of infrastructure and other service providers.</p>
 
         <!-- Jurisdiction flow -->
         <div class="jurisdiction-flow">
@@ -352,14 +352,14 @@
           </div>
           <div class="jf-node jf-safe">
             <div class="jf-label">2ndSite Inc.</div>
-            <div class="jf-sub">Toronto, Canada<br>Not CLOUD Act exposed</div>
+            <div class="jf-sub">Toronto, Canada</div>
           </div>
           <div class="jf-arrow">
             <svg viewBox="0 0 48 24"><line x1="0" y1="12" x2="38" y2="12" stroke="#C8A24B" stroke-width="2" class="jf-arrow-line"/><polygon points="38,6 48,12 38,18" fill="#C8A24B"/></svg>
           </div>
           <div class="jf-node jf-warn">
             <div class="jf-label">GCP (Google)</div>
-            <div class="jf-sub">US infrastructure<br><strong style="color:#C8A24B;">Indirect CLOUD Act path</strong></div>
+            <div class="jf-sub">Servers, partners or vendors in the United States and elsewhere; review access</div>
           </div>
         </div>
 
@@ -408,7 +408,7 @@
           </tbody>
         </table></div>
         <p style="font-size:13px;color:var(--muted);">Based on <a href="/tools" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Upper Harbour Sovereignty Index</a> data. March 2026.</p>
-        <p><strong>Key finding:</strong> FreshBooks has the best corporate jurisdiction of any major accounting platform (Canadian-incorporated, not directly CLOUD Act exposed). However, its US hosting creates the same indirect pathway issue. <a href="/tools/quickbooks" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">QuickBooks</a> (US-incorporated, CLOUD Act exposed) offers Canadian-edition hosting — but is jurisdictionally weaker. Wave is Canadian-founded but was acquired by H&amp;R Block (US), creating a more complex jurisdictional picture.</p>
+        <p><strong>However, its US hosting creates the same indirect pathway issue. <a href="/tools/quickbooks" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">QuickBooks</a> (US-incorporated, CLOUD Act exposed) offers Canadian-edition hosting — but is jurisdictionally weaker. Wave is Canadian-founded but was acquired by H&amp;R Block (US), creating a more complex jurisdictional picture.</p>
       </div>
     </div>
 
@@ -465,10 +465,10 @@
       </div>
       <div class="expand-content">
         <div class="faq-item-inline"><h3>Is FreshBooks a Canadian company?</h3><p>Yes. FreshBooks is operated by 2ndSite Inc., incorporated in Canada and headquartered in Toronto, Ontario. Founded in 2003 by Mike McDerment. It has raised $464M+ in funding and is valued at over $1 billion.</p></div>
-        <div class="faq-item-inline"><h3>Is FreshBooks subject to the US CLOUD Act?</h3><p>Not directly. As a Canadian company, FreshBooks cannot be compelled by US authorities to produce data. However, FreshBooks hosts data on Google Cloud Platform (a US company), creating an indirect exposure pathway.</p></div>
+        <div class="faq-item-inline"><h3>Is FreshBooks subject to the US CLOUD Act?</h3><p>The provider’s documented corporate structure is relevant, but does not on its own resolve this question. Whether US legal process can reach particular data depends on the entities subject to US jurisdiction and the information in their possession, custody or control.</p></div>
         <div class="faq-item-inline"><h3>Does FreshBooks store data in Canada?</h3><p>It's unclear. FreshBooks hosts on Google Cloud Platform and its privacy policy notes data may be stored on US servers. No explicit Canadian-only hosting option is available. Data is replicated across two geographic locations.</p></div>
-        <div class="faq-item-inline"><h3>Do I need a TIA for FreshBooks under Law 25?</h3><p>Yes. FreshBooks' privacy policy acknowledges US data transfers. Even though FreshBooks is Canadian-incorporated, the US hosting triggers TIA requirements. Document Canadian jurisdiction as a mitigation.</p></div>
-        <div class="faq-item-inline"><h3>How does FreshBooks compare to QuickBooks for sovereignty?</h3><p>FreshBooks has better corporate jurisdiction (Canadian-incorporated, not directly CLOUD Act exposed). QuickBooks is US-incorporated (Intuit) and CLOUD Act exposed. However, QuickBooks' Canadian edition uses Canadian servers — a hosting advantage FreshBooks doesn't clearly offer.</p></div>
+        <div class="faq-item-inline"><h3>Do I need a TIA for FreshBooks under Law 25?</h3><p>For an enterprise subject to Quebec’s private-sector privacy law, section 17 may require an assessment before personal information is communicated or its handling is entrusted outside Quebec. Confirm the applicable storage, processing and access arrangements for this deployment.</p></div>
+        <div class="faq-item-inline"><h3>How does FreshBooks compare to QuickBooks for sovereignty?</h3><p>QuickBooks is US-incorporated (Intuit) and CLOUD Act exposed. However, QuickBooks' Canadian edition uses Canadian servers — a hosting advantage FreshBooks doesn't clearly offer.</p></div>
       </div>
     </div>
 

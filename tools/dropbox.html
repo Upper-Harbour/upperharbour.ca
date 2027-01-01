@@ -18,7 +18,7 @@
 
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Is Dropbox Safe for Canadian Data? CLOUD Act Analysis","author":{"@type":"Person","@id":"https://www.upperharbour.ca/founder#joshua-van-es","name":"Joshua van Es","url":"https://www.upperharbour.ca/founder","sameAs":["https://joshuavanes.ca","https://www.emberlegal.ca/team/josh"],"jobTitle":"Lawyer","worksFor":[{"@type":"Organization","@id":"https://www.upperharbour.ca/#organization","name":"Upper Harbour","url":"https://www.upperharbour.ca"},{"@type":"LegalService","name":"Ember Legal","url":"https://www.emberlegal.ca"}]},"publisher":{"@type":"Organization","@id":"https://www.upperharbour.ca/#organization","name":"Upper Harbour","url":"https://www.upperharbour.ca"},"datePublished":"2026-02-23","dateModified":"2026-03-27","mainEntityOfPage":"https://www.upperharbour.ca/tools/dropbox"}</script>
 
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is Dropbox CLOUD Act compliant for Canadian organizations?","acceptedAnswer":{"@type":"Answer","text":"Dropbox is a US-incorporated company subject to the CLOUD Act. A lawful US order can require Dropbox to produce data in its possession, custody or control regardless of where it is stored. There is no Canadian data residency option. Canadian organizations using Dropbox for personal information should complete a Transfer Impact Assessment under Law 25 or a Privacy Impact Assessment under FIPPA."}},{"@type":"Question","name":"Does Dropbox offer Canadian data residency?","acceptedAnswer":{"@type":"Answer","text":"No. Dropbox stores all data in the United States. There is no option to restrict data to Canadian servers. All files are subject to US jurisdiction and legal process."}},{"@type":"Question","name":"What are the Canadian alternatives to Dropbox?","acceptedAnswer":{"@type":"Answer","text":"Canadian-owned file storage alternatives include Sync.com (Toronto, zero-knowledge encryption, Canadian data residency). Microsoft OneDrive offers Canadian regions but remains subject to the CLOUD Act. Google Drive offers US or European data regions on eligible editions, not a Canadian one."}},{"@type":"Question","name":"Do I need a Transfer Impact Assessment for Dropbox under Law 25?","acceptedAnswer":{"@type":"Answer","text":"Yes. Quebec's Law 25 requires a Transfer Impact Assessment for any personal information transferred outside Quebec. Since Dropbox stores all data in the United States, any Quebec organization storing personal information in Dropbox must complete and document a TIA."}},{"@type":"Question","name":"Can Dropbox encryption protect my data from US authorities?","acceptedAnswer":{"@type":"Answer","text":"No. Dropbox uses vendor-managed encryption — Dropbox holds the keys. Under a CLOUD Act order, Dropbox can produce data in readable form. Customer-managed encryption is not available."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Dropbox CLOUD Act compliant for Canadian organizations?", "acceptedAnswer": {"@type": "Answer", "text": "Dropbox is a US-incorporated company subject to the CLOUD Act. A lawful US order can require Dropbox to produce data in its possession, custody or control regardless of where it is stored. There is no Canadian data residency option. Canadian organizations using Dropbox for personal information should complete a Transfer Impact Assessment under Law 25 or a Privacy Impact Assessment under FIPPA."}}, {"@type": "Question", "name": "Does Dropbox offer Canadian data residency?", "acceptedAnswer": {"@type": "Answer", "text": "Dropbox’s published storage options include the United States and, for eligible users, Australia, the EU, Japan and the United Kingdom. The published list does not include Canada. For eligible teams the location relates to permanently stored file data at rest; migration eligibility is subject to the provider’s requirements. Other processing must be assessed separately."}}, {"@type": "Question", "name": "What are the Canadian alternatives to Dropbox?", "acceptedAnswer": {"@type": "Answer", "text": "Canadian-owned file storage alternatives include Sync.com (Toronto, zero-knowledge encryption, Canadian data residency). Microsoft OneDrive offers Canadian regions but remains subject to the CLOUD Act. Google Drive offers US or European data regions on eligible editions, not a Canadian one."}}, {"@type": "Question", "name": "Do I need a Transfer Impact Assessment for Dropbox under Law 25?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. For an enterprise subject to Quebec’s private-sector privacy law, section 17 may require an assessment before personal information is communicated or its handling is entrusted outside Quebec. Confirm the applicable storage, processing and access arrangements for this deployment. Since Dropbox stores all data in the United States, any Quebec organization storing personal information in Dropbox must complete and document a TIA."}}, {"@type": "Question", "name": "Can Dropbox encryption protect my data from US authorities?", "acceptedAnswer": {"@type": "Answer", "text": "End-to-end folder encryption protects file contents, but Dropbox’s documentation states that metadata remains in plaintext. The information that a relevant provider subject to US jurisdiction can produce under applicable legal process depends on its possession, custody or control."}}]}</script>
 
   <style>
     /* ── Verdict styles removed — verdict is now plain text, no box ── */
@@ -309,7 +309,7 @@
     </div>
 
     <!-- Verdict text — reinforces what the gauge just showed -->
-    <p class="anim-5" style="font-size:17px;line-height:1.65;margin-top:20px;margin-bottom:0;color:var(--slate);"><span style="color:#E4685A;font-weight:700;font-size:19px;">✗ High Risk</span> — Dropbox is US-incorporated, stores all data in the United States, offers no Canadian data residency, and uses vendor-managed encryption. All data is accessible under US legal process including the CLOUD Act.</p>
+    <p class="anim-5" style="font-size:17px;line-height:1.65;margin-top:20px;margin-bottom:0;color:var(--slate);"><span style="color:#E4685A;font-weight:700;font-size:19px;">✗ High Risk</span> — Dropbox’s published storage options include the United States and, for eligible users, Australia, the EU, Japan and the United Kingdom. The published list does not include Canada. For eligible teams the location relates to permanently stored file data at rest; migration eligibility is subject to the provider’s requirements. Other processing must be assessed separately.</p>
   </header>
 
   <article class="article-body">
@@ -319,7 +319,7 @@
       <div class="bento-cell b-grey"><div class="bento-label">Parent Company</div><div class="bento-value">Dropbox, Inc. (US)</div></div>
       <div class="bento-cell b-red"><div class="bento-label">CLOUD Act Status</div><div class="bento-value"><span class="badge red">✗ Exposed</span></div></div>
       <div class="bento-cell b-red"><div class="bento-label">Canadian Data Residency</div><div class="bento-value"><span class="badge red">✗ Not Available</span></div></div>
-      <div class="bento-cell b-amber"><div class="bento-label">Encryption</div><div class="bento-value"><span class="badge amber">⚠ Vendor-Managed</span></div></div>
+      <div class="bento-cell b-amber"><div class="bento-label">Encryption</div><div class="bento-value">Advanced encryption and encrypted team folders on eligible plans</div></div>
       <div class="bento-cell b-grey"><div class="bento-label">Privacy assessment</div><div class="bento-value">Depends on the organization and intended use.</div></div>
       <div class="bento-cell b-green"><div class="bento-label">Canadian Alternative</div><div class="bento-value"><span class="badge green">✓ Available</span></div></div>
     </div>
@@ -327,7 +327,7 @@
 
     <!-- ═══ SECTION 2: MAIN ANALYSIS ═══ -->
     <h2 class="reveal">Is Dropbox CLOUD Act compliant for Canadian organizations?</h2>
-    <p>No. Dropbox is fully exposed to the CLOUD Act. As a <strong>US-incorporated</strong> company, US authorities can compel access to all Dropbox data regardless of where it's stored. Dropbox offers no Canadian data residency and no customer-managed encryption, meaning there are no technical barriers to US government data access.</p>
+    <p>No. Dropbox is fully exposed to the CLOUD Act. The information that a relevant provider subject to US jurisdiction can produce under applicable legal process depends on its possession, custody or control. Dropbox offers no Canadian data residency and no customer-managed encryption, meaning there are no technical barriers to US government data access.</p>
     <p>For Canadian organizations, every file stored in Dropbox — HR documents, client contracts, financial records, patient files, legal correspondence — is accessible under US legal process. There is <strong>no Canadian data residency</strong> and <strong>no customer-managed encryption</strong> to limit this exposure.</p>
     <p>This makes Dropbox the most straightforward sovereignty case in the <a href="/tools" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Upper Harbour Sovereignty Index</a>: full US jurisdictional exposure with no available mitigation.</p>
 
@@ -340,7 +340,8 @@
       </div>
       <div class="expand-content">
         <h3>CLOUD Act exposure</h3>
-        <p>The <a href="/resources/cloud-act-canadian-data">Clarifying Lawful Overseas Use of Data Act</a> (2018) requires US companies to produce data in response to valid US legal process, regardless of where that data is physically stored. Dropbox, as a Delaware-incorporated company, is <strong>squarely within scope</strong>. <strong>Since Dropbox holds all encryption keys, it can be compelled to produce data in readable form.</strong></p>
+        <p>Applicable US legal process can reach information the relevant covered provider subject to US jurisdiction possesses, has custody of or controls, irrespective of location. The information that could be produced depends on the specific data, access and encryption architecture.</p>
+        <p>CLOUD Act exposure and cross-border assessment obligations depend on the specific information and the deployment. Dropbox’s lack of a documented Canadian storage region may be a material concern where a customer requires Canadian storage; it does not establish that use of the service is categorically prohibited.</p>
 
         <!-- Jurisdiction flow — visualizes the chain they just read about -->
         <div class="jurisdiction-flow">
@@ -353,14 +354,14 @@
           </div>
           <div class="jf-node jf-warn">
             <div class="jf-label">Dropbox, Inc.</div>
-            <div class="jf-sub">Delaware, USA<br>US servers · Vendor keys</div>
+            <div class="jf-sub">Delaware, USA</div>
           </div>
           <div class="jf-arrow">
             <svg viewBox="0 0 48 24"><line x1="0" y1="12" x2="38" y2="12" stroke="#E4685A" stroke-width="2" class="jf-arrow-line"/><polygon points="38,6 48,12 38,18" fill="#E4685A"/></svg>
           </div>
           <div class="jf-node jf-danger">
             <div class="jf-label">US Legal Process</div>
-            <div class="jf-sub">CLOUD Act · Subpoena<br><strong style="color:#E4685A;">Full data access</strong></div>
+            <div class="jf-sub">US legal process; information in the provider’s possession, custody or control</div>
           </div>
         </div>
 
@@ -402,8 +403,8 @@
         <div class="compare-wrap"><table class="compare-table">
           <thead><tr><th>Tool</th><th>Ownership</th><th>CLOUD Act</th><th>CDN Residency</th><th>Customer Keys</th></tr></thead>
           <tbody>
-            <tr class="current"><td><strong>Dropbox</strong></td><td>US</td><td class="ct-no">Exposed</td><td class="ct-no">No</td><td class="ct-no">No</td></tr>
-            <tr><td><a href="/tools/google-workspace">Google Drive</a></td><td>US</td><td class="ct-no">Exposed</td><td class="ct-partial">Available</td><td class="ct-partial">Available</td></tr>
+            <tr class="current"><td><strong>Dropbox</strong></td><td>US</td><td class="ct-no">Exposed</td><td class="ct-no">No</td><td class="ct-partial">Encrypted team folders on eligible plans</td></tr>
+            <tr><td><a href="/tools/google-workspace">Google Drive</a></td><td>US</td><td class="ct-no">Exposed</td><td class="ct-no">No (US or European regions)</td><td class="ct-partial">Available</td></tr>
             <tr><td><a href="/tools/microsoft-365">OneDrive</a></td><td>US</td><td class="ct-no">Exposed</td><td class="ct-partial">Available</td><td class="ct-partial">Available</td></tr>
             <tr class="recommended"><td><strong>Sync.com</strong></td><td class="ct-yes">Canadian</td><td class="ct-yes">Not exposed</td><td class="ct-yes">Yes</td><td class="ct-yes">Zero-knowledge</td></tr>
           </tbody>
@@ -436,9 +437,9 @@
       </div>
       <div class="expand-content">
         <h3>Data storage</h3>
-        <p>All Dropbox data is stored in the United States. No option for Canadian or non-US regions. Applies to all tiers including Business and Enterprise. Compare with <a href="/tools/microsoft-365">Microsoft 365</a>, which offers Canadian regions, and <a href="/tools/google-workspace">Google Workspace</a>, which offers US or European regions on eligible editions.</p>
+        <p>Dropbox’s published storage options include the United States and, for eligible users, Australia, the EU, Japan and the United Kingdom. The published list does not include Canada. For eligible teams the location relates to permanently stored file data at rest; migration eligibility is subject to the provider’s requirements. Other processing must be assessed separately.</p>
         <h3>Encryption</h3>
-        <p>Dropbox encrypts at rest (256-bit AES) and in transit (SSL/TLS). <strong>However, Dropbox manages all encryption keys</strong> — any authority with a valid legal order can access data in readable form. Customer-managed encryption (CMEK) is not available.</p>
+        <p>Dropbox offers advanced encryption on specified business plans, and end-to-end encrypted team folders on Business Plus, Advanced and Enterprise. End-to-end folder encryption protects file contents, but Dropbox’s documentation states that metadata remains in plaintext. The protection applies to the configured folders and can restrict functionality. It is therefore not accurate to say all Dropbox file content is necessarily available to the provider in readable form. The information that a relevant provider subject to US jurisdiction can produce under applicable legal process depends on its possession, custody or control.</p>
         <h3>AI features</h3>
         <p>Dropbox Dash (universal search) and AI summarization process file content through AI models, adding a data processing layer beyond storage. See: <a href="/tools/openai">OpenAI analysis</a> · <a href="/tools/slack">Slack analysis</a>.</p>
       </div>
@@ -482,9 +483,9 @@
         <span class="expand-arrow">▾</span>
       </div>
       <div class="expand-content">
-        <div class="faq-item-inline"><h3>Does Dropbox offer Canadian data residency?</h3><p>No. All data is stored in the United States. No option to restrict to Canadian servers on any plan tier.</p></div>
-        <div class="faq-item-inline"><h3>Can Dropbox encryption protect my data from US authorities?</h3><p>No. Dropbox holds the encryption keys. Under a CLOUD Act order, data can be produced in readable form. Customer-managed encryption is not available.</p></div>
-        <div class="faq-item-inline"><h3>Do I need a TIA for Dropbox under Law 25?</h3><p>Yes. Any Quebec organization storing personal information in Dropbox must complete a Transfer Impact Assessment documenting jurisdictional exposure.</p></div>
+        <div class="faq-item-inline"><h3>Does Dropbox offer Canadian data residency?</h3><p>Dropbox’s published storage options include the United States and, for eligible users, Australia, the EU, Japan and the United Kingdom. The published list does not include Canada. For eligible teams the location relates to permanently stored file data at rest; migration eligibility is subject to the provider’s requirements. Other processing must be assessed separately.</p></div>
+        <div class="faq-item-inline"><h3>Can Dropbox encryption protect my data from US authorities?</h3><p>End-to-end folder encryption protects file contents, but Dropbox’s documentation states that metadata remains in plaintext. The information that a relevant provider subject to US jurisdiction can produce under applicable legal process depends on its possession, custody or control.</p></div>
+        <div class="faq-item-inline"><h3>Do I need a TIA for Dropbox under Law 25?</h3><p>For an enterprise subject to Quebec’s private-sector privacy law, section 17 may require an assessment before personal information is communicated or its handling is entrusted outside Quebec. Confirm the applicable storage, processing and access arrangements for this deployment.</p></div>
         <div class="faq-item-inline"><h3>What are the Canadian alternatives to Dropbox?</h3><p>Sync.com (Toronto, zero-knowledge encryption, Canadian data residency). Microsoft OneDrive offers Canadian regions but remains CLOUD Act exposed. Google Drive offers US or European data regions on eligible editions, not a Canadian one.</p></div>
         <div class="faq-item-inline"><h3>Is Dropbox safe for Canadian healthcare organizations?</h3><p>Elevated risk. Patient records are subject to US jurisdiction with no residency or encryption mitigation. Evaluate Canadian-owned alternatives with zero-knowledge encryption.</p></div>
       </div>
