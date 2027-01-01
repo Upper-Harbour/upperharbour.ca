@@ -5,20 +5,20 @@
   <script src="/assets/analytics.js"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>CLOUD Act Guide for Canadian SaaS Vendors</title>
-  <meta name="description" content="The CLOUD Act is your US competitors' problem. Here's how Canadian SaaS vendors can use it as a sales advantage in procurement, enterprise deals, and RFP responses." />
+  <meta name="description" content="What the CLOUD Act does, when a Canadian software company may be subject to US jurisdiction, and the records a vendor should keep to answer a buyer's questions." />
   <link rel="canonical" href="https://www.upperharbour.ca/vendors/cloud-act-vendor-guide" />
   <meta name="robots" content="index, follow" />
   <link rel="icon" type="image/x-icon" href="/favicon.ico" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <meta property="og:title" content="CLOUD Act Guide for Canadian SaaS Vendors" />
-  <meta property="og:description" content="The CLOUD Act is your US competitors' problem. Here's how to use it as a sales advantage." />
+  <meta property="og:description" content="What the CLOUD Act does, and the records a Canadian software vendor should keep to answer a buyer's questions." />
   <meta property="og:image" content="https://www.upperharbour.ca/assets/og-image.png" />
   <meta property="og:url" content="https://www.upperharbour.ca/vendors/cloud-act-vendor-guide" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="Upper Harbour" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="CLOUD Act Guide for Canadian SaaS Vendors" />
-  <meta name="twitter:description" content="The CLOUD Act is your US competitors' problem. Here's how to use it as a sales advantage." />
+  <meta name="twitter:description" content="What the CLOUD Act does, and the records a Canadian software vendor should keep to answer a buyer's questions." />
   <meta name="twitter:image" content="https://www.upperharbour.ca/assets/og-image.png" />
 
   <script type="application/ld+json">
@@ -29,7 +29,7 @@
     "author": { "@type": "Person", "name": "Joshua van Es", "url": "https://joshuavanes.ca", "jobTitle": "Lawyer", "worksFor": { "@type": "Organization", "name": "Upper Harbour" } },
     "publisher": { "@type": "Organization", "name": "Upper Harbour", "url": "https://www.upperharbour.ca" },
     "datePublished": "2026-03-30",
-    "dateModified": "2026-03-30",
+    "dateModified": "2026-12-31",
     "mainEntityOfPage": "https://www.upperharbour.ca/vendors/cloud-act-vendor-guide"
   }
   </script>
@@ -39,10 +39,30 @@
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
-      { "@type": "Question", "name": "Are Canadian SaaS companies subject to the CLOUD Act?", "acceptedAnswer": { "@type": "Answer", "text": "Canadian-incorporated SaaS companies with no US operations, subsidiaries, or employees are not subject to US jurisdiction and therefore not subject to the CLOUD Act. This is the core competitive advantage: your customers' data is governed exclusively by Canadian law. However, if your company has US subsidiaries, US employees, or significant US operations, you may be subject to US jurisdiction regardless of where you are incorporated." } },
-      { "@type": "Question", "name": "How should Canadian vendors explain the CLOUD Act to buyers?", "acceptedAnswer": { "@type": "Answer", "text": "Frame it simply: the CLOUD Act allows US authorities to compel US-jurisdiction companies to produce data regardless of where it is stored. Canadian-incorporated vendors with no US operations eliminate this exposure entirely. The buyer does not need a Transfer Impact Assessment, does not need to document jurisdictional risk mitigation, and does not need to justify the choice to a regulator. This shortens the procurement cycle." } },
-      { "@type": "Question", "name": "Does hosting on AWS or Azure make a Canadian company CLOUD Act exposed?", "acceptedAnswer": { "@type": "Answer", "text": "This is a nuanced question. The CLOUD Act applies to the provider, not the customer. A Canadian SaaS company using AWS infrastructure is not directly subject to CLOUD Act orders. However, the infrastructure layer is: AWS as a US company could be compelled to produce data. For most commercial purposes, this is a secondary risk. For government and highly regulated customers, it may matter — which is why some vendors choose Canadian-owned cloud providers." } },
-      { "@type": "Question", "name": "What documentation should Canadian vendors prepare about CLOUD Act immunity?", "acceptedAnswer": { "@type": "Answer", "text": "Prepare a one-page fact sheet documenting your jurisdiction of incorporation, hosting location, CLOUD Act status, encryption posture, and subprocessor jurisdictions. Include this in your DPA, trust page, and RFP boilerplate. An independent Sovereign Badge from Upper Harbour provides third-party verification that procurement teams can reference." } }
+      {
+        "@type": "Question",
+        "name": "Are Canadian SaaS companies subject to the CLOUD Act?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It depends on US jurisdiction, the type of provider and whether the relevant information is within that provider’s possession, custody or control. Canadian incorporation is not a legal exemption."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does Canadian hosting eliminate CLOUD Act exposure?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. The location of stored data does not establish whether a provider subject to US jurisdiction can be required to produce information that it controls."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does Quebec Law 25 require a PIA for Canadian-owned providers?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Section 17 addresses disclosures and outsourced handling outside Quebec. Whether it applies depends on the actual arrangement and applicable law, not ownership alone."
+        }
+      }
     ]
   }
   </script>
@@ -99,111 +119,58 @@
       <img src="/assets/joshua-van-es-headshot.jpg" alt="Joshua van Es" width="28" height="28" style="border-radius:50%;object-fit:cover;">
       <div style="line-height:1.4;">
         <span style="font-size:13px;color:var(--slate);">By <a href="/founder" style="color:var(--ice);text-decoration:none;font-weight:600;">Joshua van Es</a> &middot; Corporate law &middot; Founder, <a href="/" style="color:var(--teal);text-decoration:none;">Upper Harbour</a></span><br>
-        <span style="font-size:11px;color:var(--muted);">As seen in <em>The Globe and Mail</em>, <em>Maclean&rsquo;s</em>, <em>The Logic</em>, and <em>BetaKit</em> &middot; March 2026</span>
+        <span style="font-size:11px;color:var(--muted);">As seen in <em>The Globe and Mail</em>, <em>Maclean&rsquo;s</em>, <em>The Logic</em>, and <em>BetaKit</em> &middot; Updated December 2026</span>
       </div>
     </div>
-      <p style="font-size:17px;line-height:1.65;margin-top:20px;margin-bottom:0;color:var(--slate);">The CLOUD Act is your US competitors&rsquo; problem. If you&rsquo;re Canadian-incorporated with no US operations, you&rsquo;re immune. Here&rsquo;s how to understand the law, explain it to buyers, and turn it into a deal-closing advantage.</p>
+      <p style="font-size:17px;line-height:1.65;margin-top:20px;margin-bottom:0;color:var(--slate);">Canadian software companies are often asked whether their products expose customer data to US law. The question matters to customers reviewing the privacy terms of an agreement and to public institutions evaluating suppliers.</p>
   </header>
 
   <article class="article-body">
 
-        <h2>What the CLOUD Act actually does</h2>
-        <p>The Clarifying Lawful Overseas Use of Data Act, signed into US law on March 23, 2018, resolved a jurisdictional question: can the US government compel an American company to hand over data stored on servers outside the United States? The answer is <strong>yes</strong>.</p>
-        <p>The CLOUD Act applies to any provider of electronic communication services or remote computing services that is subject to US jurisdiction. The jurisdictional test is &ldquo;possession, custody, or control&rdquo; &mdash; if a US-jurisdiction company controls the data, a US court can order its production regardless of where the servers sit.</p>
-        <p>This means every US-incorporated SaaS company &mdash; Microsoft, Google, Salesforce, Slack, Zoom, Dropbox &mdash; can be compelled to produce Canadian customer data stored on Canadian servers. The Canadian data centre is a geographic configuration. The legal jurisdiction is American.</p>
+        <p>To answer it, a vendor needs to know which entities handle its customers&rsquo; information, where it is handled and which entities can access or control it.</p>
 
-        <div class="callout-red callout">
-          <p><strong>The scope is broader than you think.</strong> The CLOUD Act doesn&rsquo;t just apply to US-headquartered companies. It applies to any company subject to US jurisdiction &mdash; which includes foreign companies with US subsidiaries, US employees, or significant US operations. A Canadian company with a US subsidiary may be exposed. This is why Upper Harbour&rsquo;s sovereignty classification looks at the full corporate structure, not just the headquarters address.</p>
-        </div>
+        <h2>What the CLOUD Act does</h2>
+        <p>The CLOUD Act amended the US Stored Communications Act in 2018. Under <a href="https://www.govinfo.gov/link/uscode/18/2713" target="_blank" rel="noopener" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">section 2713</a>, a covered provider subject to US jurisdiction must comply with applicable legal process for information within its possession, custody or control, even if the information is stored abroad. Keeping data on a server in Canada is therefore not sufficient to establish that it is beyond the reach of US legal process.</p>
+        <p>The Act did not extend US jurisdiction to every foreign company. Whether a Canadian company is subject to US jurisdiction depends on its circumstances, including its activities in the United States. A corporate relationship may also be relevant where an entity subject to US jurisdiction has control over information held by another company.</p>
 
-        <h2>Why this is your competitive advantage</h2>
-        <p>If you&rsquo;re a Canadian-incorporated SaaS company with no US operations, subsidiaries, or employees, you are <strong>not subject to US jurisdiction</strong> and therefore not subject to the CLOUD Act. Full stop.</p>
-        <p>This means your customers&rsquo; data is governed exclusively by Canadian law. No US authority can compel you to produce it. No court order from a foreign jurisdiction applies. When your buyer&rsquo;s compliance team evaluates your tool against a US competitor, your file is thinner, cleaner, and faster to approve.</p>
-        <p>Here&rsquo;s what that looks like in practice:</p>
+        <h2>What Canadian vendors can show buyers</h2>
+        <p>A Canadian vendor whose operations, hosting and support are in Canada may be able to demonstrate fewer cross-border dependencies than a supplier whose software relies on several foreign entities. The buyer still needs to examine the actual arrangement.</p>
+        <p>In Quebec, <a href="https://www.legisquebec.gouv.qc.ca/en/pdf/cs/P-39.1.pdf#page=10" target="_blank" rel="noopener" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">section 17</a> of the private-sector privacy law addresses disclosures and outsourced handling outside Quebec. Canadian ownership alone does not determine whether the requirement applies.</p>
+        <p>For a procurement process or contractual review, keep the following records current:</p>
         <ul>
-          <li><strong>No Transfer Impact Assessment required</strong> under Quebec&rsquo;s Law 25 (data isn&rsquo;t leaving Canadian jurisdiction)</li>
-          <li><strong>No jurisdictional risk documentation</strong> for the buyer&rsquo;s compliance file</li>
-          <li><strong>No CLOUD Act mitigation measures</strong> to evaluate, document, or maintain</li>
-          <li><strong>Simpler Privacy Impact Assessments</strong> under FIPPA, PIPA, and POPA</li>
-          <li><strong>Straightforward procurement scoring</strong> under the Buy Canadian policy</li>
+          <li>The contracting entity and its parent or controlling entities.</li>
+          <li>Which entities receive, store, process or can access customer information.</li>
+          <li>Locations used for production, backups, support and optional features.</li>
+          <li>Relevant provider terms, subprocessors and commitments specific to the proposed deployment.</li>
         </ul>
-        <p>Every US competitor in your space has to navigate these questions. You eliminate them. That&rsquo;s not a compliance detail &mdash; it&rsquo;s a structural sales advantage that compounds across every deal.</p>
+        <p>If you have not established an answer, identify the missing evidence.</p>
 
-        <h2>How to talk about the CLOUD Act with buyers</h2>
-        <p>Most vendors get this wrong. They either over-explain the legal mechanics (losing the buyer&rsquo;s attention) or dismiss it as irrelevant (losing credibility with the compliance team). The right approach is simple, factual, and focused on what it means for the buyer.</p>
+        <h2>Responding to a customer</h2>
+        <p>A concise response can describe the actual configuration and provide the documents that support it. For example, a vendor might explain that its contracting entity is incorporated in British Columbia, identify its Canadian production and backup locations, name its hosting provider, and attach the current subprocessor list and applicable terms. It might also identify a question still outstanding about access to support logs.</p>
+        <p>If an RFP asks about foreign legal exposure, answer its specific question. The buyer may require particular supporting evidence or contractual commitments. A registry record or vendor listing can support a response but cannot on its own establish eligibility or provide a legal opinion.</p>
 
-        <h3>The 30-second version</h3>
-        <p>&ldquo;The CLOUD Act allows US authorities to compel US-jurisdiction companies to produce data regardless of where it&rsquo;s stored. We&rsquo;re Canadian-incorporated with Canadian hosting and no US operations. Your data is governed exclusively by Canadian law. No CLOUD Act exposure. No TIA required.&rdquo;</p>
+        <h2>Infrastructure and changes to your deployment</h2>
+        <p>A Canadian vendor may rely on hosting, support or other technology providers subject to US jurisdiction. Which information those companies hold or control depends on the service and the arrangement. Encryption, key management, access controls and contractual safeguards can affect what a provider can access and disclose. They do not change its jurisdiction.</p>
+        <p>Changes in ownership, US operations, support arrangements or service providers can change the analysis. Revisit the evidence when a new feature is enabled or before making a commitment to a customer.</p>
 
-        <h3>The compliance team version</h3>
-        <p>&ldquo;Our parent company is incorporated in [province], Canada. We have no US subsidiaries, no US employees, and no operations that would create US jurisdictional exposure. Our data is hosted on [provider] in [Canadian region]. We are not subject to the CLOUD Act, FISA Section 702, or any other US extraterritorial data access mechanism. Here&rsquo;s our Sovereign Badge from Upper Harbour confirming this independently.&rdquo;</p>
+        <p>Upper Harbour researches software ownership, data locations and the entities involved in a deployment. Its <a href="/vendors" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">vendor documentation services</a> can help establish the relevant facts and identify outstanding questions. Legal advice and negotiation of agreements are separate engagements.</p>
 
-        <h3>The RFP version</h3>
-        <p>Include a dedicated section in every RFP response titled &ldquo;Jurisdictional Posture&rdquo; or &ldquo;CLOUD Act Status.&rdquo; State your jurisdiction of incorporation, hosting locations, CLOUD Act status, and link to your trust page or Sovereign Badge. This is increasingly a scored criterion in government and enterprise procurement.</p>
-
-        <div class="mid-cta"><div class="mid-cta-text">Upper Harbour prepares the jurisdictional analysis and procurement documentation your customers ask for.</div><a href="/vendors" class="mid-cta-btn">See vendor services →</a></div>
-
-        <h2>The infrastructure layer question</h2>
-        <p>Here&rsquo;s where it gets nuanced, and where sophisticated buyers will probe: <strong>what cloud infrastructure does your product run on?</strong></p>
-        <p>If you&rsquo;re a Canadian company running on AWS, Azure, or GCP, your application isn&rsquo;t directly subject to CLOUD Act orders &mdash; you are not the US provider. But the infrastructure layer is: AWS, Microsoft, and Google are US companies that could be compelled to produce data at the infrastructure level.</p>
-        <p>For most commercial purposes, this is a secondary risk. The CLOUD Act targets the service provider, not the customer. But for government customers, defence contractors, and highly regulated industries, the infrastructure layer matters. Upper Harbour&rsquo;s <a href="/research/cloud-infrastructure-sovereignty">infrastructure sovereignty research</a> covers this in detail.</p>
-        <p>If you want to eliminate infrastructure-layer exposure entirely, Canadian sovereign cloud providers exist: ThinkOn, eStruxture, Hypertec Cloud, TELUS Cloud, and OpenText Sovereign Cloud all offer enterprise-grade Canadian-owned infrastructure.</p>
-
-        <div class="callout-gold callout">
-          <p><strong>Be honest about this.</strong> Don&rsquo;t claim you have zero CLOUD Act exposure if your infrastructure runs on US hyperscalers. Instead, explain the layered model: &ldquo;Our application layer is Canadian-incorporated and not subject to CLOUD Act orders. Our infrastructure runs on [provider] in Canadian regions. For customers requiring fully sovereign infrastructure, we offer deployment on [Canadian provider].&rdquo; Buyers respect nuance.</p>
-        </div>
-
-        <h2>Protect your CLOUD Act immunity</h2>
-        <p>Your immunity from the CLOUD Act depends on your corporate structure. Here&rsquo;s what to watch for:</p>
-        <ul>
-          <li><strong>US subsidiaries.</strong> If you incorporate a US entity (even for sales or support), you may create US jurisdictional exposure. The CLOUD Act&rsquo;s &ldquo;possession, custody, or control&rdquo; test could extend to data accessible from the US entity.</li>
-          <li><strong>US employees.</strong> Having employees in the US may be enough to establish &ldquo;minimum contacts&rdquo; for US jurisdiction under the <em>International Shoe</em> standard. Consult counsel before hiring US-based staff.</li>
-          <li><strong>US customers at scale.</strong> A significant US customer base may create jurisdictional arguments, though this is less established than subsidiary or employee presence.</li>
-          <li><strong>Acquisition by a US company.</strong> If your company is acquired by a US-incorporated entity, your CLOUD Act immunity disappears immediately. This is relevant for M&amp;A planning.</li>
-        </ul>
-        <p>The practical advice: if CLOUD Act immunity is a core part of your market positioning, treat your corporate structure as a strategic asset. Don&rsquo;t create US exposure casually. And document your structure clearly so buyers can verify it.</p>
-
-        <h2>What your buyers&rsquo; compliance teams are reading</h2>
-        <p>Understanding what your buyers are being told about the CLOUD Act helps you anticipate their questions:</p>
-        <ul>
-          <li>The <strong>Government of Canada&rsquo;s White Paper on Data Sovereignty</strong> acknowledges that data stored in a cloud environment may be subject to foreign laws regardless of physical location.</li>
-          <li><strong>Quebec&rsquo;s Law 25</strong> requires organizations to evaluate whether a foreign jurisdiction provides adequate privacy protection before transferring data &mdash; the CLOUD Act is directly relevant to this assessment.</li>
-          <li><strong>Alberta&rsquo;s OIPC PIA template</strong> explicitly asks about CLOUD Act exposure (Section H2, Risk 7) and service provider jurisdiction (Section G).</li>
-          <li>The <strong>Buy Canadian Procurement Policy Framework</strong> references &ldquo;digital and data sovereignty&rdquo; as a procurement priority.</li>
-          <li><strong>Over 80% of Canadian cloud services</strong> rely on foreign infrastructure, according to the Canadian government. Your buyers know this. Showing them you&rsquo;re in the other 20% is a differentiator.</li>
-        </ul>
-        <p>Upper Harbour&rsquo;s <a href="/resources/cloud-act-canadian-data">CLOUD Act and Canadian Data</a> resource is what many compliance teams reference. Cross-link to it in your sales materials &mdash; it independently validates the concern your product solves.</p>
-
-        <div class="mid-cta"><div class="mid-cta-text">Get listed in the Sovereignty Index for free. Document your CLOUD Act immunity.</div><a href="/vendors#submit" class="mid-cta-btn">Submit Your Tool →</a></div>
-
-        <h2>The bottom line</h2>
-        <p>The CLOUD Act created a permanent jurisdictional asymmetry between Canadian and US SaaS vendors. US vendors cannot eliminate their exposure no matter how much they invest in Canadian data centres, customer-managed encryption keys, or contractual safeguards. Canadian vendors without US operations are structurally immune.</p>
-        <p>This isn&rsquo;t going away. The global trend is toward more jurisdictional assertion over data, not less. Canada&rsquo;s own policy direction &mdash; from Law 25 to the Buy Canadian procurement framework to the Digital Sovereignty Framework &mdash; is amplifying the advantage. Canadian SaaS vendors who document and lead with their CLOUD Act immunity are positioning themselves on the right side of a multi-year structural shift.</p>
-
-        <div class="mid-cta"><div class="mid-cta-text"><strong>Are you a Canadian SaaS vendor?</strong> Get listed in the Sovereignty Index. Document your CLOUD Act immunity. Win the deals your US competitors can&rsquo;t.</div><a href="/vendors#submit" class="mid-cta-btn">Submit Your Tool &rarr;</a>
+        <p style="font-size:14px;color:var(--muted);">Related: <a href="/resources/cloud-act-canadian-data" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">CLOUD Act and Canadian Data</a> &middot; <a href="/research/cloud-infrastructure-sovereignty" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">infrastructure sovereignty research</a></p>
   </article>
 
   <section class="faq-section">
       <h2>Frequently asked questions</h2>
       <div class="faq-item">
         <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Are Canadian SaaS companies subject to the CLOUD Act?</div>
-        <div class="faq-a"><p>Canadian-incorporated companies with no US operations, subsidiaries, or employees are not subject to US jurisdiction and therefore not subject to the CLOUD Act. However, Canadian companies with US subsidiaries or significant US operations may be exposed. The full corporate structure matters.</p></div>
+        <div class="faq-a"><p>It depends on US jurisdiction, the type of provider and whether the relevant information is within that provider&rsquo;s possession, custody or control. Canadian incorporation is not a legal exemption.</p></div>
       </div>
       <div class="faq-item">
-        <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Does hosting on AWS or Azure make a Canadian company CLOUD Act exposed?</div>
-        <div class="faq-a"><p>The CLOUD Act targets the service provider, not the customer. A Canadian company using AWS is not directly subject to CLOUD Act orders. But AWS as a US company could be compelled at the infrastructure level. For most commercial purposes this is a secondary risk. For government customers, consider Canadian-owned cloud providers.</p></div>
+        <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Does Canadian hosting eliminate CLOUD Act exposure?</div>
+        <div class="faq-a"><p>No. The location of stored data does not establish whether a provider subject to US jurisdiction can be required to produce information that it controls.</p></div>
       </div>
       <div class="faq-item">
-        <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">How should I explain CLOUD Act immunity to buyers?</div>
-        <div class="faq-a"><p>Keep it simple: &ldquo;We&rsquo;re Canadian-incorporated with no US operations. Your data is governed exclusively by Canadian law. No CLOUD Act exposure. No TIA required.&rdquo; For compliance teams, add your jurisdiction details and link to your Sovereign Badge or trust page.</p></div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Will opening a US subsidiary affect my CLOUD Act status?</div>
-        <div class="faq-a"><p>Potentially yes. A US subsidiary may create jurisdictional exposure under the CLOUD Act&rsquo;s &ldquo;possession, custody, or control&rdquo; test. US employees may also establish minimum contacts. Consult counsel before creating any US corporate presence if CLOUD Act immunity is core to your positioning.</p></div>
-      </div>
-      <div class="faq-item">
-        <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Is the Canada-US bilateral CLOUD Act agreement happening?</div>
-        <div class="faq-a"><p>Negotiations have been ongoing since March 2022 but the agreement has not been finalized as of early 2026. If implemented, it would create a reciprocal framework for cross-border data requests. Canadian SaaS vendors should monitor this but it does not change their current immunity from unilateral US CLOUD Act orders.</p></div>
+        <div class="faq-q" onclick="this.parentElement.classList.toggle('open')">Does Quebec Law 25 require a PIA for Canadian-owned providers?</div>
+        <div class="faq-a"><p>Section 17 addresses disclosures and outsourced handling outside Quebec. Whether it applies depends on the actual arrangement and applicable law, not ownership alone.</p></div>
       </div>
   </section>
 
