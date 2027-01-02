@@ -382,7 +382,7 @@
         <h3>Alberta POPA</h3>
         <p>Alberta public bodies must conduct a privacy impact assessment in prescribed circumstances when introducing a new initiative or substantially changing an existing one involving personal information. Relevant considerations include the sensitivity of the information, the potential consequences of unauthorized disclosure and the use of innovative technology.</p>
         <p>Whether the introduction of Monday.com requires an assessment will depend on the proposed implementation and the information involved.</p>
-        <p>Section G should document Monday.com's Israeli incorporation and the indirect nature of the CLOUD Act exposure — this is genuinely different from documenting a US-incorporated tool. Section H2, Risk 7 should note that the parent company is not directly subject to the CLOUD Act, while the hosting infrastructure is. The <a href="/alberta-pia" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">PIA Research Tool</a> generates these answers automatically from our 790-tool database.</p>
+        <p>Section G should document Monday.com's Israeli incorporation and the indirect nature of the CLOUD Act exposure — this is genuinely different from documenting a US-incorporated tool. Section H2, Risk 7 should note that the parent company is not directly subject to the CLOUD Act, while the hosting infrastructure is. The <a href="/alberta-pia" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">PIA Research Tool</a> generates these answers automatically from our 794-tool database.</p>
 
         <h3>BC FIPPA</h3>
         <p>British Columbia public bodies are required to conduct privacy impact assessments for new initiatives that have not previously been assessed and before implementing significant changes to existing initiatives. Additional assessment requirements apply where sensitive personal information is disclosed for storage outside Canada.</p>
@@ -395,7 +395,7 @@
     </div>
 
     <!-- ═══ URGENCY BRIDGE ═══ -->
-    <p class="reveal" style="font-size:15px;color:var(--slate);line-height:1.8;margin-top:20px;">Monday.com is one of <span id="counter-768">790</span> tools in the <a href="/tools" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Upper Harbour Sovereignty Index</a>. It has the best jurisdictional positioning of any major PM tool — but your stack doesn't stop at project management. If you use Monday.com alongside Microsoft 365, Slack, Zoom, or Salesforce, those tools are all US-incorporated and CLOUD Act exposed. <strong>Assess each relevant software deployment and its information-handling arrangements.</strong></p>
+    <p class="reveal" style="font-size:15px;color:var(--slate);line-height:1.8;margin-top:20px;">Monday.com is one of <span id="counter-768">794</span> tools in the <a href="/tools" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Upper Harbour Sovereignty Index</a>. It has the best jurisdictional positioning of any major PM tool — but your stack doesn't stop at project management. If you use Monday.com alongside Microsoft 365, Slack, Zoom, or Salesforce, those tools are all US-incorporated and CLOUD Act exposed. <strong>Assess each relevant software deployment and its information-handling arrangements.</strong></p>
 
     <!-- ═══ MID-PAGE CTA ═══ -->
     <div class="mid-cta reveal">
@@ -574,19 +574,19 @@
     },delay);
   } else if(scoreEl){scoreEl.textContent='4.5 / 10';}
 
-  // Counter animation — "790" counts up on scroll
+  // Counter animation — "794" counts up on scroll
   var counted=false;
   var counterObs=new IntersectionObserver(function(entries){
     entries.forEach(function(e){
       if(e.isIntersecting&&!counted){
         counted=true;
-        var el=e.target,target=790,start=0,dur=1600,t0=null;
+        var el=e.target,target=794,start=0,dur=1600,t0=null;
         function step(ts){
           if(!t0)t0=ts;
           var p=Math.min((ts-t0)/dur,1);
           var ease=1-Math.pow(1-p,3);
           el.textContent=Math.floor(start+(target-start)*ease);
-          if(p<1)requestAnimationFrame(step);else el.textContent='790';
+          if(p<1)requestAnimationFrame(step);else el.textContent='794';
         }
         requestAnimationFrame(step);
         counterObs.unobserve(e.target);

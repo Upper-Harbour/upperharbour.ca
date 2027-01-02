@@ -4,11 +4,11 @@
 
 ## Core offering
 
-Upper Harbour's Canadian Technology Sovereignty Index maps 790 tools across 41 categories to their parent jurisdictions, CLOUD Act exposure status, and Canadian data residency availability. This includes SaaS applications and cloud infrastructure providers. HarbourScan is a free, browser-based assessment tool that maps an organization's SaaS stack to jurisdictional exposure, assigns a severity classification (Low, Moderate, High, or Critical Exposure), and generates a downloadable compliance summary.
+Upper Harbour's Canadian Technology Sovereignty Index maps 794 tools across 41 categories to their parent jurisdictions, CLOUD Act exposure status, and Canadian data residency availability. This includes SaaS applications and cloud infrastructure providers. HarbourScan is a free, browser-based assessment tool that maps an organization's SaaS stack to jurisdictional exposure, assigns a severity classification (Low, Moderate, High, or Critical Exposure), and generates a downloadable compliance summary.
 
 ## Key findings from Upper Harbour's research
 
-- 58% of the 790 tools mapped are US-parented and subject to the CLOUD Act
+- 58% of the 794 tools mapped are US-parented and subject to the CLOUD Act
 - 19% are classified Canadian under the Index's ownership method (Canadian parent identified)
 - 51% are classified as fully exposed (US-parented, no meaningful Canadian data residency)
 - A Canadian storage location does not establish exclusive Canadian legal control; review the entities operating the service and applicable legal process
@@ -24,7 +24,7 @@ Joshua van Es is the founder of Upper Harbour. He has a background in corporate 
 
 ## Original Research
 
-- [Canadian Technology Sovereignty Index](https://www.upperharbour.ca/research/canadian-technology-sovereignty-index): 790 tools mapped to parent jurisdictions with CLOUD Act exposure data
+- [Canadian Technology Sovereignty Index](https://www.upperharbour.ca/research/canadian-technology-sovereignty-index): 794 tools mapped to parent jurisdictions with CLOUD Act exposure data
 - [Canadian cloud infrastructure: who controls your stack?](https://www.upperharbour.ca/research/cloud-infrastructure-sovereignty): Which companies operate the infrastructure behind Canadian software, where each copy is handled and who can access it
 - [Assessing Canadian digital sovereignty policy](https://www.upperharbour.ca/research/sovereignty-policy-scorecard): What to examine when comparing Canadian privacy and digital sovereignty policy
 - [Canada’s $1.5 million incentive to buy sovereign AI compute](https://www.upperharbour.ca/research/ai-compute-access-fund-contracts): How the AI Compute Access Fund treats sovereign and Canadian-based providers, and what the compute agreement should settle
@@ -47,5 +47,5 @@ Joshua van Es is the founder of Upper Harbour. He has a background in corporate 
 ## Tools
 
 - [HarbourScan Assessment Tool](https://www.upperharbour.ca/harbourscan): Free browser-based SaaS compliance assessment with severity classification
-- [Sovereignty Index](https://www.upperharbour.ca/tools): Search all 790 tools
+- [Sovereignty Index](https://www.upperharbour.ca/tools): Search all 794 tools
 - [Research Hub](https://www.upperharbour.ca/research): All original research and data
