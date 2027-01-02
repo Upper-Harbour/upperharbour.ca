@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T01:39:24.877851+00:00",
-  "count": 790,
+  "generated_at": "2027-01-02T06:18:58.867311+00:00",
+  "count": 791,
   "fields": [
     "name",
     "parent",
@@ -11934,6 +11934,21 @@
         "ai"
       ],
       "slug": "skyvern"
+    },
+    {
+      "name": "Salesboom CRM",
+      "parent": "Salesboom.com, Inc. (privately owned; its published terms describe it as a Delaware corporation headquartered in Halifax)",
+      "hq": "Halifax, NS",
+      "jurisdiction": "Canada / United States",
+      "cloudAct": true,
+      "dataResidency": "Canada for the Canadian CRM Edition (vendor-stated; provider and data centre not named); hosting of other editions not stated",
+      "risk": "review",
+      "category": "crm",
+      "industries": [
+        "technology",
+        "general"
+      ],
+      "slug": "salesboom-crm"
     }
   ]
 }
