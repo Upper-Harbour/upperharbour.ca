@@ -646,7 +646,7 @@
     document.querySelectorAll('.reveal').forEach(el => {
       new IntersectionObserver((entries) => {
         entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); } });
-      }, { threshold: 0.1 }).observe(el);
+      }, { threshold: 0, rootMargin: '0px 0px -40px 0px' }).observe(el);
     });
 
     // ── Fetch the Sovereignty Index from the static snapshot ───
