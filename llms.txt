@@ -27,6 +27,7 @@ Joshua van Es is the founder of Upper Harbour. He has a background in corporate 
 - [Canadian Technology Sovereignty Index](https://www.upperharbour.ca/research/canadian-technology-sovereignty-index): 790 tools mapped to parent jurisdictions with CLOUD Act exposure data
 - [Canadian cloud infrastructure: who controls your stack?](https://www.upperharbour.ca/research/cloud-infrastructure-sovereignty): Which companies operate the infrastructure behind Canadian software, where each copy is handled and who can access it
 - [Assessing Canadian digital sovereignty policy](https://www.upperharbour.ca/research/sovereignty-policy-scorecard): What to examine when comparing Canadian privacy and digital sovereignty policy
+- [Canada’s $1.5 million incentive to buy sovereign AI compute](https://www.upperharbour.ca/research/ai-compute-access-fund-contracts): How the AI Compute Access Fund treats sovereign and Canadian-based providers, and what the compute agreement should settle
 - [Government SaaS Stack Audit](https://www.upperharbour.ca/research/government-saas-audit): CLOUD Act exposure analysis of Canadian federal and provincial government IT
 - [Canada’s privacy laws: provincial comparison](https://www.upperharbour.ca/research/provincial-exposure-index): How federal, provincial and sector-specific privacy statutes apply across Canada
 - [Sovereignty Acquisition Tracker](https://www.upperharbour.ca/research/sovereignty-acquisition-tracker): Running log of acquisitions that change jurisdictional exposure for Canadian organizations
