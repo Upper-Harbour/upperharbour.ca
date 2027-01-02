@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T06:47:56.773048+00:00",
+  "generated_at": "2027-01-02T06:50:19.698945+00:00",
   "count": 794,
   "fields": [
     "name",
@@ -11971,7 +11971,7 @@
       "hq": "Mississauga, ON",
       "jurisdiction": "Canada",
       "cloudAct": false,
-      "dataResidency": "United States (hosted by Railway; no Canadian hosting option)",
+      "dataResidency": "United States (Railway)",
       "risk": "canadian",
       "category": "other",
       "industries": [
