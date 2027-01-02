@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T01:39:24.877851+00:00",
-  "count": 790,
+  "generated_at": "2027-01-02T06:18:55.703088+00:00",
+  "count": 791,
   "fields": [
     "name",
     "parent",
@@ -11934,6 +11934,20 @@
         "ai"
       ],
       "slug": "skyvern"
+    },
+    {
+      "name": "VisAware",
+      "parent": "1001733394 Ontario Inc. (operating as VisAware); no parent identified",
+      "hq": "Mississauga, ON",
+      "jurisdiction": "Canada",
+      "cloudAct": false,
+      "dataResidency": "United States (Railway)",
+      "risk": "canadian",
+      "category": "other",
+      "industries": [
+        "general"
+      ],
+      "slug": "visaware"
     }
   ]
 }
