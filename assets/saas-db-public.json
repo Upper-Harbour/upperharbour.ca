@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T01:39:24.877851+00:00",
-  "count": 790,
+  "generated_at": "2027-01-02T06:16:11.427649+00:00",
+  "count": 791,
   "fields": [
     "name",
     "parent",
@@ -11934,6 +11934,22 @@
         "ai"
       ],
       "slug": "skyvern"
+    },
+    {
+      "name": "Cardo",
+      "parent": "Soteria Dynamics Inc. (Logiciels Soteria); no parent identified",
+      "hq": "Fortierville, QC",
+      "jurisdiction": "Canada",
+      "cloudAct": false,
+      "dataResidency": "Canada (vendor-run main servers in Quebec); a live encrypted database copy and encrypted off-site backups are held on Hetzner servers in Helsinki, Finland",
+      "risk": "canadian",
+      "category": "erp",
+      "industries": [
+        "accounting",
+        "hr",
+        "general"
+      ],
+      "slug": "cardo"
     }
   ]
 }

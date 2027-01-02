@@ -378,7 +378,7 @@
         <h3>Alberta POPA</h3>
         <p>Alberta public bodies must conduct a privacy impact assessment in prescribed circumstances when introducing a new initiative or substantially changing an existing one involving personal information. Relevant considerations include the sensitivity of the information, the potential consequences of unauthorized disclosure and the use of innovative technology.</p>
         <p>Whether the introduction of Zendesk requires an assessment will depend on the proposed implementation and the information involved.</p>
-        <p>Section G requires documentation of Zendesk's US incorporation and CLOUD Act status. Given the sensitivity of support ticket data — which may include citizen complaints, personal circumstances, and service requests — this PIA is likely to require submission to the OIPC for review under the Ministerial Regulation's threshold for highly sensitive information. The <a href="/alberta-pia" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">PIA Research Tool</a> generates these answers automatically from our 790-tool database.</p>
+        <p>Section G requires documentation of Zendesk's US incorporation and CLOUD Act status. Given the sensitivity of support ticket data — which may include citizen complaints, personal circumstances, and service requests — this PIA is likely to require submission to the OIPC for review under the Ministerial Regulation's threshold for highly sensitive information. The <a href="/alberta-pia" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">PIA Research Tool</a> generates these answers automatically from our 791-tool database.</p>
 
         <h3>BC FIPPA</h3>
         <p>British Columbia public bodies are required to conduct privacy impact assessments for new initiatives that have not previously been assessed and before implementing significant changes to existing initiatives. Additional assessment requirements apply where sensitive personal information is disclosed for storage outside Canada.</p>
@@ -394,7 +394,7 @@
     </div>
 
     <!-- ═══ URGENCY BRIDGE ═══ -->
-    <p class="reveal" style="font-size:15px;color:var(--slate);line-height:1.8;margin-top:20px;">Zendesk is one of <span id="counter-768">790</span> tools in the <a href="/tools" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Upper Harbour Sovereignty Index</a>. Customer support is often the first tool organizations think about for sovereignty compliance — because it's where the most sensitive personal information lives. But your stack likely includes another 15–30 SaaS products across productivity, communication, and operations. <strong>Each one carries its own jurisdictional exposure, and the documentation requirements apply to all of them.</strong></p>
+    <p class="reveal" style="font-size:15px;color:var(--slate);line-height:1.8;margin-top:20px;">Zendesk is one of <span id="counter-768">791</span> tools in the <a href="/tools" style="color:var(--teal);text-decoration:none;border-bottom:1px solid rgba(61,181,163,0.3);">Upper Harbour Sovereignty Index</a>. Customer support is often the first tool organizations think about for sovereignty compliance — because it's where the most sensitive personal information lives. But your stack likely includes another 15–30 SaaS products across productivity, communication, and operations. <strong>Each one carries its own jurisdictional exposure, and the documentation requirements apply to all of them.</strong></p>
 
     <!-- ═══ MID-PAGE CTA ═══ -->
     <div class="mid-cta reveal">
@@ -578,19 +578,19 @@
     },delay);
   } else if(scoreEl){scoreEl.textContent='7.5 / 10';}
 
-  // Counter animation — "790" counts up on scroll
+  // Counter animation — "791" counts up on scroll
   var counted=false;
   var counterObs=new IntersectionObserver(function(entries){
     entries.forEach(function(e){
       if(e.isIntersecting&&!counted){
         counted=true;
-        var el=e.target,target=790,start=0,dur=1600,t0=null;
+        var el=e.target,target=791,start=0,dur=1600,t0=null;
         function step(ts){
           if(!t0)t0=ts;
           var p=Math.min((ts-t0)/dur,1);
           var ease=1-Math.pow(1-p,3);
           el.textContent=Math.floor(start+(target-start)*ease);
-          if(p<1)requestAnimationFrame(step);else el.textContent='790';
+          if(p<1)requestAnimationFrame(step);else el.textContent='791';
         }
         requestAnimationFrame(step);
         counterObs.unobserve(e.target);

@@ -1,7 +1,7 @@
 {
   "_note": "Current values in schema blocks. Used by update-schema-stats.js to know what to find-and-replace. Auto-generated — do not edit.",
-  "_updated": "2026-12-19T02:03:36.091Z",
-  "total": 790,
+  "_updated": "2027-01-02T06:16:11.478Z",
+  "total": 791,
   "catCount": 41,
   "usCount": 459,
   "usPct": 58,
