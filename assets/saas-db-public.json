@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T01:39:24.877851+00:00",
-  "count": 790,
+  "generated_at": "2027-01-02T06:18:52.370500+00:00",
+  "count": 791,
   "fields": [
     "name",
     "parent",
@@ -11934,6 +11934,20 @@
         "ai"
       ],
       "slug": "skyvern"
+    },
+    {
+      "name": "PragmaLegal",
+      "parent": "PragmaTech Technologies Inc. (Technologies PragmaTech inc.); no parent identified",
+      "hq": "Trois-Rivières, QC",
+      "jurisdiction": "Canada",
+      "cloudAct": false,
+      "dataResidency": "Canada (OVHcloud, Beauharnois, Quebec; encrypted backups in Toronto); optional legal-research, AI and integration features send limited data to services in the US, France or the EU",
+      "risk": "canadian",
+      "category": "legal",
+      "industries": [
+        "legal"
+      ],
+      "slug": "pragmalegal"
     }
   ]
 }
